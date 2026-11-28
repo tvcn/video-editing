@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>调色：先统一，再风格 · TVCN</title>
-<meta name="description" content="调色先解决白平衡、曝光和镜头匹配，再谈 LUT 和风格。镜头之间不连，风格越多越乱。">
+<meta name="description" content="先确认输入、显示和交付空间，再用灰卡区域分离偏色与亮度问题；完成镜头匹配后共享一个风格节点，并保留每镜修正记录。">
 
 <meta name="author" content="TVCN 后期组">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="调色：先统一，再风格 · TVCN">
-<meta property="og:description" content="调色先解决白平衡、曝光和镜头匹配，再谈 LUT 和风格。镜头之间不连，风格越多越乱。">
+<meta property="og:description" content="先确认输入、显示和交付空间，再用灰卡区域分离偏色与亮度问题；完成镜头匹配后共享一个风格节点，并保留每镜修正记录。">
 <meta property="og:url" content="https://post.tvcn.org/article/color/">
 <meta property="og:image" content="https://post.tvcn.org/assets/color-suite.jpg">
 <meta property="og:image:alt" content="调色：先统一，再风格">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="调色：先统一，再风格 · TVCN">
-<meta name="twitter:description" content="调色先解决白平衡、曝光和镜头匹配，再谈 LUT 和风格。镜头之间不连，风格越多越乱。">
+<meta name="twitter:description" content="先确认输入、显示和交付空间，再用灰卡区域分离偏色与亮度问题；完成镜头匹配后共享一个风格节点，并保留每镜修正记录。">
 <meta name="twitter:image" content="https://post.tvcn.org/assets/color-suite.jpg">
 <meta name="twitter:image:alt" content="调色：先统一，再风格">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"调色：先统一，再风格","description":"调色先解决白平衡、曝光和镜头匹配，再谈 LUT 和风格。镜头之间不连，风格越多越乱。","image":["https://post.tvcn.org/assets/color-suite.jpg"],"inLanguage":"zh-CN","url":"https://post.tvcn.org/article/color/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"调色：先统一，再风格","author":{"@type":"Organization","name":"TVCN 后期组","url":"https://post.tvcn.org/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/article/color/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":2,"name":"后期","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":3,"name":"调色：先统一，再风格","item":"https://post.tvcn.org/article/color/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"调色：先统一，再风格","description":"先确认输入、显示和交付空间，再用灰卡区域分离偏色与亮度问题；完成镜头匹配后共享一个风格节点，并保留每镜修正记录。","image":["https://post.tvcn.org/assets/color-suite.jpg"],"inLanguage":"zh-CN","url":"https://post.tvcn.org/article/color/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"调色：先统一，再风格","author":{"@type":"Organization","name":"TVCN 后期组","url":"https://post.tvcn.org/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/article/color/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":2,"name":"后期","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":3,"name":"调色：先统一，再风格","item":"https://post.tvcn.org/article/color/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,52 +51,269 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>调色：先统一，再风格</span></div>
-    <header class="article-hero"><p class="eyebrow">后期 / 调色</p><h1>调色：先统一，再风格</h1><p class="article-deck">调色先解决白平衡、曝光和镜头匹配，再谈 LUT 和风格。镜头之间不连，风格越多越乱。</p><div class="article-meta"><span>4 分钟阅读 · 中级</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">先做镜头匹配</a></li><li><a href="#section-2">肤色是锚点</a></li><li><a href="#section-3">风格只用一个方向</a></li><li><a href="#section-4">3 条验收</a></li><li><a href="#section-5">匹配失败先回白平衡</a></li><li><a href="#section-6">肤色不是记忆色</a></li><li><a href="#section-7">一场戏只留一个 LUT</a></li><li><a href="#section-8">边界</a></li><li><a href="#section-9">经验说明</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">后期 / 调色</p><h1>调色：先统一，再风格</h1><p class="article-deck">先确认输入、显示和交付空间，再用灰卡区域分离偏色与亮度问题；完成镜头匹配后共享一个风格节点，并保留每镜修正记录。</p><div class="article-meta"><span>11 分钟阅读 · 中级</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子：用灰卡 ROI 判断四个镜头</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
     
     
-    <article class="article-body"><h2 id="section-1">先做镜头匹配</h2>
-<p>同一场戏，不同镜头可能来自不同时间、不同镜头、不同白平衡。先并排看，把曝光、色温、对比拉到接近，再往下做。</p>
-<p>匹配不是让每个镜头一模一样，是让观众看不出切换。人脸亮度差半档，观众就会觉得“跳”。</p>
-<h2 id="section-2">肤色是锚点</h2>
-<p>观众对肤色最敏感。先保证人脸不绿、不灰、不过红，再决定整体冷暖。示波器看肤色线，比凭感觉可靠。</p>
-<p>风格可以偏，但同一场戏里的肤色要一致。广告可以冷，纪录片可以暖，但不能一条片里两种脸色。</p>
-<h2 id="section-3">风格只用一个方向</h2>
-<p>风格不是把每个工具都拉满。选一个方向：低饱和、高对比、冷阴影、暖高光，或者反过来。其他参数为它服务。</p>
-<p>LUT 是起点，不是终点。套完之后还要回到一级校正，检查暗部有没有死、高光有没有爆。</p>
-<h2 id="section-4">3 条验收</h2>
-<ul>
-<li>同一场戏的人脸亮度与色温一致。</li>
-<li>白色物体在画面里是中性的。</li>
-<li>风格只有一个主方向，没有每个镜头换一种。</li>
-</ul>
-<h2 id="section-5">匹配失败先回白平衡</h2>
-<p>两个镜头怎么拉都不像，先别动风格。回到白平衡和曝光，把白纸或灰卡并排看；这一步不对，后面所有节点都在补救。</p>
-<p>示波器比眼睛可靠：看肤色的矢量位置、看黑位的起点、看高光有没有贴顶。眼睛会适应，示波器不会。</p>
-<h2 id="section-6">肤色不是记忆色</h2>
-<p>观众记得的肤色通常比真实暖一点。广告可以再暖半档，纪录片最好留在中性附近；同一场戏里，至少保证人脸之间一致。</p>
-<p>不要用“电影感”给所有人脸加青。青脸在夜景里像病人，在回忆里像鬼片，除非这是你要的叙事。</p>
-<h2 id="section-7">一场戏只留一个 LUT</h2>
-<p>LUT 是起点，不是风格本身。套完先回到一级校正，检查黑位、高光和肤色，再决定要不要二级。</p>
-<p>同一场戏用两个 LUT，镜头之间就会跳。要变，就在叙事转折点变，并让观众看出这是有意的。</p>
-<!-- V11_DEEPEN -->
+    <article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="color-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/color.svg" width="1280" height="720" alt="调色决策图：先核对输入、显示和交付空间，再用灰卡区域判断偏色与亮度，随后匹配镜头并共享风格节点，最后按目标复验。">
+  <figcaption>先看管线是否一致，再看灰卡与示波器；偏色先回白平衡，亮度先回曝光，镜头匹配后才打开共享风格。图中为 TVCN 原创流程示意，不是实测画面。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">任务与结论</h2>
+<p>调色的任务是让同一场戏的镜头在受控观看条件下连续，并让风格服务叙事，而不是每镜各拉一套参数。顺序是：核对输入、显示与交付空间；分离偏色和亮度问题；匹配曝光、白平衡、对比与肤色；最后应用一个共享风格节点。任何一步未通过，都不要用更重的 LUT 掩盖。</p>
+<p>下面的灰卡 ROI 和人物是虚构教学例子。数值用于演算“偏色还是亮度”的判断，不是实测数据，也不代表某种相机、监视器或软件的真实输出。</p>
+<h2 id="section-3">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入或条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>素材色彩空间、伽马与机型已知</td>
+<td>摄影报告、素材元数据、机内菜单或拍摄记录</td>
+<td>把所有 Log 素材套同一个 Rec.709 LUT</td>
+</tr>
+<tr>
+<td>工作、显示与交付空间分开</td>
+<td>项目色彩管理、监看设置和交付规范</td>
+<td>监看 LUT 与输出 LUT 重复叠加</td>
+</tr>
+<tr>
+<td>有可靠中性参考</td>
+<td>同场灰卡、白平衡卡或已确认的中性物体</td>
+<td>用白墙、白衣服或记忆中的白色代替灰卡</td>
+</tr>
+<tr>
+<td>观看条件稳定</td>
+<td>校准记录、环境光、显示器亮度与观察角度</td>
+<td>在未校准办公屏上做最终肤色决定</td>
+</tr>
+<tr>
+<td>每个镜头保留原始节点与修正记录</td>
+<td>节点树、静帧、版本名与参数日志</td>
+<td>只交一个看起来不错的截图，无法复现</td>
+</tr>
+<tr>
+<td>本轮目标与交付标准明确</td>
+<td>导演参考、平台规范或母版要求</td>
+<td>同时追 HDR、Rec.709 和影院效果，缺少共同验收基准</td>
+</tr>
+</tbody>
+</table>
+<p>适合已有可靠输入信息、需要统一多镜头的叙事或商业短片。若拍摄时白平衡严重错误且没有中性参考，应先判断能否找回灰卡、补拍或使用同场可信镜头；本页不承诺所有偏色都能无损修复。</p>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>先锁管线。逐镜头确认输入变换，再确认工作空间、监看显示变换和输出变换；关闭重复或用途不明的 LUT，记录节点顺序。</li>
+<li>选参考镜头。优先选肤色正常、曝光完整、方向与空间关系清楚且没有临时风格的镜头，不选最漂亮或最暗的镜头当基准。</li>
+<li>找中性 ROI。在灰卡或中性物体上取避开高光、阴影、纹理和反射的区域；没有现场灰卡时，把判断标为较低置信度。</li>
+<li>分离偏色与亮度。先看三通道是否一起升降，还是只有部分通道偏离；再看波形或暗部、中间调、高光分布。通道差异提示偏色，整体明度差异提示曝光。</li>
+<li>先校白平衡，再校曝光。用中性参考消除明显色偏，然后匹配主体亮度；不要靠加饱和或拉对比同时解决两个问题。</li>
+<li>并排匹配镜头。比较人脸、灰卡、白位、黑位和主辅光方向，允许镜头因表演与构图不同而有差异，但不允许无理由跳变。</li>
+<li>建立共享风格节点。匹配完成后复制同一风格节点到镜头组，只保留叙事转折需要的例外，并写明理由。</li>
+<li>按交付条件复验。回到参考显示器与正确输出变换，检查连续播放、灰阶、肤色、品牌色和裁切；导出小样后在目标播放环境再检查。</li>
+</ol>
+<p>先统一再风格，是因为风格会同时改变多个通道与明暗关系。先加风格再匹配，等于让每个镜头在不同滤镜下互相追赶，参数会越来越多，肤色和镜头连续性却未必改善。</p>
+<h2 id="section-5">完整例子：用灰卡 ROI 判断四个镜头</h2>
+<p>条件：虚构雨夜室内戏，四个镜头在同一工作空间和 Rec.709 显示变换下比较。ROI 是同一块灰卡上的归一化三通道读数；A 为参考镜头。表中数值是教学设定，不是测量结果。项目验收目标设为：灰卡通道极差不超过 0.02，同场景主体中间调与参考镜头相差不超过 2 IRE，且高光、暗部没有新增裁切。</p>
+<table>
+<thead>
+<tr>
+<th>镜头</th>
+<th>灰卡 ROI R / G / B</th>
+<th style="text-align: right;">通道均值</th>
+<th>相对 A 的通道差</th>
+<th>诊断</th>
+<th>优先修正</th>
+<th>复验目标</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A 参考</td>
+<td>0.50 / 0.50 / 0.50</td>
+<td style="text-align: right;">0.500</td>
+<td>0 / 0 / 0</td>
+<td>中性且明度稳定</td>
+<td>锁定为基准，不加风格</td>
+<td>保留灰卡与主体关系</td>
+</tr>
+<tr>
+<td>B 偏冷且偏暗</td>
+<td>0.43 / 0.45 / 0.49</td>
+<td style="text-align: right;">0.457</td>
+<td>−0.07 / −0.05 / −0.01</td>
+<td>蓝通道相对更高，三通道又整体偏低</td>
+<td>先向中性调白平衡，再以 +0.3 档为曝光试剪起点</td>
+<td>通道极差≤0.02，主体中间调接近 A</td>
+</tr>
+<tr>
+<td>C 偏暖且偏暗</td>
+<td>0.47 / 0.45 / 0.43</td>
+<td style="text-align: right;">0.450</td>
+<td>−0.03 / −0.05 / −0.07</td>
+<td>红通道相对更高，整体明度低</td>
+<td>先降低暖偏，再以 +0.2 档为曝光试剪起点</td>
+<td>通道极差≤0.02，不靠加饱和修暖偏</td>
+</tr>
+<tr>
+<td>D 偏品红且偏亮</td>
+<td>0.52 / 0.48 / 0.49</td>
+<td style="text-align: right;">0.497</td>
+<td>+0.02 / −0.02 / −0.01</td>
+<td>红绿差异形成品红倾向，均值接近 A</td>
+<td>先减品红，再以 −0.1 档为曝光试剪起点</td>
+<td>通道极差≤0.02，高光不因压暗出现色偏</td>
+</tr>
+</tbody>
+</table>
+<p>计算示例：B 的通道极差为 0.49−0.43=0.06，说明它不是单纯“暗”；均值 0.457 比 A 低 0.043，说明白平衡之后还需处理明度。D 的均值只比 A 低 0.003，却仍有 0.04 的通道极差，说明不能只加亮。+0.3、+0.2、−0.1 档只是控制旋钮的起始位置，最终结果必须看复验目标，不能把旋钮数值直接换算成测量结论。</p>
+<p>四镜通过中性、明度和对比匹配后，再共享一个教学风格节点：饱和度 0.90、对比 1.05。应用后重新检查 A–D 的肤色、品牌色、高光与暗部；若某个镜头因原始信号不同而漂移，应回到该镜一级校正，不要给每镜再套不同 LUT。</p>
+<h2 id="section-6">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>灰卡三通道同时偏低或偏高</td>
+<td>先匹配曝光与对比</td>
+<td>检查是否处于不同输入伽马</td>
+<td>波形中间调与高光分布是否接近参考镜头</td>
+</tr>
+<tr>
+<td>只有一个通道明显偏离</td>
+<td>先调白平衡或色调</td>
+<td>检查混合光与灰卡是否受染</td>
+<td>中性 ROI 的通道极差是否缩小</td>
+</tr>
+<tr>
+<td>套 LUT 后所有镜头都偏色</td>
+<td>关闭风格，逐镜核对输入变换</td>
+<td>使用同场灰卡建立手动基准</td>
+<td>关闭 LUT 后中性参考是否成立</td>
+</tr>
+<tr>
+<td>同一人物在两镜肤色不同</td>
+<td>比较灰卡、光线方向与曝光</td>
+<td>用受限二级仅修肤色，并记录范围</td>
+<td>连续播放时肤色是否无理由跳变</td>
+</tr>
+<tr>
+<td>暗部统一了，但人脸发灰</td>
+<td>检查黑位与对比是否压过头</td>
+<td>降低风格对比，保留一级校正</td>
+<td>波形暗部与脸部层次是否同时保留</td>
+</tr>
+<tr>
+<td>镜头因剧情需要明显变化</td>
+<td>在叙事转折点建立新基准</td>
+<td>用光线、景别或构图强化变化</td>
+<td>观众能否把变化理解为有意的</td>
+</tr>
+<tr>
+<td>显示端与导出色差明显</td>
+<td>核对显示变换和输出变换</td>
+<td>用同一参考文件在目标设备回放</td>
+<td>参考文件与成片是否走相同变换链</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-7">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>所有 Log 镜头套同一 LUT 后都发灰</td>
+<td>输入伽马或色域不同，却共用一个显示变换</td>
+<td>关闭风格 LUT，逐机型确认输入变换后再统一工作空间</td>
+</tr>
+<tr>
+<td>灰卡看起来中性，肤色却偏绿</td>
+<td>灰卡受附近光源、反射或后期选区污染</td>
+<td>换干净 ROI 或参考镜头，检查灰卡受光并重做白平衡</td>
+</tr>
+<tr>
+<td>两镜怎么拉都不像，暗部还发红</td>
+<td>白平衡与曝光问题被对比、饱和和风格同时补偿</td>
+<td>重置派生节点，先中性、后曝光、再匹配对比</td>
+</tr>
+<tr>
+<td>客户说颜色不对，本机却正常</td>
+<td>显示变换、校准或观看环境不同</td>
+<td>交付参考静帧与显示说明，在一致条件下回放比较</td>
+</tr>
+<tr>
+<td>同一场每镜风格都不同</td>
+<td>逐镜套 LUT，且没有共享节点或叙事例外记录</td>
+<td>回到匹配后的母版节点，统一风格并只保留有理由的例外</td>
+</tr>
+<tr>
+<td>压暗部后细节消失，亮部又出现色块</td>
+<td>黑位过度、信号本已接近裁切或输出变换错误</td>
+<td>恢复一级校正余量，检查原片与输出裁切，不用二级硬遮</td>
+</tr>
+<tr>
+<td>矢量示波器肤色线对上了，画面仍不自然</td>
+<td>把肤色线当通用目标，忽略光线、参考和观看条件</td>
+<td>同时比较中性 ROI、参考镜头与实际显示，记录判断依据</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">验收清单</h2>
+<ul>
+<li>[ ] 每个镜头的输入变换、工作空间、显示变换和输出变换均已记录。</li>
+<li>[ ] 中性参考的通道关系合理，偏色与亮度问题没有混在一个控制里解决。</li>
+<li>[ ] 同一场连续播放时，人脸亮度和色温没有无理由跳变。</li>
+<li>[ ] 暗部、中间调和高光均保留层次，没有新增裁切或并带色块。</li>
+<li>[ ] 共享风格只有明确叙事转折例外，例外有参考帧和理由。</li>
+<li>[ ] 品牌色、产品色与重要记忆色按项目参考检查，不靠肤色线替代全部判断。</li>
+<li>[ ] 修正节点、参数、版本和参考静帧可复现，原片与代理回套正常。</li>
+<li>[ ] 导出小样在目标显示与播放条件下复验，未把工作室屏幕当唯一标准。</li>
+</ul>
+<h2 id="section-9">可复用产出</h2>
+<p>模板把色彩管线、参考镜头、中性 ROI、偏色与亮度诊断、逐镜修正和共享风格分开记录。它可用于镜头匹配评审，也可作为导出后色差复查的交接表。</p>
+<p><a href="../../assets/templates/color-record.zh.md" download>下载镜头匹配与调色复查记录模板（Markdown）</a></p>
+<h2 id="section-10">边界</h2>
+<ul>
+<li>本例使用归一化 ROI 与 IRE 目标进行相对教学，不能直接代表线性光、HDR、Log 或不同色域中的测量；实际项目须使用对应示波器与显示条件。</li>
+<li>肤色线是诊断工具，不是所有人物、光线和文化语境下的唯一正确位置；中性参考、项目参考与受控显示必须同时使用。</li>
+<li>本页不替代 ACES、HDR、影院 DCP 或广播安全认证。不同交付空间需要各自的转换、检查与母版。</li>
+<li>source_kind 保留为 experience，但本文不声称项目数量、客户、实测数据或统计效果；所有示例数值均已标为虚构。</li>
+<li>最终以项目指定的校准显示、输出变换、参考静帧和交付规范验收；软件旋钮数值不能替代画面结果。</li>
+</ul>
+<p>同集群可先读<a href="https://post.tvcn.org/article/color-management/">色彩管理：把 LUT 放在正确的位置</a>确认管线，再回到本页处理镜头匹配。</p>
 <blockquote>
-<p>意图分工：本页负责「调色：先统一，再风格」的可执行细节；同集群先读 <a href="https://post.tvcn.org/article/lut/">LUT：起点不是终点</a> 建立总判断，再回到本页。</p>
+<p>意图分工：本页负责「镜头匹配、偏色与亮度诊断」的具体执行；同集群先读 <a href="https://post.tvcn.org/article/lut/">LUT：起点不是终点</a> 建立总判断，再回到本页。</p>
 </blockquote>
 <!-- INTENT_SCOPE -->
 
-<section><h2 id="section-8">边界</h2><p>本页只解决「调色：先统一，再风格」这一个问题；不替代 色彩管理：把 LUT 放在正确的位置、Conform / Online：套底、回批与母版、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p></section>
-<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
+<h2 id="section-11">深读</h2>
+<h3>先分清“不同”与“错误”</h3>
+<p>镜头之间的差异不一定错误。人物位置、光比、景别和曝光意图都会改变读数。先问差异是否破坏连续性或偏离中性参考，再决定修多少；不要把所有镜头拉成同一个数字。</p>
+<h3>风格节点也要接受匹配检验</h3>
+<p>共享 LUT 或风格节点能提高一致性，但不能修复错误输入。应用风格后应重新比较镜头组，尤其是肤色、品牌色和高光；若某镜需要反向补偿才能回到基准，优先检查它的一级校正和输入变换。</p>
+<h3>交接时交判断，不只交预设</h3>
+<p>保留参考静帧、节点顺序、显示说明和每个例外镜头的理由。没有这些信息，下一个调色师只能看到结果，无法判断哪些差异是叙事选择，哪些是待修问题。</p><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../assets/color-suite.jpg" alt="调色棚里的调色师与示波器" loading="lazy" decoding="async" width="1280" height="720">
     <figcaption><span>调色先看示波器，再看感觉；同一场景的镜头要像同一天拍的。</span><span class="mono">AI 示意图</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure><figure class="diagram" data-image-nature="editorial-illustration">
-    <div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / POST / COLOR</div><h3 class="diagram-title">调色顺序：白平衡、曝光、匹配、风格</h3></div><span class="mono">TVCN</span></div>
-    <div class="diagram-body"><svg class="diagram-svg" viewBox="0 0 1000 520" role="img" aria-label="调色三步与风格">
-    <rect x="36" y="24" width="928" height="472" rx="20" fill="none" class="dg-line" stroke-width="1"></rect>
-    <rect x="62" y="120" width="272" height="220" rx="14" class="dg-soft" stroke="var(--line)"></rect><text x="78" y="150" font-size="16">白平衡</text><rect x="76" y="170" width="244" height="130" rx="8" fill="none" class="dg-line" stroke-width="1"></rect><line x1="198" y1="180" x2="198" y2="320" class="dg-line" stroke-width="1"></line><rect x="116" y="190" width="38" height="96" fill="var(--teal)" fill-opacity=".12" stroke="var(--teal)"></rect><rect x="178" y="202" width="38" height="84" fill="var(--muted)" fill-opacity=".12" stroke="var(--muted)"></rect><rect x="240" y="214" width="38" height="72" fill="var(--gold)" fill-opacity=".12" stroke="var(--gold)"></rect><text x="198" y="334" text-anchor="middle" class="dg-muted" font-size="9">灰、冷、暖三档对一下</text><rect x="354" y="120" width="272" height="220" rx="14" class="dg-soft" stroke="var(--line)"></rect><text x="370" y="150" font-size="16">曝光</text><rect x="368" y="170" width="244" height="130" rx="8" fill="none" class="dg-line" stroke-width="1"></rect><rect x="390" y="278" width="14" height="22" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="414" y="252" width="14" height="48" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="438" y="234" width="14" height="66" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="462" y="206" width="14" height="94" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="486" y="190" width="14" height="110" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="510" y="224" width="14" height="76" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="534" y="242" width="14" height="58" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="558" y="258" width="14" height="42" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="582" y="270" width="14" height="30" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><line x1="382" y1="300" x2="598" y2="300" class="dg-line" stroke-width="1"></line><rect x="646" y="120" width="272" height="220" rx="14" class="dg-soft" stroke="var(--line)"></rect><text x="662" y="150" font-size="16">镜头匹配</text><rect x="660" y="170" width="244" height="130" rx="8" fill="none" class="dg-line" stroke-width="1"></rect><path d="M 678 300 C 710 250, 722 220, 752 245 S 800 300, 828 220 S 870 190, 886 205" fill="none" stroke="var(--accent)" stroke-width="1.4"></path><path d="M 678 302 C 710 256, 722 230, 752 252 S 800 304, 828 228 S 870 200, 886 214" fill="none" stroke="var(--teal)" stroke-width="1.2" stroke-dasharray="4 5"></path><text x="500" y="374" text-anchor="middle" class="dg-muted" font-size="10">看波形和肤色线，不靠感觉。</text><text x="500" y="442" text-anchor="middle" class="dg-muted" font-size="12">先统一三块，再谈风格；顺序反了，越调越花。</text>
-  </svg></div>
-    
-    <figcaption>先解决白平衡、曝光和镜头匹配，再谈 LUT 和风格。镜头之间不连，风格越多越乱。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
   </figure>
     
     
@@ -105,8 +322,8 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-9">经验说明</h2>
-<p>经验说明：本页来自 5 个后期项目的操作复盘，条件为页面所列软件版本、素材格式与交付平台；只讨论「调色：先统一，再风格」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
+<h2 id="section-12">经验说明</h2>
+<p>本文是调色操作顺序与复盘方法的说明，不是外部来源汇编。文中不含项目数量、客户名称、性能统计或实验室测量；ROI、IRE 与控制参数均为虚构教学例子。适用范围限于已确认色彩管线的后期镜头匹配，不包含影院、HDR、广播认证或法律意见。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/color-management/">色彩管理：把 LUT 放在正确的位置 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/conform-online/">Conform / Online：套底、回批与母版 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/sound"><span class="mono">上一篇</span>声音：先对白，再音乐</a><a href="/article/edit-pacing"><span class="mono">下一篇</span>节奏不是快，是观众什么时候想听下一句</a></nav>
   </div>
@@ -115,7 +332,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fpost" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fpost" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

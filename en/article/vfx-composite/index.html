@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>Compositing: Make Both Layers Believe the Same Light · TVCN</title>
-<meta name="description" content="A clean key is not a composite. Match direction, softness, color temperature, and contact shadow before touching the edge.">
+<meta name="description" content="Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del">
 
 <meta name="author" content="TVCN Post Desk">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Compositing: Make Both Layers Believe the Same Light · TVCN">
-<meta property="og:description" content="A clean key is not a composite. Match direction, softness, color temperature, and contact shadow before touching the edge.">
+<meta property="og:description" content="Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del">
 <meta property="og:url" content="https://post.tvcn.org/en/article/vfx-composite/">
 <meta property="og:image" content="https://post.tvcn.org/assets/vfx-composite.jpg">
 <meta property="og:image:alt" content="Compositing: Make Both Layers Believe the Same Light">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Compositing: Make Both Layers Believe the Same Light · TVCN">
-<meta name="twitter:description" content="A clean key is not a composite. Match direction, softness, color temperature, and contact shadow before touching the edge.">
+<meta name="twitter:description" content="Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del">
 <meta name="twitter:image" content="https://post.tvcn.org/assets/vfx-composite.jpg">
 <meta name="twitter:image:alt" content="Compositing: Make Both Layers Believe the Same Light">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Compositing: Make Both Layers Believe the Same Light","description":"A clean key is not a composite. Match direction, softness, color temperature, and contact shadow before touching the edge.","image":["https://post.tvcn.org/assets/vfx-composite.jpg"],"inLanguage":"en","url":"https://post.tvcn.org/en/article/vfx-composite/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"Compositing: Make Both Layers Believe the Same Light","author":{"@type":"Organization","name":"TVCN Post Desk","url":"https://post.tvcn.org/en/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/en/article/vfx-composite/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Post","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Compositing: Make Both Layers Believe the Same Light","item":"https://post.tvcn.org/en/article/vfx-composite/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Compositing: Make Both Layers Believe the Same Light","description":"Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del","image":["https://post.tvcn.org/assets/vfx-composite.jpg"],"inLanguage":"en","url":"https://post.tvcn.org/en/article/vfx-composite/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"Compositing: Make Both Layers Believe the Same Light","author":{"@type":"Organization","name":"TVCN Post Desk","url":"https://post.tvcn.org/en/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/en/article/vfx-composite/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Post","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Compositing: Make Both Layers Believe the Same Light","item":"https://post.tvcn.org/en/article/vfx-composite/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,60 +51,262 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://post.tvcn.org/">Post</a><span>/</span><span>Compositing: Make Both Layers Believe the Same Light</span></div>
-    <header class="article-hero"><p class="eyebrow">Post / Compositing</p><h1>Compositing: Make Both Layers Believe the Same Light</h1><p class="article-deck">A clean key is not a composite. Match direction, softness, color temperature, and contact shadow before touching the edge.</p><div class="article-meta"><span>4 min read · Intermediate</span><span><a href="https://tvcn.org/en/about/#desk-post">TVCN Post Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Contact shadow saves more than the edge</a></li><li><a href="#section-2">Grain, flare, and lens share the room</a></li><li><a href="#section-3">Checks</a></li><li><a href="#section-4">Boundary</a></li><li><a href="#section-5">Experience note</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">Post / Compositing</p><h1>Compositing: Make Both Layers Believe the Same Light</h1><p class="article-deck">Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the delivery frame rate and viewing scale.</p><div class="article-meta"><span>11 min read · Intermediate</span><span><a href="https://tvcn.org/en/about/#desk-post">TVCN Post Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failures and fixes</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Limits</a></li><li><a href="#section-11">Sources / Experience note</a></li></ol></nav>
     
     
-    <article class="article-body"><p>Drop the foreground in and turn off edge checking for a minute. See where the key comes from, where the shadow falls, and whether the background is hard sun or overcast. If the direction is wrong, a perfect edge still looks like a sticker.</p>
-<p>Then match softness and color temperature. Window light is soft; noon sun is hard; a warm room pushes skin toward orange. Put both layers in the same light before discussing the edge.</p>
-<h2 id="section-1">Contact shadow saves more than the edge</h2>
-<p>If a person stands on a floor, the area under the feet needs to go darker. If a hand rests on a table, the table needs a small shadow. Without contact, the subject floats. Follow the key direction; do not paint a black ring around everything.</p>
-<p>Reflective surfaces also need a little bounce: a table throws shirt color up to the chin, glass throws window light onto a cheek. It does not need much. Direction is enough.</p>
-<h2 id="section-2">Grain, flare, and lens share the room</h2>
-<p>A clean foreground over a grainy background gives itself away. Add grain in the same direction, then a little highlight bloom and slight dispersion so the edge belongs to the same lens. A hard key edge is often not a mask problem; the light and grain do not match.</p>
-<p>Do a ten-second test: one turn, one occlusion, one highlight pass. If ten seconds hold, comp the shot. Finding the problem after the full shot costs days.</p>
-<h2 id="section-3">Checks</h2>
+    <article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="vfx-composite-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/vfx-composite-en.svg" width="1280" height="720" alt="Compositing acceptance flow: align exposure and colour transforms, check key direction, hardness and contact, then inspect edges">
+  <figcaption>The diagram is a one-way acceptance chain: the first three decisions establish a shared scene, and edge inspection comes only after they pass. A failed decision sends you back to that layer rather than into more feathering. Original TVCN explanatory diagram, not a location photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">Start with the answer</h2>
+<p>Do not touch the edge as soon as the foreground is in place. Accept the shot in this order: exposure and colour transforms, key direction, hardness, contact shadow, then moving edges. The failed step tells you which layer to repair. A foreground one stop brighter needs a light or grade decision, not a matte decision; missing contact under a shoe is a spatial problem, not a matte problem.</p>
+<p>Cut a short test containing a turn, an occlusion and a moving highlight. Watch it at the delivery frame rate and the scale at which it will be viewed. Only then build the full shot, so one mistake is not copied across every frame.</p>
+<h2 id="section-3">When to use it</h2>
+<table>
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm it</th>
+<th>Common mistake or limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colour space, bit depth and range of both plates are known</td>
+<td>Metadata, camera reports, handover sheet</td>
+<td>Comparing Rec.709 and Log plates directly</td>
+</tr>
+<tr>
+<td>The composite has a defined viewing transform</td>
+<td>Project colour settings, delivery specification</td>
+<td>Judging colour in windows with different LUT states</td>
+</tr>
+<tr>
+<td>The subject has a clear contact point with a supporting surface</td>
+<td>Shot plan, clean plate, action design</td>
+<td>Painting a dark ring where no support exists</td>
+</tr>
+<tr>
+<td>Key direction can be inferred from lit planes and cast shadows</td>
+<td>Windows, lamps and floor shadows in the plate</td>
+<td>Looking only at the lit side of a face</td>
+</tr>
+<tr>
+<td>A repeatable short test is available</td>
+<td>Timeline, proxy or final-resolution render</td>
+<td>Inspecting only a paused frame</td>
+</tr>
+<tr>
+<td>Reflective surfaces need environmental information</td>
+<td>Material reference, lighting plan</td>
+<td>Giving every surface the same warm reflection</td>
+</tr>
+</tbody>
+</table>
+<p>Use it for routine two-layer work in short films, advertising and social video. The operator should be able to manage mattes, primary grades, basic tracking and compositing nodes. It does not cover crowd depth interactions, fluid simulation or photogrammetric reconstruction.</p>
+<h2 id="section-4">How to do it</h2>
+<ol>
+<li>Fix the viewing conditions. Disable auto exposure, auto white balance and frame-dependent effects; record colour space, viewing transform, resolution and frame rate.</li>
+<li>Isolate both layers. Solo each one and note its black level, white point, key direction and shadow direction. Keep targets separate from measured readings.</li>
+<li>Align exposure and colour transforms first. Bring both layers into the same working space, then address overall brightness and casts; do not use edge tools to balance skin colour.</li>
+<li>Match key direction. Compare lit planes and cast shadows on the subject with the background. If they disagree, relight, rebuild the light effect or choose another plate.</li>
+<li>Match hardness. Compare shadow transitions and highlight edges. A hard-light subject in a soft background needs a larger apparent source or diffusion, not a global blur.</li>
+<li>Build contact. Add darkening, occlusion or a cast shadow only near a real contact point, with strength changing by distance. Check a still contact before checking motion.</li>
+<li>Repair the matte last. Leave exaggerated matte views behind and inspect hair, motion blur, transparent materials and occlusions. Zoom to the actual viewing size when magnification matters.</li>
+<li>Run a moving check. Play the test, then alternate the normal viewing size with 100%. Log the failed frame, cause layer and repair node instead of applying more feather everywhere.</li>
+</ol>
+<h3>Light Ratio Matters More Than the Edge</h3>
+<p>Give both layers a credible black level, white point and light ratio before refining translucent edges. Overall brightness differences usually come from capture exposure or the display chain; eroding a matte also removes hair and fingers.</p>
+<h3>Contact Shadow Is What Makes the Subject Sit Down</h3>
+<p>Contact needs a landing point. A standing figure casts a shadow that spreads from the shoe onto the floor; a hand on a table is shadowed on the tabletop. A floating action cannot be explained by painting black beneath it.</p>
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: this is a calculation scenario, not a client project or a measurement. The background is a 3840 by 2160, 24 fps SDR Rec.709 overcast exterior. The foreground is an indoor green-screen plate in the same delivery format. The target is 1920 by 1080 SDR Rec.709. The background key comes from upper left with soft shadows; the foreground key comes from upper right with harder shadows, and the foreground is one stop brighter overall.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Calculation or action</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Confirm both plates are Rec.709 SDR and set the project to 24 fps</td>
+<td>Range and frame-rate mismatch are excluded</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Compare both layers against the same neutral reference; target a one-stop reduction in foreground exposure</td>
+<td>The foreground no longer competes with background highlights</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Compare lit planes and cast shadows; rebuild the foreground key and shadow from upper left</td>
+<td>Key direction now agrees</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Increase the apparent size of the foreground source and soften its shadow transition</td>
+<td>Hardness is closer to the overcast background</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Add a local shadow under each shoe and remove table shadows when the arm leaves the surface</td>
+<td>Contacts are explicit and absent when unsupported</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Test three seconds containing a turn, a hand occlusion and a highlight pass at 24 fps; inspect at 200%</td>
+<td>The test produces frame-addressable observations</td>
+</tr>
+<tr>
+<td>7</td>
+<td>After direction, contact and edges pass, finish the full shot and output 1920 by 1080</td>
+<td>The shot enters full production and final acceptance</td>
+</tr>
+</tbody>
+</table>
+<p>The decision is to rebuild the foreground lighting, not enlarge matte feathering. If the hard shadow cannot be replaced or the background light direction changes within the shot, change the decision: choose another background or reshoot rather than forcing one global grade across the scene.</p>
+<h2 id="section-6">Decision table</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>First action</th>
+<th>Alternative</th>
+<th>How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One layer is globally brighter</td>
+<td>Align working space, then grade overall exposure</td>
+<td>Rebuild the primary grade for that layer</td>
+<td>Black and white levels agree against the same reference</td>
+</tr>
+<tr>
+<td>Lit directions disagree</td>
+<td>Rebuild foreground key and cast shadow</td>
+<td>Use a plate with matching direction</td>
+<td>Identify the lit plane and shadow landing point in each layer</td>
+</tr>
+<tr>
+<td>One is hard and one is soft</td>
+<td>Rebuild the hard layer's shadow transition</td>
+<td>Add a credible hard component to the soft layer</td>
+<td>Compare paused shadow edges, then play the shot</td>
+</tr>
+<tr>
+<td>The subject floats</td>
+<td>Add a local shadow at a real contact</td>
+<td>Reshoot or choose a plate with contact</td>
+<td>Support remains clear in stills and motion</td>
+</tr>
+<tr>
+<td>A pause looks fine but playback tears</td>
+<td>Inspect motion blur and tracking</td>
+<td>Repair the matte in sections or frame by frame</td>
+<td>The failed frame can be reproduced and logged</td>
+</tr>
+<tr>
+<td>Transparent material turns grey</td>
+<td>Inspect premultiplication and edge colour</td>
+<td>Rebuild the transparent section</td>
+<td>Check the isolated edge, then place it back</td>
+</tr>
+<tr>
+<td>The full shot is too costly</td>
+<td>Shorten to a test with the critical action</td>
+<td>Use a proxy to locate the problem</td>
+<td>The test passes before full production</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-7">Failures and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Actual cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The edge is clean but the subject looks pasted</td>
+<td>Key direction or hardness differs between layers</td>
+<td>Return to grade and lighting nodes; match direction and shadows</td>
+</tr>
+<tr>
+<td>The subject turns grey after darkening</td>
+<td>Brightness changed without addressing cast or black level</td>
+<td>Compare a neutral reference in the working space, then correct black level and balance</td>
+</tr>
+<tr>
+<td>A black halo surrounds the feet</td>
+<td>The shadow has no landing point and was painted around the contour</td>
+<td>Remove the ring; retain only the shoe-to-floor contact area</td>
+</tr>
+<tr>
+<td>A table shadow remains after the hand lifts</td>
+<td>A static contact shadow was not tied to the action</td>
+<td>Track it in sections and remove it after departure</td>
+</tr>
+<tr>
+<td>Hair disappears during playback</td>
+<td>The matte missed motion blur or subpixel movement</td>
+<td>Locate the failed frame at magnification; restore blur and inspect tracking</td>
+</tr>
+<tr>
+<td>A bright edge appears during a highlight pass</td>
+<td>Spill or premultiplication order is wrong</td>
+<td>Suppress spill and verify the alpha and edge-colour order</td>
+</tr>
+<tr>
+<td>Foreground grain is heavier</td>
+<td>Grain was added again after compositing</td>
+<td>Keep one grain pass at final delivery scale</td>
+</tr>
+<tr>
+<td>Colour changes when the display LUT changes</td>
+<td>Input transforms or viewing paths differ</td>
+<td>Align colour management before comparing the images</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">Acceptance checklist</h2>
 <ul>
-<li>You can name the key direction in both layers, and they agree.</li>
-<li>Feet and hands have contact shadows; the subject does not float.</li>
-<li>The ten-second test has no obvious sticker edge.</li>
+<li>[ ] Input transforms, working space and viewing transform are recorded and consistent for both plates.</li>
+<li>[ ] Key direction is confirmed by both lit planes and cast shadows, not skin colour alone.</li>
+<li>[ ] Shadow hardness and apparent source size agree without substituting a global blur for lighting.</li>
+<li>[ ] Every contact has a landing point; its effect is removed when the action leaves.</li>
+<li>[ ] The test contains a turn, an occlusion and a moving highlight, and passes at the delivery frame rate.</li>
+<li>[ ] No obvious bright, missing or coloured edge appears at delivery size or 100%.</li>
+<li>[ ] Grain, lens distortion and highlights are not duplicated after compositing.</li>
+<li>[ ] Each failure can be traced to a layer, node or timecode rather than a vague request for more adjustment.</li>
 </ul>
-<!-- V11_DEEPEN -->
-
+<h2 id="section-9">Reusable output</h2>
+<p>Download one copy per shot and record targets, observations and repairs:</p>
+<p><a href="../../../assets/templates/vfx-composite-record.en.md" download>Download the compositing acceptance record template (Markdown)</a></p>
+<p>It includes the input chain, light comparison, contact points, test timecodes, cause layer and final sign-off for production handover.</p>
+<h2 id="section-10">Limits</h2>
+<ul>
+<li>This article covers two-layer compositing. It does not replace tracking, photogrammetry, depth compositing, on-set lighting design or colour certification.</li>
+<li>Resolutions, frame rates, brightness differences and action lengths in the example are calculation conditions, not TVCN measurements or promised software results.</li>
+<li>Light direction can change from shot to shot. Judge each shot rather than copying one direction across a scene.</li>
+<li>Final acceptance uses the agreed delivery colour space, viewing device and target screen. A web preview is only an initial troubleshooting aid.</li>
+</ul>
 <blockquote>
-<p>Intent split: this page covers the practical details of “Compositing: Make Both Layers Believe the Same Light”; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers multi-layer compositing, light matching and contact points after tracking. Read <a href="https://post.tvcn.org/en/article/tracking/">Tracking: Put the Point on Something Real</a> first for the cluster-level motion-data judgement, then return here.</p>
 </blockquote>
-<!-- INTENT_SCOPE -->
-
-<section><h2 id="section-4">Boundary</h2><p>This page only covers “Compositing: Make Both Layers Believe the Same Light”; it does not replace Archive: Open It in Three Years, Archive and Asset Reuse: Make the Next Film Faster, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
+<!-- INTENT_SCOPE --><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../../assets/vfx-composite.jpg" alt="A compositor working with a node graph and green-screen plate" loading="lazy" decoding="async" width="1280" height="720">
     <figcaption><span>The edge is last. Match the light first.</span><span class="mono">AI illustration</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption>
-  </figure><figure class="diagram" data-image-nature="editorial-illustration">
-    <div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / COMP / LIGHT MATCH</div><h3 class="diagram-title">Match four things before the edge</h3></div><span class="mono">TVCN</span></div>
-    <div class="diagram-body"><svg class="diagram-svg" viewBox="0 0 1000 480" role="img" aria-label="Compositing light match">
-      <rect x="50" y="40" width="900" height="398" rx="18" fill="none" class="dg-line" stroke-width="1"></rect>
-      <text x="70" y="76" font-size="16">Foreground and background must believe the same light.</text>
-      <line x1="70" y1="112" x2="930" y2="112" class="dg-line" stroke-width="1"></line>
-      <text x="80" y="140" class="dg-mono dg-muted">CHECK</text>
-      <text x="440" y="140" class="dg-mono dg-muted">PLATE</text>
-      <text x="680" y="140" class="dg-mono dg-accent">FG / COMP</text>
-      <text x="80" y="188" font-size="16">Direction</text>
-      <text x="440" y="188" class="dg-small">left window, down-right</text>
-      <text x="680" y="188" class="dg-accent dg-small">key also from left</text>
-      <text x="80" y="246" font-size="16">Softness</text>
-      <text x="440" y="246" class="dg-small">overcast, soft edge</text>
-      <text x="680" y="246" class="dg-accent dg-small">soften, do not sharpen</text>
-      <text x="80" y="304" font-size="16">Color temp</text>
-      <text x="440" y="304" class="dg-small">5600K, cool</text>
-      <text x="680" y="304" class="dg-accent dg-small">pull FG to 5600K</text>
-      <text x="80" y="362" font-size="16">Grain / edge</text>
-      <text x="440" y="362" class="dg-small">fine grain, slight bloom</text>
-      <text x="680" y="362" class="dg-accent dg-small">same direction, not cleaner</text>
-      <line x1="70" y1="390" x2="930" y2="390" class="dg-line" stroke-width="1"></line>
-      <text x="70" y="418" class="dg-small">Light first, edge second; ten-second test before the full shot.</text>
-    </svg></div>
-    
-    <figcaption>Wrong direction or softness makes a clean edge look pasted. Test ten seconds before the full shot. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption>
   </figure>
     
     
@@ -113,8 +315,8 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-5">Experience note</h2>
-<p>Experience note:This page draws on 3 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Compositing: Make Both Layers Believe the Same Light”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.</p><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
+<h2 id="section-11">Sources / Experience note</h2>
+<p>This page organises reusable compositing decisions and recording methods. It does not claim client projects, external laboratory tests or software benchmark results. No sample measurements are supplied; all values and scenes are calculation examples. Recheck them against the actual material, display chain and delivery specification.</p><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="/article/archive/">Archive: Open It in Three Years <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/archive-reuse/">Archive and Asset Reuse: Make the Next Film Faster <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/sound-post"><span class="mono">PREVIOUS</span>Fix the Noise Before You Build a Mood</a><a href="/article/sound-bridge"><span class="mono">NEXT</span>Let Sound Cross the Cut: J-cuts and L-cuts</a></nav>
   </div>
@@ -123,7 +325,7 @@
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
   <div class="static-footer-inner">
     <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
-    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Fpost" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Fpost" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>

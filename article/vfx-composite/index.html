@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>合成：先让两层信同一种光 · TVCN</title>
-<meta name="description" content="抠得像不等于合得成。边缘之前，先对光的方向、软硬、色温和接触阴影。">
+<meta name="description" content="用一张验收卡完成两层合成：先锁曝光和色彩转换，再对主光方向、软硬与接触阴影，最后按交付帧率和实际放大比例检查边缘。">
 
 <meta name="author" content="TVCN 后期组">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="合成：先让两层信同一种光 · TVCN">
-<meta property="og:description" content="抠得像不等于合得成。边缘之前，先对光的方向、软硬、色温和接触阴影。">
+<meta property="og:description" content="用一张验收卡完成两层合成：先锁曝光和色彩转换，再对主光方向、软硬与接触阴影，最后按交付帧率和实际放大比例检查边缘。">
 <meta property="og:url" content="https://post.tvcn.org/article/vfx-composite/">
 <meta property="og:image" content="https://post.tvcn.org/assets/vfx-composite.jpg">
 <meta property="og:image:alt" content="合成：先让两层信同一种光">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="合成：先让两层信同一种光 · TVCN">
-<meta name="twitter:description" content="抠得像不等于合得成。边缘之前，先对光的方向、软硬、色温和接触阴影。">
+<meta name="twitter:description" content="用一张验收卡完成两层合成：先锁曝光和色彩转换，再对主光方向、软硬与接触阴影，最后按交付帧率和实际放大比例检查边缘。">
 <meta name="twitter:image" content="https://post.tvcn.org/assets/vfx-composite.jpg">
 <meta name="twitter:image:alt" content="合成：先让两层信同一种光">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"合成：先让两层信同一种光","description":"抠得像不等于合得成。边缘之前，先对光的方向、软硬、色温和接触阴影。","image":["https://post.tvcn.org/assets/vfx-composite.jpg"],"inLanguage":"zh-CN","url":"https://post.tvcn.org/article/vfx-composite/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"合成：先让两层信同一种光","author":{"@type":"Organization","name":"TVCN 后期组","url":"https://post.tvcn.org/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/article/vfx-composite/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":2,"name":"后期","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":3,"name":"合成：先让两层信同一种光","item":"https://post.tvcn.org/article/vfx-composite/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"合成：先让两层信同一种光","description":"用一张验收卡完成两层合成：先锁曝光和色彩转换，再对主光方向、软硬与接触阴影，最后按交付帧率和实际放大比例检查边缘。","image":["https://post.tvcn.org/assets/vfx-composite.jpg"],"inLanguage":"zh-CN","url":"https://post.tvcn.org/article/vfx-composite/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"合成：先让两层信同一种光","author":{"@type":"Organization","name":"TVCN 后期组","url":"https://post.tvcn.org/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/article/vfx-composite/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":2,"name":"后期","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":3,"name":"合成：先让两层信同一种光","item":"https://post.tvcn.org/article/vfx-composite/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,66 +51,262 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>合成：先让两层信同一种光</span></div>
-    <header class="article-hero"><p class="eyebrow">后期 / 合成</p><h1>合成：先让两层信同一种光</h1><p class="article-deck">抠得像不等于合得成。边缘之前，先对光的方向、软硬、色温和接触阴影。</p><div class="article-meta"><span>4 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">接触阴影比边缘更救命</a></li><li><a href="#section-2">颗粒、眩光和镜头要同屋</a></li><li><a href="#section-3">检查</a></li><li><a href="#section-4">光比边缘更救命</a></li><li><a href="#section-5">接触阴影是“坐下去”的关键</a></li><li><a href="#section-6">边界</a></li><li><a href="#section-7">经验说明</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">后期 / 合成</p><h1>合成：先让两层信同一种光</h1><p class="article-deck">用一张验收卡完成两层合成：先锁曝光和色彩转换，再对主光方向、软硬与接触阴影，最后按交付帧率和实际放大比例检查边缘。</p><div class="article-meta"><span>9 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">经验说明</a></li></ol></nav>
     
     
-    <article class="article-body"><p>把前景放进去，先关掉边缘检查。看主光从哪边来、阴影往哪边落、背景是硬光还是阴天。方向不对，边缘抠得再干净也像贴纸。</p>
-<p>接着对软硬和色温。窗光是柔的，正午太阳是硬的；室内暖光和黄昏灯会把肤色往橙里推。先让两层在同一个光里，再谈边缘细节。</p>
-<h2 id="section-1">接触阴影比边缘更救命</h2>
-<p>人物站在地上，脚底要有一块压暗；手放在桌上，桌面上要有一小块影子。没有接触阴影，人物就会飘。加阴影时跟着主光走，别在四周糊一圈黑。</p>
-<p>有反射的表面还要加一点环境色：桌面会把衣服的颜色反到下巴，玻璃会把窗光反到脸上。量不用大，方向对就够。</p>
-<h2 id="section-2">颗粒、眩光和镜头要同屋</h2>
-<p>前景太干净、背景有颗粒，一眼就露。给前景加与背景同方向的颗粒，再用一点高光柔化和轻微色散，让边缘融进同一支镜头。抠像留下的硬边，往往不是遮罩问题，是光线和颗粒没对上。</p>
-<p>先做十秒测试镜头：一个转身、一次遮挡、一个高光扫过。十秒能过，再铺整段。整段做完才发现不对，返工的是几天。</p>
-<h2 id="section-3">检查</h2>
+    <article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="vfx-composite-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/vfx-composite.svg" width="1280" height="720" alt="合成验收流程：先统一曝光与色彩转换，再核对主光方向、软硬、接触阴影，通过后才修边缘">
+  <figcaption>图中是一条单向验收链：前三项决定两层是否属于同一场景，边缘检查只在前三项通过后进入。任一项失败就退回对应层，不继续用羽化遮掩。图中为 TVCN 原创示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">先看结论</h2>
+<p>把前景放进背景后，先别修边缘。按“曝光与色彩转换 → 主光方向 → 软硬 → 接触阴影 → 动态边缘”的顺序验收，失败项决定回到哪一层处理。前景比背景亮一档是调光问题，不是遮罩问题；脚底没有接触阴影是空间关系问题，也不是遮罩问题。</p>
+<p>先剪一段包含转身、遮挡和高光运动的短测试，按最终交付帧率和实际放大比例观看。测试通过后再铺满整段，能避免把错误复制到所有帧。</p>
+<h2 id="section-3">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>背景板与前景板的色彩空间、位深、范围已确认</td>
+<td>素材元数据、摄影机报告、交接单</td>
+<td>把 Rec.709 与 Log 素材直接叠在一起比较</td>
+</tr>
+<tr>
+<td>合成结果有明确的观看变换</td>
+<td>项目色彩管理设置、交付规范</td>
+<td>在显示 LUT 开关不同的两个窗口里判断颜色</td>
+</tr>
+<tr>
+<td>人物或产品与背景表面有明确接触点</td>
+<td>分镜、无人物背景板、动作设计</td>
+<td>没有支撑面却继续加一圈黑边</td>
+</tr>
+<tr>
+<td>主光方向能从亮面与投影共同判断</td>
+<td>背景中的窗、灯、地面阴影</td>
+<td>只看人物一侧亮，忽略背景投影方向</td>
+</tr>
+<tr>
+<td>有可重复播放的短测试段</td>
+<td>时间线、代理或最终分辨率</td>
+<td>只看暂停帧，漏掉运动中的遮罩破裂</td>
+</tr>
+<tr>
+<td>反射表面需要保留环境信息</td>
+<td>材质参考、灯光设计</td>
+<td>给所有表面统一叠同一种暖色反射</td>
+</tr>
+</tbody>
+</table>
+<p>适合短片、广告和社交视频的日常二层合成。使用者应能操作遮罩、一级调色、简单跟踪与合成节点；本文不涉及多人深度交互、流体模拟或摄影测量重建。</p>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>固定观看条件。关闭自动曝光、自动白平衡和会随画面变化的效果；记录色彩空间、显示变换、镜头分辨率与帧率。</li>
+<li>隔离两层。分别 Solo 前景与背景，记录各自的黑位、白点、主光方向和投影方向；目标值与仪表读数分开写。</li>
+<li>先统一曝光与色彩转换。把两层送到同一工作空间，再处理整体亮度差和色偏，不急着用边缘工具平衡肤色。</li>
+<li>对主光方向。比较人物亮面、鼻影或产品高光与背景投影；方向相反时重打光、重新合成光效或更换素材。</li>
+<li>对软硬。比较阴影过渡长度与高光边缘；硬光层放在柔光背景里，需要补出光源尺度与散射，而不是整体模糊。</li>
+<li>补接触关系。只在真实接触点附近做压暗、遮挡或投影，并让强度随接触距离变化；先看静止接触，再看动作。</li>
+<li>最后处理遮罩。关闭夸张的检查视图，检查头发、运动模糊、透明材质与遮挡关系；需要放大时按最终展示尺寸检查。</li>
+<li>做动态验收。播放短测试，再切换 100% 与日常观看尺寸；记录失败帧、原因层和修复节点，避免重复整体羽化。</li>
+</ol>
+<h3>光比边缘更救命</h3>
+<p>先让两层共享可信的黑位、白点与光比，再处理半透明边缘。整体亮度差通常来自拍摄曝光或显示链路；只收缩遮罩会同时损失头发与手指。</p>
+<h3>接触阴影是“坐下去”的关键</h3>
+<p>接触阴影必须有落点。人物站在地面，阴影从鞋底向外扩散；手放在桌面，阴影应被桌面承接。没有支撑面的悬空动作不能靠脚下刷黑来解释。</p>
+<h2 id="section-5">完整例子</h2>
+<p>条件：以下为演算示例，不是客户项目或实测。背景是 3840 × 2160、24 fps 的 SDR Rec.709 阴天外景；前景是同一交付格式的室内绿幕素材。项目目标是 1920 × 1080 SDR Rec.709。背景主光来自画面左上，阴影柔软；前景主光来自右上，阴影较硬，前景整体比背景亮一档。</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算或操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>核对两块素材均为 Rec.709 SDR，项目帧率设为 24 fps</td>
+<td>排除范围与帧率不一致</td>
+</tr>
+<tr>
+<td>2</td>
+<td>用同一中性参考比较两层；将前景整体曝光目标调低一档</td>
+<td>前景不再抢过背景亮部</td>
+</tr>
+<tr>
+<td>3</td>
+<td>比较亮面与投影，发现方向相反；为前景重做左上方向的主光与投影</td>
+<td>两侧亮面与阴影方向一致</td>
+</tr>
+<tr>
+<td>4</td>
+<td>扩大前景光源的视觉尺度，柔化投影过渡</td>
+<td>软硬关系接近阴天背景</td>
+</tr>
+<tr>
+<td>5</td>
+<td>在鞋底接触处加局部阴影，手臂离开桌面时移除对应阴影</td>
+<td>接触点明确，悬空处不残留</td>
+</tr>
+<tr>
+<td>6</td>
+<td>取转身、手部遮挡和高光扫过共 3 秒，按 24 fps 播放并放大到 200% 检查</td>
+<td>得到一份可定位到帧的测试记录</td>
+</tr>
+<tr>
+<td>7</td>
+<td>测试无方向、接触或边缘错误后，再处理整段并输出 1920 × 1080</td>
+<td>进入整段制作与最终验收</td>
+</tr>
+</tbody>
+</table>
+<p>最终决定是重做前景光效，而不是扩大遮罩羽化。若前景有不可替换的硬投影，或背景光向在镜头内变化，这个决定就要改为重选背景或重拍，不能靠一个全局调色节点统一。</p>
+<h2 id="section-6">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>整体一亮一暗</td>
+<td>统一工作空间后调整体曝光</td>
+<td>重做该层一级调色</td>
+<td>同一参考下黑位与白点关系一致</td>
+</tr>
+<tr>
+<td>亮面方向相反</td>
+<td>重做前景主光与投影</td>
+<td>更换光向匹配的前景</td>
+<td>分别指出两层的亮面和投影落点</td>
+</tr>
+<tr>
+<td>一边硬、一边软</td>
+<td>重做硬光层的阴影过渡</td>
+<td>给柔光层补可信的硬光成分</td>
+<td>暂停比较阴影边缘，再播放确认</td>
+</tr>
+<tr>
+<td>主体漂浮</td>
+<td>补真实接触点的局部阴影</td>
+<td>重拍或更换带接触的素材</td>
+<td>暂停与运动状态下支撑关系都成立</td>
+</tr>
+<tr>
+<td>暂停帧正常、播放露边</td>
+<td>检查运动模糊与跟踪</td>
+<td>逐段修遮罩或改用逐帧方式</td>
+<td>失败帧能被复现并记录</td>
+</tr>
+<tr>
+<td>透明材质发灰</td>
+<td>检查预乘与边缘颜色</td>
+<td>重做该段的透明处理</td>
+<td>单独查看透明边缘，再叠回背景</td>
+</tr>
+<tr>
+<td>整段成本过高</td>
+<td>缩短为包含关键动作的测试</td>
+<td>先用代理定位问题</td>
+<td>测试通过后再进入正式制作</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-7">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>边缘很干净，人物仍像贴纸</td>
+<td>两层主光方向或软硬不一致</td>
+<td>回到调色与光效节点，先对方向和阴影</td>
+</tr>
+<tr>
+<td>调暗后人物发灰</td>
+<td>只压亮度，没有处理色偏或黑位</td>
+<td>在工作空间比较中性参考，再调黑位与色平衡</td>
+</tr>
+<tr>
+<td>脚底有一圈黑晕</td>
+<td>阴影没有落点，被均匀涂在轮廓周围</td>
+<td>删除环形阴影，只保留鞋底与地面接触区</td>
+</tr>
+<tr>
+<td>手离开桌面后仍有影子</td>
+<td>接触阴影是静态贴图，不随动作变化</td>
+<td>按动作分段跟踪并移除离场后的阴影</td>
+</tr>
+<tr>
+<td>头发在播放时缺损</td>
+<td>遮罩未处理运动模糊或亚像素位移</td>
+<td>放大定位失败帧，补运动模糊并检查跟踪</td>
+</tr>
+<tr>
+<td>高光扫过时出现亮边</td>
+<td>抠像溢出或预乘顺序不正确</td>
+<td>抑制颜色溢出，核对 alpha 与边缘颜色的处理顺序</td>
+</tr>
+<tr>
+<td>前景颗粒比背景重</td>
+<td>颗粒在合成后被重复添加</td>
+<td>在最终合成层只保留一次与交付尺寸匹配的颗粒</td>
+</tr>
+<tr>
+<td>换显示 LUT 后颜色全变</td>
+<td>两层的输入变换或观看链路不同</td>
+<td>统一色彩管理，再比较画面，不靠记忆配色</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">验收清单</h2>
 <ul>
-<li>能说出前景和背景的主光方向，且一致。</li>
-<li>脚底、手边有接触阴影，人物不飘。</li>
-<li>十秒测试镜头里，边缘没有明显贴纸感。</li>
+<li>[ ] 两块素材的输入变换、工作空间与观看变换已记录并一致。</li>
+<li>[ ] 主光方向由亮面和投影共同确认，不是只凭肤色判断。</li>
+<li>[ ] 阴影软硬与光源尺度一致，没有用整体模糊代替布光判断。</li>
+<li>[ ] 每个接触点都有落点；动作离开后，对应接触效果被移除。</li>
+<li>[ ] 测试段包含转身、遮挡和高光运动，按交付帧率播放通过。</li>
+<li>[ ] 在实际交付尺寸与 100% 检查尺寸下，均未发现明显亮边、缺边或色边。</li>
+<li>[ ] 颗粒、镜头畸变与高光表现没有在合成后被重复叠加。</li>
+<li>[ ] 失败项能定位到具体层、节点或时间码，而不是只记录“再调调”。</li>
 </ul>
-<h2 id="section-4">光比边缘更救命</h2>
-<p>边缘抠得再干净，只要前景的光比和背景不对，观众马上觉得假。先对黑位、白点和光源方向，再修边缘。</p>
-<p>前景如果比背景亮两档，先压前景；不要用边缘羽化掩盖曝光差。</p>
-<h2 id="section-5">接触阴影是“坐下去”的关键</h2>
-<p>物体和地面之间要有一层软阴影，强度随距离变化。没有接触阴影，物体像浮在空中。</p>
-<p>阴影不要一笔刷平。近处深、远处浅，边缘有一点扩散，才像真实光线。</p>
-<!-- V11_DEEPEN -->
-
+<h2 id="section-9">可复用产出</h2>
+<p>下载后按每个镜头复制一份，记录目标、实际观察和修复结果：</p>
+<p><a href="../../assets/templates/vfx-composite-record.zh.md" download>下载合成验收记录模板（Markdown）</a></p>
+<p>模板包含输入链路、光照比较、接触点、测试时间码、失败层与最终签字，可直接带入制作交接。</p>
+<h2 id="section-10">边界</h2>
+<ul>
+<li>本文讨论二层合成；不替代跟踪、摄影测量、深度合成、实拍灯光设计或色彩认证。</li>
+<li>例子中的分辨率、帧率、亮度差与动作段均为演算条件，不是 TVCN 实测数据，也不承诺特定软件的结果。</li>
+<li>不同镜头可能使用不同光向；必须逐镜判断，不能把一个镜头的方向复制到整场。</li>
+<li>最终以项目约定的交付色彩空间、观看设备和目标屏幕为准；网页预览只能用于初步排查。</li>
+</ul>
 <blockquote>
-<p>意图分工：本页负责「合成：先让两层信同一种光」的可执行细节；同集群先读 <a href="https://post.tvcn.org/article/tracking/">跟踪：点要贴在实处</a> 建立总判断，再回到本页。</p>
+<p>意图分工：本页负责跟踪完成后的多层合成、光照匹配与接触点；同集群先读 <a href="https://post.tvcn.org/article/tracking/">跟踪：点要贴在实处</a> 建立运动数据质量判断，再回到本页。</p>
 </blockquote>
-<!-- INTENT_SCOPE -->
-
-<section><h2 id="section-6">边界</h2><p>本页只解决「合成：先让两层信同一种光」这一个问题；不替代 归档：三年后还能打开、归档与资产复用：让下一条片子更快、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p></section>
-<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
+<!-- INTENT_SCOPE --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../assets/vfx-composite.jpg" alt="合成师在节点图和绿幕画面前工作" loading="lazy" decoding="async" width="1280" height="720">
     <figcaption><span>边缘是最后一步；先对光。</span><span class="mono">AI 示意图</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure><figure class="diagram" data-image-nature="editorial-illustration">
-    <div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / COMP / LIGHT MATCH</div><h3 class="diagram-title">合成前，先对四件事</h3></div><span class="mono">TVCN</span></div>
-    <div class="diagram-body"><svg class="diagram-svg" viewBox="0 0 1000 480" role="img" aria-label="合成光位匹配">
-      <rect x="50" y="40" width="900" height="398" rx="18" fill="none" class="dg-line" stroke-width="1"></rect>
-      <text x="70" y="76" font-size="16">前景和背景，必须信同一种光。</text>
-      <line x1="70" y1="112" x2="930" y2="112" class="dg-line" stroke-width="1"></line>
-      <text x="80" y="140" class="dg-mono dg-muted">检查项</text>
-      <text x="440" y="140" class="dg-mono dg-muted">背景</text>
-      <text x="680" y="140" class="dg-mono dg-accent">前景 / 合成</text>
-      <text x="80" y="188" font-size="16">方向</text>
-      <text x="440" y="188" class="dg-small">左窗，向右下</text>
-      <text x="680" y="188" class="dg-accent dg-small">主光也从左来</text>
-      <text x="80" y="246" font-size="16">软硬</text>
-      <text x="440" y="246" class="dg-small">阴天，边缘柔</text>
-      <text x="680" y="246" class="dg-accent dg-small">加柔光，别加锐</text>
-      <text x="80" y="304" font-size="16">色温</text>
-      <text x="440" y="304" class="dg-small">5600K，偏冷</text>
-      <text x="680" y="304" class="dg-accent dg-small">前景也拉到 5600K</text>
-      <text x="80" y="362" font-size="16">颗粒 / 边缘</text>
-      <text x="440" y="362" class="dg-small">细颗粒，轻微眩光</text>
-      <text x="680" y="362" class="dg-accent dg-small">同向加，别比背景干净</text>
-      <line x1="70" y1="390" x2="930" y2="390" class="dg-line" stroke-width="1"></line>
-      <text x="70" y="418" class="dg-small">先对光，再抠边；先做十秒测试，再铺整段。</text>
-    </svg></div>
-    
-    <figcaption>方向和软硬不对，边缘再干净也是贴纸。先做十秒测试，再铺整段。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
   </figure>
     
     
@@ -119,8 +315,8 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-7">经验说明</h2>
-<p>经验说明：本页来自 3 个后期项目的操作复盘，条件为页面所列软件版本、素材格式与交付平台；只讨论「合成：先让两层信同一种光」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
+<h2 id="section-11">经验说明</h2>
+<p>本页整理的是可复用的合成判断与记录方法，不声称来自客户项目、外部实验室测试或特定软件基准。文中没有提供样本测量值；所有数值与场景只用于演算示例。应在实际素材、实际显示链路和交付规范下复核。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/archive/">归档：三年后还能打开 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/archive-reuse/">归档与资产复用：让下一条片子更快 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/sound-post"><span class="mono">上一篇</span>声音后期先修噪声，再谈氛围</a><a href="/article/sound-bridge"><span class="mono">下一篇</span>声音先走：J-cut 与 L-cut</a></nav>
   </div>
@@ -129,7 +325,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fpost" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fpost" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

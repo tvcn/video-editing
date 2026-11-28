@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>Color: Match First, Style Second · TVCN</title>
-<meta name="description" content="Fix white balance, exposure, and shot matching before LUTs and looks. If shots do not match, more style only makes it messier.">
+<meta name="description" content="Confirm input, display and delivery spaces, then use gray-card regions to separate cast from luminance; match shots before sharing one look node and keep a corr">
 
 <meta name="author" content="TVCN Post Desk">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Color: Match First, Style Second · TVCN">
-<meta property="og:description" content="Fix white balance, exposure, and shot matching before LUTs and looks. If shots do not match, more style only makes it messier.">
+<meta property="og:description" content="Confirm input, display and delivery spaces, then use gray-card regions to separate cast from luminance; match shots before sharing one look node and keep a corr">
 <meta property="og:url" content="https://post.tvcn.org/en/article/color/">
 <meta property="og:image" content="https://post.tvcn.org/assets/color-suite.jpg">
 <meta property="og:image:alt" content="Color: Match First, Style Second">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Color: Match First, Style Second · TVCN">
-<meta name="twitter:description" content="Fix white balance, exposure, and shot matching before LUTs and looks. If shots do not match, more style only makes it messier.">
+<meta name="twitter:description" content="Confirm input, display and delivery spaces, then use gray-card regions to separate cast from luminance; match shots before sharing one look node and keep a corr">
 <meta name="twitter:image" content="https://post.tvcn.org/assets/color-suite.jpg">
 <meta name="twitter:image:alt" content="Color: Match First, Style Second">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Color: Match First, Style Second","description":"Fix white balance, exposure, and shot matching before LUTs and looks. If shots do not match, more style only makes it messier.","image":["https://post.tvcn.org/assets/color-suite.jpg"],"inLanguage":"en","url":"https://post.tvcn.org/en/article/color/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"Color: Match First, Style Second","author":{"@type":"Organization","name":"TVCN Post Desk","url":"https://post.tvcn.org/en/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/en/article/color/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Post","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Color: Match First, Style Second","item":"https://post.tvcn.org/en/article/color/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Color: Match First, Style Second","description":"Confirm input, display and delivery spaces, then use gray-card regions to separate cast from luminance; match shots before sharing one look node and keep a corr","image":["https://post.tvcn.org/assets/color-suite.jpg"],"inLanguage":"en","url":"https://post.tvcn.org/en/article/color/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"Color: Match First, Style Second","author":{"@type":"Organization","name":"TVCN Post Desk","url":"https://post.tvcn.org/en/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/en/article/color/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Post","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Color: Match First, Style Second","item":"https://post.tvcn.org/en/article/color/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,43 +51,269 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://post.tvcn.org/">Post</a><span>/</span><span>Color: Match First, Style Second</span></div>
-    <header class="article-hero"><p class="eyebrow">Post / Color</p><h1>Color: Match First, Style Second</h1><p class="article-deck">Fix white balance, exposure, and shot matching before LUTs and looks. If shots do not match, more style only makes it messier.</p><div class="article-meta"><span>3 min read · Intermediate</span><span><a href="https://tvcn.org/en/about/#desk-post">TVCN Post Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Match the shots first</a></li><li><a href="#section-2">Skin is the anchor</a></li><li><a href="#section-3">One direction of style</a></li><li><a href="#section-4">Three checks</a></li><li><a href="#section-5">Boundary</a></li><li><a href="#section-6">Experience note</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">Post / Color</p><h1>Color: Match First, Style Second</h1><p class="article-deck">Confirm input, display and delivery spaces, then use gray-card regions to separate cast from luminance; match shots before sharing one look node and keep a correction record for every shot.</p><div class="article-meta"><span>12 min read · Intermediate</span><span><a href="https://tvcn.org/en/about/#desk-post">TVCN Post Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Task and answer</a></li><li><a href="#section-3">When to use it</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example: diagnose four shots with gray-card regions</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failures and fixes</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Boundary</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">Experience note</a></li></ol></nav>
     
     
-    <article class="article-body"><h2 id="section-1">Match the shots first</h2>
-<p>In one scene, shots may come from different times, lenses, and white balance. View them side by side and bring exposure, temperature, and contrast close before anything else.</p>
-<p>Matching does not mean identical; it means the cut is invisible. Half a stop of face brightness makes the audience feel a jump.</p>
-<h2 id="section-2">Skin is the anchor</h2>
-<p>Audiences are most sensitive to skin. Keep faces from going green, gray, or too red before choosing an overall warm or cool look. The skin line on a scope is more reliable than mood.</p>
-<p>A look can lean, but skin must stay consistent within a scene. Ads can be cool, docs can be warm, but one film cannot have two skin tones.</p>
-<h2 id="section-3">One direction of style</h2>
-<p>Style is not maxing every tool. Pick one direction: low saturation, high contrast, cool shadows, warm highlights, or the reverse. Let the other controls serve it.</p>
-<p>A LUT is a starting point, not a finish. After applying it, return to primary correction and check crushed shadows and clipped highlights.</p>
-<h2 id="section-4">Three checks</h2>
-<ul>
-<li>Face brightness and temperature match within a scene.</li>
-<li>White objects read neutral.</li>
-<li>The look has one main direction, not a new one per shot.</li>
-</ul>
-<!-- V11_DEEPEN -->
+    <article class="article-body"><!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="color-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/color-en.svg" width="1280" height="720" alt="Color decision diagram: verify input, display and delivery spaces, diagnose cast and luminance with a gray-card region, match shots, share one look node, then verify against targets.">
+  <figcaption>Inspect the pipeline first, then the gray card and scopes; return cast to white balance and luminance to exposure, and open the shared look only after matching. Original TVCN process diagram, not a measured image. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">Task and answer</h2>
+<p>The color task is to make shots in one scene continuous under controlled viewing conditions, then let style serve the story rather than giving every shot its own settings. The order is to verify input, display and delivery spaces; separate cast from luminance; match exposure, white balance, contrast and skin; then apply one shared look node. If a stage fails, do not hide it with a stronger LUT.</p>
+<p>The gray-card regions and character below are fictional teaching examples. The numbers demonstrate how to reason about cast versus luminance. They are not measurements or claims about a camera, display or software output.</p>
+<h2 id="section-3">When to use it</h2>
+<table>
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm it</th>
+<th>Common mistake or limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source color space, gamma and camera model are known</td>
+<td>Camera report, metadata, menus or production log</td>
+<td>Applying one Rec.709 LUT to every Log source</td>
+</tr>
+<tr>
+<td>Working, display and delivery spaces are separate</td>
+<td>Project color management, monitoring and delivery specification</td>
+<td>Stacking monitoring and output LUTs twice</td>
+</tr>
+<tr>
+<td>A reliable neutral reference exists</td>
+<td>Same-scene gray card, white-balance card or confirmed neutral object</td>
+<td>Substituting a white wall, clothing or remembered white for a gray card</td>
+</tr>
+<tr>
+<td>Viewing conditions are stable</td>
+<td>Calibration record, ambient light, display brightness and angle</td>
+<td>Making final skin decisions on an uncalibrated office display</td>
+</tr>
+<tr>
+<td>Original nodes and corrections remain traceable</td>
+<td>Node tree, stills, version names and parameter log</td>
+<td>Delivering only an attractive screenshot that cannot be reproduced</td>
+</tr>
+<tr>
+<td>The target and delivery standard are explicit</td>
+<td>Director reference, platform specification or mastering requirement</td>
+<td>Chasing HDR, Rec.709 and cinema looks without a common acceptance basis</td>
+</tr>
+</tbody>
+</table>
+<p>Use this for narrative and commercial shorts that need multi-shot matching when source information is reliable. If white balance failed severely and no neutral reference survives, assess whether a gray card, pickup or trusted same-scene shot can be recovered; this page does not promise lossless repair of every cast.</p>
+<h2 id="section-4">How to do it</h2>
+<ol>
+<li>Lock the pipeline. Confirm each shot's input transform, then the working space, monitoring display transform and output transform; disable duplicate or unexplained LUTs and record node order.</li>
+<li>Choose a reference shot. Prefer natural skin, complete exposure, clear direction and no temporary look. Do not choose the prettiest or darkest shot as the baseline.</li>
+<li>Select a neutral region. Sample a gray card or neutral object while avoiding highlights, shadows, texture and reflections. Without a field card, mark the judgement as lower confidence.</li>
+<li>Separate cast from luminance. Check whether channels move together or only some depart; then inspect waveform or shadow, midtone and highlight distribution. Channel differences suggest cast; overall lightness suggests exposure.</li>
+<li>Correct white balance before exposure. Remove visible cast with the neutral reference, then match subject luminance. Do not use saturation and contrast to solve both problems simultaneously.</li>
+<li>Match shots side by side. Compare face, gray card, white and black points, and key-to-fill direction. Performance and composition may differ, but unexplained jumps should disappear.</li>
+<li>Build a shared look node. After matching, copy one look node across the shot group and retain exceptions only at motivated story turns, with a written reason.</li>
+<li>Verify for delivery. Return to the reference display and correct output transform; inspect continuity, gray scale, skin, brand color and clipping, then check an exported sample in the target viewing environment.</li>
+</ol>
+<p>Matching precedes style because a look changes channels and tonal relationships together. Matching after style makes every shot chase a different filter. Controls multiply while continuity and skin may still deteriorate.</p>
+<h2 id="section-5">Worked example: diagnose four shots with gray-card regions</h2>
+<p>Conditions: a fictional rainy-night interior scene with four shots compared in one working space through the same Rec.709 display transform. Regions of interest are normalized three-channel readings from the same gray card; A is the reference. Values are teaching assumptions, not measurements. Project acceptance targets are a gray-card channel range no greater than 0.02, subject midtones within 2 IRE of the reference and no new highlight or shadow clipping.</p>
+<table>
+<thead>
+<tr>
+<th>Shot</th>
+<th>Gray-card ROI R / G / B</th>
+<th style="text-align: right;">Channel mean</th>
+<th>Difference from A</th>
+<th>Diagnosis</th>
+<th>First correction</th>
+<th>Verification target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A reference</td>
+<td>0.50 / 0.50 / 0.50</td>
+<td style="text-align: right;">0.500</td>
+<td>0 / 0 / 0</td>
+<td>Neutral and stable</td>
+<td>Lock as baseline; add no look</td>
+<td>Preserve card-to-subject relationship</td>
+</tr>
+<tr>
+<td>B cool and dark</td>
+<td>0.43 / 0.45 / 0.49</td>
+<td style="text-align: right;">0.457</td>
+<td>−0.07 / −0.05 / −0.01</td>
+<td>Blue is relatively higher while all channels are low</td>
+<td>Neutralize balance first; try +0.3 stop as an exposure starting point</td>
+<td>Channel range≤0.02; midtone close to A</td>
+</tr>
+<tr>
+<td>C warm and dark</td>
+<td>0.47 / 0.45 / 0.43</td>
+<td style="text-align: right;">0.450</td>
+<td>−0.03 / −0.05 / −0.07</td>
+<td>Red is relatively higher and overall lightness is low</td>
+<td>Reduce warmth first; try +0.2 stop as an exposure starting point</td>
+<td>Channel range≤0.02; do not repair warmth with saturation</td>
+</tr>
+<tr>
+<td>D magenta and bright</td>
+<td>0.52 / 0.48 / 0.49</td>
+<td style="text-align: right;">0.497</td>
+<td>+0.02 / −0.02 / −0.01</td>
+<td>Red-green difference creates magenta; mean is close to A</td>
+<td>Reduce magenta first; try −0.1 stop as an exposure starting point</td>
+<td>Channel range≤0.02; no highlight cast from darkening</td>
+</tr>
+</tbody>
+</table>
+<p>Calculation: B's channel range is 0.49−0.43=0.06, so it is not merely dark; its mean of 0.457 is 0.043 below A, so luminance still needs attention after balance. D's mean is only 0.003 below A but its channel range is 0.04, so simply brightening it cannot work. The +0.3, +0.2 and −0.1 stop values are starting control positions. Verification targets decide the result; control values are not measurement conclusions.</p>
+<p>After all four shots pass neutral, luminance and contrast matching, share one teaching look node: saturation 0.90 and contrast 1.05. Recheck skin, brand color, highlights and shadows across A–D. If one shot drifts because of source differences, return to its primary correction rather than applying another unique LUT.</p>
+<h2 id="section-6">Decision table</h2>
+<table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>First action</th>
+<th>Alternative</th>
+<th>How to verify</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gray-card channels rise or fall together</td>
+<td>Match exposure and contrast first</td>
+<td>Check for a different input gamma</td>
+<td>Waveform midtones and highlights approach the reference</td>
+</tr>
+<tr>
+<td>Only one channel departs visibly</td>
+<td>Adjust white balance or tint first</td>
+<td>Check mixed light and gray-card contamination</td>
+<td>The neutral ROI channel range narrows</td>
+</tr>
+<tr>
+<td>Every Log shot turns gray after one LUT</td>
+<td>Disable the look and verify input transforms shot by shot</td>
+<td>Establish a manual baseline from a same-scene card</td>
+<td>Neutral reference holds with the LUT disabled</td>
+</tr>
+<tr>
+<td>One person's skin changes between shots</td>
+<td>Compare card, light direction and exposure</td>
+<td>Use a limited secondary correction with a logged mask</td>
+<td>Continuous playback shows no unexplained skin jump</td>
+</tr>
+<tr>
+<td>Shadows match but faces turn gray</td>
+<td>Check black level and contrast compression</td>
+<td>Reduce look contrast and preserve primary correction</td>
+<td>Shadow structure and facial modeling survive together</td>
+</tr>
+<tr>
+<td>A story turn requires a visible change</td>
+<td>Establish a new baseline at that turn</td>
+<td>Reinforce it with lighting, framing or composition</td>
+<td>Viewers understand the change as intentional</td>
+</tr>
+<tr>
+<td>Display and export disagree</td>
+<td>Verify display and output transforms</td>
+<td>Replay a reference file on the target device</td>
+<td>Reference and master follow the same transform chain</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-7">Failures and fixes</h2>
+<table>
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Actual cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Every Log shot turns gray under the same LUT</td>
+<td>Different input gamma or gamut shares one display transform</td>
+<td>Disable the look, confirm each camera's input transform, then unify the working space</td>
+</tr>
+<tr>
+<td>The card looks neutral but skin is green</td>
+<td>The card region is affected by nearby light, reflection or a secondary selection</td>
+<td>Use a clean ROI or reference shot, inspect card lighting and redo white balance</td>
+</tr>
+<tr>
+<td>Two shots never match and shadows turn red</td>
+<td>Contrast, saturation and style compensate for white-balance and exposure errors</td>
+<td>Reset derived nodes; correct neutral, exposure and contrast in that order</td>
+</tr>
+<tr>
+<td>The client sees wrong color while the suite looks correct</td>
+<td>Display transform, calibration or viewing environment differs</td>
+<td>Supply a reference still and display notes; compare under matched conditions</td>
+</tr>
+<tr>
+<td>Every shot in a scene has a different look</td>
+<td>Per-shot LUTs replace a shared node or motivated exceptions</td>
+<td>Return to the matched master node and log any story-driven exception</td>
+</tr>
+<tr>
+<td>Crushed shadows accompany bright color blocks</td>
+<td>Excess black-level lowering, source clipping or a wrong output transform</td>
+<td>Restore primary headroom, inspect source and output clipping, and avoid masking with a secondary</td>
+</tr>
+<tr>
+<td>The vectorscope skin line aligns but skin still looks wrong</td>
+<td>A skin line is treated as universal despite light, reference and viewing conditions</td>
+<td>Compare neutral ROI, reference shot and actual display together; record the basis</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">Acceptance checklist</h2>
+<ul>
+<li>[ ] Input, working, display and output transforms are recorded for every shot.</li>
+<li>[ ] Neutral references have plausible channel relations; cast and luminance are not fixed with one control.</li>
+<li>[ ] Continuous playback shows no unexplained face-luminance or temperature jumps within a scene.</li>
+<li>[ ] Shadows, midtones and highlights retain detail without new clipping or color bands.</li>
+<li>[ ] The shared look has only explicit story-turn exceptions, each with a reference still and reason.</li>
+<li>[ ] Brand, product and important memory colors are checked against project references rather than the skin line alone.</li>
+<li>[ ] Correction nodes, parameters, versions and reference stills reproduce the result; originals and proxies relink correctly.</li>
+<li>[ ] An exported sample is verified on the target display and playback path instead of treating the suite display as the only standard.</li>
+</ul>
+<h2 id="section-9">Reusable output</h2>
+<p>The template separates pipeline details, reference shot, neutral ROI, cast and luminance diagnosis, per-shot corrections and the shared look. It supports shot-matching review and doubles as a handoff record for export color checks.</p>
+<p><a href="../../../assets/templates/color-record.en.md" download>Download the shot-matching and color verification record template (Markdown)</a></p>
+<h2 id="section-10">Boundary</h2>
+<ul>
+<li>This example uses normalized ROI values and IRE targets for relative teaching. They do not directly represent linear light, HDR, Log or other gamuts; use the appropriate scopes and display conditions for the actual project.</li>
+<li>A vectorscope skin line is diagnostic, not a universally correct position for every person, light or cultural context. Use neutral references, project references and controlled displays together.</li>
+<li>This page does not replace ACES, HDR, cinema DCP or broadcast safety certification. Each delivery space needs its own transforms, checks and master.</li>
+<li>The source_kind remains experience, but this article claims no project count, client, measurement or statistical result; all example values are explicitly fictional.</li>
+<li>Final acceptance uses the specified calibrated display, output transform, reference stills and delivery standard. Software control values cannot replace picture judgement.</li>
+</ul>
+<p>For the pipeline overview, read <a href="https://post.tvcn.org/en/article/color-management/">Color Management: Put the LUT in the Right Place</a>, then return here for shot matching.</p>
 <blockquote>
-<p>Intent split: this page covers the practical details of “Color: Match First, Style Second”; start with <a href="https://post.tvcn.org/article/lut/">LUT: A Starting Point, Not a Finish</a> for the cluster-level judgement, then return here.</p>
+<p>Intent split: this page covers shot matching, colour cast and luminance diagnosis; read <a href="https://post.tvcn.org/en/article/lut/">LUT: A Starting Point, Not a Finish</a> first for the cluster-level judgement, then return here.</p>
 </blockquote>
 <!-- INTENT_SCOPE -->
 
-<section><h2 id="section-5">Boundary</h2><p>This page only covers “Color: Match First, Style Second”; it does not replace Color Management: Put the LUT in the Right Place, Conform and Online: Relink, Round-Trip, and Master, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section>
-<p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
+<h2 id="section-11">Deep dive</h2>
+<h3>Distinguish difference from error</h3>
+<p>A difference between shots is not automatically an error. Position, light ratio, framing and exposure intent change readings. Ask whether a difference breaks continuity or departs from a neutral reference before deciding how much to fix; do not force every shot to the same number.</p>
+<h3>Test the look node against matching too</h3>
+<p>A shared LUT or look improves consistency but cannot repair a wrong input transform. Compare the shot group again after applying it, especially skin, brand color and highlights. If one shot needs reverse compensation to return to baseline, inspect its primary correction and input transform first.</p>
+<h3>Hand off judgement, not only a preset</h3>
+<p>Keep reference stills, node order, display notes and reasons for exception shots. Without them, the next colorist sees a result but cannot tell which differences are narrative choices and which remain unresolved.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../../assets/color-suite.jpg" alt="A colorist and scopes in a grading suite" loading="lazy" decoding="async" width="1280" height="720">
     <figcaption><span>Read the scopes before trusting the feeling; shots from one scene should look like one day.</span><span class="mono">AI illustration</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption>
-  </figure><figure class="diagram" data-image-nature="editorial-illustration">
-    <div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / POST / COLOR</div><h3 class="diagram-title">Color order: balance, exposure, match, style</h3></div><span class="mono">TVCN</span></div>
-    <div class="diagram-body"><svg class="diagram-svg" viewBox="0 0 1000 520" role="img" aria-label="Color correction stages">
-    <rect x="36" y="24" width="928" height="472" rx="20" fill="none" class="dg-line" stroke-width="1"></rect>
-    <rect x="62" y="120" width="272" height="220" rx="14" class="dg-soft" stroke="var(--line)"></rect><text x="78" y="150" font-size="16">White balance</text><rect x="76" y="170" width="244" height="130" rx="8" fill="none" class="dg-line" stroke-width="1"></rect><line x1="198" y1="180" x2="198" y2="320" class="dg-line" stroke-width="1"></line><rect x="116" y="190" width="38" height="96" fill="var(--teal)" fill-opacity=".12" stroke="var(--teal)"></rect><rect x="178" y="202" width="38" height="84" fill="var(--muted)" fill-opacity=".12" stroke="var(--muted)"></rect><rect x="240" y="214" width="38" height="72" fill="var(--gold)" fill-opacity=".12" stroke="var(--gold)"></rect><text x="198" y="334" text-anchor="middle" class="dg-muted" font-size="9">neutral, cool, warm</text><rect x="354" y="120" width="272" height="220" rx="14" class="dg-soft" stroke="var(--line)"></rect><text x="370" y="150" font-size="16">Exposure</text><rect x="368" y="170" width="244" height="130" rx="8" fill="none" class="dg-line" stroke-width="1"></rect><rect x="390" y="278" width="14" height="22" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="414" y="252" width="14" height="48" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="438" y="234" width="14" height="66" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="462" y="206" width="14" height="94" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="486" y="190" width="14" height="110" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="510" y="224" width="14" height="76" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="534" y="242" width="14" height="58" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="558" y="258" width="14" height="42" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><rect x="582" y="270" width="14" height="30" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)" stroke-width=".6"></rect><line x1="382" y1="300" x2="598" y2="300" class="dg-line" stroke-width="1"></line><rect x="646" y="120" width="272" height="220" rx="14" class="dg-soft" stroke="var(--line)"></rect><text x="662" y="150" font-size="16">Shot match</text><rect x="660" y="170" width="244" height="130" rx="8" fill="none" class="dg-line" stroke-width="1"></rect><path d="M 678 300 C 710 250, 722 220, 752 245 S 800 300, 828 220 S 870 190, 886 205" fill="none" stroke="var(--accent)" stroke-width="1.4"></path><path d="M 678 302 C 710 256, 722 230, 752 252 S 800 304, 828 228 S 870 200, 886 214" fill="none" stroke="var(--teal)" stroke-width="1.2" stroke-dasharray="4 5"></path><text x="500" y="374" text-anchor="middle" class="dg-muted" font-size="10">Read the scopes and skin line, not the feeling.</text><text x="500" y="442" text-anchor="middle" class="dg-muted" font-size="12">Match the three basics before style; reversing the order adds chaos.</text>
-  </svg></div>
-    
-    <figcaption>Fix white balance, exposure, and shot matching before LUTs and style. If shots do not match, more style only adds noise. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption>
   </figure>
     
     
@@ -96,8 +322,8 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-6">Experience note</h2>
-<p>Experience note:This page draws on 5 post-production reviews under the listed software versions, source formats and delivery platform; it covers the operating order for “Color: Match First, Style Second”, not an external laboratory test, unlisted versions, cinema masters, broadcast safety certification or legal advice.</p><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
+<h2 id="section-12">Experience note</h2>
+<p>This article explains color-operation order and review methods rather than compiling external references. It contains no project count, client name, performance statistic or laboratory measurement; ROI, IRE and control values are fictional teaching examples. Scope is limited to post-production shot matching after the color pipeline is confirmed, excluding cinema, HDR, broadcast certification and legal advice.</p><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="/article/color-management/">Color Management: Put the LUT in the Right Place <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/conform-online/">Conform and Online: Relink, Round-Trip, and Master <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/sound"><span class="mono">PREVIOUS</span>Sound: Dialogue First, Music Later</a><a href="/article/edit-pacing"><span class="mono">NEXT</span>Pacing Is Not Speed; It Is When They Want the Next Line</a></nav>
   </div>
@@ -106,7 +332,7 @@
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
   <div class="static-footer-inner">
     <span>Text and diagrams CC BY-SA 4.0 · Code MIT</span>
-    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Fpost" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/en/about/">About and standards</a> · <a href="https://tvcn.org/en/glossary/">Glossary</a> · <a href="https://tvcn.org/en/about/#corrections">Trust and corrections</a> · <a href="https://tvcn.org/app/?lang=en&r=site%2Fpost" rel="nofollow">Interactive</a> · <a href="../../../en/search/">Search</a> · <a href="../../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
