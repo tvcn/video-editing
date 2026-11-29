@@ -51,27 +51,101 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>HDR 全流程：从监看到交付，不要只在最后加亮</span></div>
-    <header class="article-hero"><p class="eyebrow">后期 / HDR</p><h1>HDR 全流程：从监看到交付，不要只在最后加亮</h1><p class="article-deck">HDR 不是把 SDR 拉亮，而是从拍摄、监看、调色到平台交付都保留同一套亮度关系。任何一个环节按 SDR 猜，最后都会得到“亮但平”的画面。</p><div class="article-meta"><span>4 分钟阅读 · 进阶</span><span>TVCN 后期组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">先判断：这条片子真的需要 HDR 吗</a></li><li><a href="#section-2">拍摄与监看：先保住高光，再谈亮度</a></li><li><a href="#section-3">调色：先做 HDR，再做 SDR trim</a></li><li><a href="#section-4">交付：平台、母版、字幕与 QC</a></li><li><a href="#section-5">失败案例：把 SDR 拉亮当成 HDR</a></li><li><a href="#section-6">成本与验收</a></li><li><a href="#section-7">验收</a></li><li><a href="#section-8">参考与延伸阅读</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">后期 / HDR</p><h1>HDR 全流程：从监看到交付，不要只在最后加亮</h1><p class="article-deck">HDR 不是把 SDR 拉亮，而是从拍摄、监看、调色到平台交付都保留同一套亮度关系。任何一个环节按 SDR 猜，最后都会得到“亮但平”的画面。</p><div class="article-meta"><span>5 分钟阅读 · 进阶</span><span>TVCN 后期组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">先看结论</a></li><li><a href="#section-2">适用条件</a></li><li><a href="#section-3">执行步骤</a></li><li><a href="#section-4">决策表</a></li><li><a href="#section-5">可复用产出</a></li><li><a href="#section-6">先判断：这条片子真的需要 HDR 吗</a></li><li><a href="#section-7">拍摄与监看：先保住高光，再谈亮度</a></li><li><a href="#section-8">调色：先做 HDR，再做 SDR trim</a></li><li><a href="#section-9">交付：平台、母版、字幕与 QC</a></li><li><a href="#section-10">失败案例：把 SDR 拉亮当成 HDR</a></li><li><a href="#section-11">成本与验收</a></li><li><a href="#section-12">验收</a></li><li><a href="#section-13">参考与延伸阅读</a></li></ol></nav>
     
     
-    <article class="article-body"><h2 id="section-1">先判断：这条片子真的需要 HDR 吗</h2>
+    <article class="article-body"><h2 id="section-1">先看结论</h2>
+<p>任务：把「HDR 全流程：从监看到交付，不要只在最后加亮」转成一次可执行的工作判断，而不是停留在参数或名词。</p>
+<p>结论：HDR 不是把 SDR 拉亮，而是从拍摄、监看、调色到平台交付都保留同一套亮度关系。任何一个环节按 SDR 猜，最后都会得到“亮但平”的画面。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。</p>
+<h2 id="section-2">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心用途</td>
+<td>摘要与现场说明：先确认设备、场景与验收条件</td>
+<td>本页只解决一个具体问题，不替代其他页的判断</td>
+</tr>
+<tr>
+<td>现场条件</td>
+<td>现场做法：交付平台和 HDR 标准已写清</td>
+<td>现场条件变化时结论可能失效</td>
+</tr>
+<tr>
+<td>来源边界</td>
+<td>文末来源块与原始链接</td>
+<td>经验说明只覆盖所列条件，不替代实测</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">执行步骤</h2>
+<ol>
+<li>交付平台和 HDR 标准已写清</li>
+<li>拍摄保留高光，灰卡/白卡每场景都有</li>
+<li>HDR 调色先定白点，再做高光滚降</li>
+<li>HDR 母版锁定后才做 SDR trim</li>
+<li>HDR 与 SDR 字幕分别检查</li>
+<li>三种监视器各看一遍 QC</li>
+</ol>
+<p>按顺序做，每一步都留下可复核的记录；某一步失败就停在该点，不要用后面的解释覆盖它。</p>
+<h2 id="section-4">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>结论适用范围不清</td>
+<td>回到来源块核对适用边界</td>
+<td>只引用可确认的部分</td>
+<td>能说出结论的适用范围</td>
+</tr>
+<tr>
+<td>现场条件变化时</td>
+<td>停止类比，先确认设备与场景</td>
+<td>换一个更小的观察点</td>
+<td>现象可以被第二个人复述</td>
+</tr>
+<tr>
+<td>关键判据无法复现</td>
+<td>核对设备与场景再重测</td>
+<td>降低一档配置重测</td>
+<td>验收清单逐条通过</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-5">可复用产出</h2>
+<p><a href="../../assets/templates/hdr-workflow-record.zh.md" download>下载HDR 全流程：从监看到交付，不要只在最后加亮工作记录模板（Markdown）</a></p>
+<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
+<h2 id="section-6">先判断：这条片子真的需要 HDR 吗</h2>
 <p>需要 HDR 的片子通常有可用的高光层次：窗外、霓虹、火光、金属反光；并且主要交付平台支持 HDR。没有高光信息、主要在手机小屏观看的片子，做 HDR 往往只得到更亮的中间调。</p>
 <p>先问交付：平台要 PQ 还是 HLG，是否同时要 SDR 版本，母版走哪个标准。答不出，就不要在调色里先做 HDR；后面转 SDR 会多一遍活血。</p>
-<h2 id="section-2">拍摄与监看：先保住高光，再谈亮度</h2>
+<h2 id="section-7">拍摄与监看：先保住高光，再谈亮度</h2>
 <p>拍 Log 或 RAW，按高光保护曝光；不要为了监看好看把白电平压到 SDR。现场监视器要能加载 HDR 转换 LUT，但 LUT 只用于构图和曝光判断，不用于最终调色。</p>
 <p>用一张 18% 灰卡和一张白卡做锚点：灰卡决定中间调，白卡决定高光余量。每换一个场景拍一次，后期才知道每段该从哪里起步。</p>
-<h2 id="section-3">调色：先做 HDR，再做 SDR trim</h2>
+<h2 id="section-8">调色：先做 HDR，再做 SDR trim</h2>
 <p>HDR 调色先定白点：SDR 白在 HDR 里不是 100%，通常要落在较低的位置；然后定高光滚降，让窗外和灯有层次，不直接切到峰值。肤色用示波器看，不要用“亮不亮”判断。</p>
 <p>HDR 母版锁定后再做 SDR trim：不要直接压缩曲线，先看每个场景的中间调关系，再单独提高光。SDR 不是 HDR 的缩小版，它需要另一套对比判断。</p>
-<h2 id="section-4">交付：平台、母版、字幕与 QC</h2>
+<h2 id="section-9">交付：平台、母版、字幕与 QC</h2>
 <p>交付前写一张表：HDR 母版用 PQ 还是 HLG、峰值多少、SDR 版本用 Rec.709、字幕亮度、平台转码要求。HDR 字幕不要用纯白 100%，否则在暗场会刺眼；SDR 字幕也要单独检查。</p>
 <p>QC 至少看三遍：HDR 参考监视器、SDR 参考监视器、普通手机。三遍都要检查高光是否死白、肤色是否偏、暗部是否有细节、字幕是否可读。</p>
-<h2 id="section-5">失败案例：把 SDR 拉亮当成 HDR</h2>
+<h2 id="section-10">失败案例：把 SDR 拉亮当成 HDR</h2>
 <p>一条城市夜景，前期按 SDR 拍，窗外全白。后期把整体拉亮、加对比，声称 HDR。结果霓虹没有颜色，天空没有层次，人脸却过亮。平台转码后高光直接裁掉，HDR 版本和 SDR 看起来一样。</p>
 <p>补救只能回到素材：没有高光信息，就没有 HDR。真正该做的是重拍窗外，或在 SDR 里把对比做好，不要用 HDR 标签掩盖拍摄不足。</p>
-<h2 id="section-6">成本与验收</h2>
+<h2 id="section-11">成本与验收</h2>
 <p>低成本：HDR 监看借用 + 一次 HDR 调色 + 一次 SDR trim，¥5,000–15,000。中成本：HDR 调色棚 2–3 天、SDR 版本、QC，¥15,000–40,000。高成本：多版本平台交付、杜比视界/HLG 双母版，¥40,000–100,000+。</p>
-<h2 id="section-7">验收</h2>
+<h2 id="section-12">验收</h2>
 <ul><li>交付平台和 HDR 标准已写清。</li><li>拍摄保留高光，灰卡/白卡每场景都有。</li><li>HDR 调色先定白点，再做高光滚降。</li><li>HDR 母版锁定后才做 SDR trim。</li><li>HDR 与 SDR 字幕分别检查。</li><li>三种监视器各看一遍 QC。</li></ul>
 <p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../assets/notes/hdr-workflow.svg" alt="HDR 全流程专题图解" loading="lazy" decoding="async" width="1280" height="720">
@@ -85,7 +159,7 @@
     
     
     <aside class="article-credit">
-    <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-26</span></div>
+    <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
     <div class="article-credit-grid">
       <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></p></div>
       <div><b>复核环境</b><p>复核环境：Windows 11（RTX 3060）+ macOS 14（M1）；DaVinci Resolve 20 与 Premiere Pro 2025 复跑；不声称每台机器结果一致。</p></div>
@@ -96,7 +170,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-8">参考与延伸阅读</h2>
+<h2 id="section-13">参考与延伸阅读</h2>
 <ul>
 <li>[S24] <a href="https://acescentral.com/">ACESCentral：ACES 色彩规范</a> — 2026-11-26 访问。用于核对「调色：先做 HDR，再做 SDR trim」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 <li>[S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R BT.709</a> — 2026-11-26 访问。用于核对「先判断：这条片子真的需要 HDR 吗」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
