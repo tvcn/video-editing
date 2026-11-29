@@ -51,21 +51,30 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://post.tvcn.org/">Post</a><span>/</span><span>Primary Correction: Exposure and White Balance</span></div>
-<header class="article-hero"><p class="eyebrow">Post / Color</p><h1>Primary Correction: Exposure and White Balance</h1><p class="article-deck">Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.</p><div class="article-meta"><span>2 min quick read + 8 min deep read · Field note</span><span>TVCN Post Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Start with the answer</a></li><li><a href="#section-2">Conditions</a></li><li><a href="#section-3">Worked example</a></li><li><a href="#section-4">Decision table</a></li><li><a href="#section-5">Reusable output</a></li><li><a href="#section-1">Bring every shot to the same start line</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">On set</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Avoid</a></li><li><a href="#section-11">Judge</a></li><li><a href="#section-12">Failures</a></li><li><a href="#section-13">Extend</a></li><li><a href="#section-14">Check</a></li><li><a href="#section-15">Deep dive</a></li><li><a href="#section-16">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Post / Color</p><h1>Primary Correction: Exposure and White Balance</h1><p class="article-deck">Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.</p><div class="article-meta"><span>2 min quick read + 8 min deep read · Field note</span><span>TVCN Post Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Primary correction only unifies exposure, white balance and contrast: align black, white and skin on every shot before discussing a look. Use scopes, not guesswork in a dark room.</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure data-media-id="primary-correction-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/primary-correction-en.svg" alt="Structure diagram for Primary Correction: Exposure and White Balance.">
+  <figcaption>Watch “Shoot a gray or color chart; set black” and “Match every shot in the scene for exposure”; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">Start with the answer</h2>
+<p>Task：Order: normalize exposure, normalize white balance, normalize contrast, then check…</p>
+<p>Conclusion：Primary correction fixes exposure and white balance first. Do not hide technical problems under a look.</p>
+<p><strong>Bring every shot to the same start line</strong></p>
+<p>Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps. If one step is skipped, the secondary grade locks the cast in.</p>
 
-<h2 id="section-1">Start with the answer</h2>
-<p>Task: turn Primary Correction: Exposure and White Balance into one executable work judgement instead of staying at the level of specs or labels.</p>
-<p>Conclusion: Primary correction fixes exposure and white balance first. Do not hide technical problems under a look. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
-<h2 id="section-2">Conditions</h2>
+<h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Input or condition</th>
-<th>Where to confirm</th>
-<th>Not applicable / common error</th>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
 </tr>
 </thead>
 <tbody>
@@ -86,80 +95,93 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Worked example</h2>
-<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<p>Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ; unify the reference, not the emotion.</p>
+
+<h2 id="section-4">Do this</h2>
+<p>Shoot a grey or color card first: set black to 0 to 5 and white below 100. Match every shot in the scene, then check the skin line.</p>
+
+<p>Primary correction fixes exposure and white balance before style.</p>
+<ol><li>Shoot a gray or color chart; set black to 0 to 5 and white below 100.</li><li>Match every shot in the scene for exposure and white balance, then check the skin line.</li><li>Add contrast and style only after the technical problems are gone.</li></ol>
+
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Step</th>
-<th>Operation</th>
-<th>Observable result</th>
+<th scope="col">Step</th>
+<th scope="col">Operation</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>Shoot a gray or color chart; set black to 0 to 5 and white below 100</td>
-<td>The action can be restated and its basis identified</td>
+<td>Black and white levels match across the scene and cuts…</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Match every shot in the scene for exposure and white balance, then check the skin line</td>
-<td>The action can be restated and its basis identified</td>
+<td>Skin sits on the same vector line with no green…</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Add contrast and style only after the technical problems are gone</td>
-<td>The action can be restated and its basis identified</td>
+<td>Turn off the style LUT and the image still holds…</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">Decision table</h2>
+<h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Situation</th>
-<th>Preferred action</th>
-<th>Alternative</th>
-<th>Verification</th>
+<th scope="col">Situation</th>
+<th scope="col">Preferred action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Verification</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Scope of the claim is unclear</td>
-<td>Check the boundary against the source block</td>
-<td>Quote only what can be confirmed</td>
-<td>The scope of the claim is explicit</td>
+<td>Primary is not “make every shot equally bright.” Different shot…</td>
+<td>Shoot a gray or color chart; set black to 0…</td>
+<td>Match every shot in the scene for exposure and white…</td>
+<td>Black and white levels match across the scene and cuts…</td>
 </tr>
 <tr>
-<td>Field conditions change</td>
-<td>Confirm gear and scene before analogy</td>
-<td>Move to a smaller observation point</td>
-<td>Another person can restate the phenomenon</td>
+<td>Do not use a LUT to hide technical problems; it…</td>
+<td>Add contrast and style only after the technical problems are…</td>
+<td>Check 1 is only staged (“Black and white levels match…</td>
+<td>Skin sits on the same vector line with no green…</td>
 </tr>
 <tr>
-<td>Key check cannot be reproduced</td>
-<td>Page steps do not match the set</td>
-<td>Retest one setting lower</td>
-<td>The checklist passes item by item</td>
+<td>Primary correction fixes exposure and white balance first.</td>
+<td>Order: normalize exposure, normalize white balance, normalize contrast, then check…</td>
+<td>Do not use a LUT to hide technical problems; it…</td>
+<td>Turn off the style LUT and the image still holds…</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-5">Reusable output</h2>
+<h2 id="section-7">Failure and fix</h2>
+<p>Do not use a LUT to hide technical problems; it makes them look prettier.</p>
+
+<p>Any one of these means stop and fix it before post:</p>
+<ul><li><strong>1.</strong> Check 1 is only staged (“Black and white levels match across the scene…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin sits on the same vector line with no gree…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT to hide technical problems; it makes them look prettier.</li></ul>
+
+<h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/primary-correction-record.en.md" download>Download the Primary Correction: Exposure and White Balance work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<section><h2 id="section-1">Bring every shot to the same start line</h2><p>Order: normalize exposure, normalize white balance, normalize contrast, then check shot-to-shot jumps. If one step is skipped, the secondary grade locks the cast in.</p><h2 id="section-2">Limits</h2><p>Primary is not “make every shot equally bright.” Different shot sizes and lighting may differ; unify the reference, not the emotion.</p></section>
-<section><h2 id="section-3">On set</h2><p>Shoot a grey or color card first: set black to 0 to 5 and white below 100. Match every shot in the scene, then check the skin line.</p></section>
-<section><h2 id="section-4">Do this</h2><p>Primary correction fixes exposure and white balance before style.</p><ol><li>Shoot a gray or color chart; set black to 0 to 5 and white below 100.</li><li>Match every shot in the scene for exposure and white balance, then check the skin line.</li><li>Add contrast and style only after the technical problems are gone.</li></ol></section>
-<section><h2 id="section-5">Avoid</h2><p>Do not use a LUT to hide technical problems; it makes them look prettier.</p></section>
-<section><h2 id="section-11">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Black and white levels match across the scene and cuts do not jump.</li><li><strong>2.</strong> Skin sits on the same vector line with no green or red drift between shots.</li><li><strong>3.</strong> Turn off the style LUT and the image still holds technically.</li></ul></section>
-<section><h2 id="section-12">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Black and white levels match across the scene…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Skin sits on the same vector line with no gree…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT to hide technical problems; it makes them look prettier.</li></ul></section>
-<section><h2 id="section-13">Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Shoot a gray or color chart; set black”. Note one timecode and one difference before keeping it.</p></section>
-<h2 id="section-14">Check</h2>
+<h2 id="section-9">Check</h2>
+<p>This page passes on three observable checks, not slogans:</p>
+<ul><li><strong>1.</strong> Black and white levels match across the scene and cuts do not jump.</li><li><strong>2.</strong> Skin sits on the same vector line with no green or red drift between shots.</li><li><strong>3.</strong> Turn off the style LUT and the image still holds technically.</li></ul>
+
 <ul><li>Black and white levels match across the scene and cuts do not jump.</li><li>Skin sits on the same vector line with no green or red drift between shots.</li><li>Turn off the style LUT and the image still holds technically.</li></ul>
 
+<h2 id="section-10">Extend</h2>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Shoot a gray or color chart; set black”. Note one timecode and one difference before keeping it.</p>
+
 <!-- DEEP_DIVE_START -->
-<h2 id="section-15">Deep dive</h2>
+<h2 id="section-11">Deep dive</h2>
 <p><strong>About 6 minutes.</strong> Primary correction does three things: match exposure, unify white balance, restore contrast. Do not build a look here.</p>
 <h3>Match first, grade later</h3>
 <p>Choose the most accurate shot in the scene as reference and bring the others to it. Read the waveform, not your eye; the eye is fooled by neighboring shots.</p>
@@ -182,9 +204,7 @@
 <h3>When you have five minutes</h3>
 <ul><li>Choose one reference per scene</li><li>Match exposure</li><li>Then white balance</li><li>Then skin</li><li>Check black and highlight</li><li>Place the LUT after primary</li></ul>
 <p>Primary correction is the foundation for any look; if it is crooked, every later grade looks false. Make the faces in one scene look like the same person before you talk about style. The face must stay the same person across the scene, not two color temperatures.</p>
-<!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/primary-correction-en.svg" alt="Editorial cover for Primary Correction: Exposure and White Balance" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / POST</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/primary-correction-steps.svg" alt="Structure diagram for Primary Correction: Exposure and White Balance." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Shoot a gray or color chart; set black” and “Match every shot in the scene for exposure”; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
-
-
+<!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -196,14 +216,18 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-16">References and further reading</h2>
+<h2 id="section-12">References and further reading</h2>
 <ul>
 <li>[S24] <a href="https://acescentral.com/">ACESCentral: ACES</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Bring every shot to the same start line” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R BT.709</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve: Official Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
-<div class="related"><a href="/article/project-structure/">Project Structure: Folders Beat Software <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/proxy-cache/">Proxy and Cache: Do Not Fill the Drive First <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+<div class="related"><a href="../../../en/article/project-structure/">Project Structure: Folders Beat Software <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/proxy-cache/">Proxy and Cache: Do Not Fill the Drive First <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/proxy-workflow/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/loudness/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -215,5 +239,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

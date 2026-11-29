@@ -51,20 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
   <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>远程审片：版本、标注与回批</span></div>
-  <header class="article-hero"><p class="eyebrow">后期 / 协作</p><h1>远程审片：版本、标注与回批</h1><p class="article-deck">远程审片不是发一个链接，是让版本、时间码、标注和回批都能被追踪；否则每条语音都会变成一次返工。</p><div class="article-meta"><span>7 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">先看结论</a></li><li><a href="#section-2">适用条件</a></li><li><a href="#section-3">完整例子</a></li><li><a href="#section-4">决策表</a></li><li><a href="#section-1">现场</a></li><li><a href="#section-2">判断</a></li><li><a href="#section-3">怎么做</a></li><li><a href="#section-4">失败</a></li><li><a href="#section-5">边界</a></li><li><a href="#section-6">验收</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">参考与延伸阅读</a></li><li><a href="#section-13">相关内容</a></li></ol></nav>
+  <header class="article-hero"><p class="eyebrow">后期 / 协作</p><h1>远程审片：版本、标注与回批</h1><p class="article-deck">远程审片不是发一个链接，是让版本、时间码、标注和回批都能被追踪；否则每条语音都会变成一次返工。</p><div class="article-meta"><span>8 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#diagram">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">深读</a></li><li><a href="#section-11">参考与延伸阅读</a></li><li><a href="#section-12">相关内容</a></li></ol></nav>
   <article class="article-body"><p>远程审片最消耗人的不是距离，是信息散。客户在三个城市，意见在微信群、邮件、语音、截图里；剪辑师每次打开工程，都要先猜“这条说的是哪一版、哪一分钟”。</p>
+<!-- DIAGRAM_START -->
+<h2 id="diagram">图解</h2>
+<figure class="diagram" data-media-id="deep-remote-review-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-remote-review.svg" alt="看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。">
+  <figcaption>看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-
-<h2 id="section-1">先看结论</h2>
-<p>任务：把「远程审片：版本、标注与回批」转成一次可执行的工作判断，而不是停留在参数或名词。</p>
-<p>结论：远程审片不是发一个链接，是让版本、时间码、标注和回批都能被追踪；否则每条语音都会变成一次返工。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。</p>
-<h2 id="section-2">适用条件</h2>
+<h2 id="section-2">先看结论</h2>
+<p>任务：这套流程适合多决策人、多版本的商业项目</p>
+<p>结论：远程审片不是发一个链接，是让版本、时间码、标注和回批都能被追踪；否则每条语音都会变成一次返工。</p>
+<h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入/条件</th>
-<th>从哪里确认</th>
-<th>不适用或常见错误</th>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -85,78 +91,90 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">完整例子</h2>
-<p>条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。</p>
+<p>这套流程适合多决策人、多版本的商业项目；不适合需要保密的未公开素材，也不替代正式的验收合同。保密片用本地加密审片或线下放映，不要把链接发到公开网盘。客户不愿用表，就先给他一张只填三行的模板，不要一次要求全部字段。</p>
+
+<h2 id="section-4">怎么做</h2>
+<p>一条 6 分钟品牌片，客户有三个决策人：品牌经理、创始人、平台运营。剪辑发了一个网盘链接，文件名 `final.mp4`。两天后收到 27 条微信语音、9 张截图、4 封邮件；其中 3 条互相矛盾。剪辑改到第 4 版，创始人说“我从来没看过这一版”。</p>
+
+<ol><li>锁版本：每次审片生成一个只读链接，文件名带版本、日期、时长，例如 `brand_v3_20261126_6m.mp4`。</li><li>带时间码：审片版打开 TC，客户按“分钟:秒”提意见；截图必须带 TC。</li><li>统一入口：只收一张表，字段是“时间码、问题、想要的结果、优先级”；语音和私聊不进入修改。</li><li>一个人汇总：客户指定一个决策人，把三方意见合并成一张表，冲突项由他拍板。</li><li>回批：改完发对比表，逐条写“已改/未改/为什么”，并约定下一次审片时间；未改项要客户确认。</li></ol>
+
+<h2 id="section-5">完整例子</h2>
+<p>条件：远程审片不是发一个链接</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>步骤</th>
-<th>操作</th>
-<th>可观察结果</th>
+<th scope="col">步骤</th>
+<th scope="col">操作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>锁版本：每次审片生成一个只读链接，文件名带版本、日期、时长，例如 <code>brand_v3_20261126_6m.mp4</code></td>
-<td>能复述动作并指出判断依据</td>
+<td>版本不唯一： 链接会覆盖</td>
 </tr>
 <tr>
 <td>2</td>
 <td>带时间码：审片版打开 TC，客户按“分钟:秒”提意见；截图必须带 TC</td>
-<td>能复述动作并指出判断依据</td>
+<td>标注没有时间码： “这里太慢”没有分钟秒，剪辑只能全片猜</td>
 </tr>
 <tr>
 <td>3</td>
 <td>统一入口：只收一张表，字段是“时间码、问题、想要的结果、优先级”；语音和私聊不进入修改</td>
-<td>能复述动作并指出判断依据</td>
+<td>没有决策人： 三个人都能提意见，没有人能说“这条不改”。</td>
 </tr>
 <tr>
 <td>4</td>
 <td>一个人汇总：客户指定一个决策人，把三方意见合并成一张表，冲突项由他拍板</td>
-<td>能复述动作并指出判断依据</td>
+<td>回批没有记录： 改完只发“已改”</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">决策表</h2>
+<h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>替代动作</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>结论适用范围不清</td>
-<td>回到来源块核对适用边界</td>
-<td>只引用可确认的部分</td>
-<td>能说出结论的适用范围</td>
+<td>这套流程适合多决策人、多版本的商业项目</td>
+<td>锁版本：每次审片生成一个只读链接</td>
+<td>带时间码：审片版打开 TC，客户按“分钟:秒”提意见</td>
+<td>版本不唯一： 链接会覆盖</td>
 </tr>
 <tr>
-<td>现场条件变化时</td>
-<td>停止类比，先确认设备与场景</td>
-<td>换一个更小的观察点</td>
-<td>现象可以被第二个人复述</td>
+<td>这套流程适合多决策人、多版本的商业项目</td>
+<td>统一入口：只收一张表</td>
+<td>文件名 <code>final</code>： 三天后出现 <code>final2</code></td>
+<td>标注没有时间码： “这里太慢”没有分钟秒，剪辑只能全片猜</td>
 </tr>
 <tr>
-<td>关键判据无法复现</td>
-<td>核对设备与场景再重测</td>
-<td>降低一档配置重测</td>
-<td>验收清单逐条通过</td>
+<td>远程审片不是发一个链接</td>
+<td>这套流程适合多决策人、多版本的商业项目</td>
+<td>多方直接改： 品牌经理让剪辑改，创始人让改回去</td>
+<td>没有决策人： 三个人都能提意见，没有人能说“这条不改”。</td>
 </tr>
 </tbody>
 </table></div>
-<section><h2 id="section-1">现场</h2><p>一条 6 分钟品牌片，客户有三个决策人：品牌经理、创始人、平台运营。剪辑发了一个网盘链接，文件名 `final.mp4`。两天后收到 27 条微信语音、9 张截图、4 封邮件；其中 3 条互相矛盾。剪辑改到第 4 版，创始人说“我从来没看过这一版”。</p></section>
-<section><h2 id="section-2">判断</h2><ul><li><strong>版本不唯一：</strong>链接会覆盖，文件名没有版本，客户看的和剪辑改的不是同一条。</li><li><strong>标注没有时间码：</strong>“这里太慢”没有分钟秒，剪辑只能全片猜。</li><li><strong>没有决策人：</strong>三个人都能提意见，没有人能说“这条不改”。</li><li><strong>回批没有记录：</strong>改完只发“已改”，客户不知道改了哪几条，下一次又重提。</li></ul></section>
-<section><h2 id="section-3">怎么做</h2><ol><li>锁版本：每次审片生成一个只读链接，文件名带版本、日期、时长，例如 `brand_v3_20261126_6m.mp4`。</li><li>带时间码：审片版打开 TC，客户按“分钟:秒”提意见；截图必须带 TC。</li><li>统一入口：只收一张表，字段是“时间码、问题、想要的结果、优先级”；语音和私聊不进入修改。</li><li>一个人汇总：客户指定一个决策人，把三方意见合并成一张表，冲突项由他拍板。</li><li>回批：改完发对比表，逐条写“已改/未改/为什么”，并约定下一次审片时间；未改项要客户确认。</li></ol></section>
-<section><h2 id="section-4">失败</h2><ul><li><strong>文件名 `final`：</strong>三天后出现 `final2`、`final_真`，没人知道哪一版被批准。</li><li><strong>截图没有 TC：</strong>客户圈一个区域，剪辑不知道是 2:10 还是 2:14，改错位置。</li><li><strong>多方直接改：</strong>品牌经理让剪辑改，创始人让改回去；剪辑变成两个意见的战场。</li></ul></section>
-<section><h2 id="section-5">边界</h2><p>这套流程适合多决策人、多版本的商业项目；不适合需要保密的未公开素材，也不替代正式的验收合同。保密片用本地加密审片或线下放映，不要把链接发到公开网盘。客户不愿用表，就先给他一张只填三行的模板，不要一次要求全部字段。</p></section>
-<section><h2 id="section-6">验收</h2><ul><li>每次审片只有一个只读链接，文件名带版本和日期。</li><li>所有意见都能落到时间码，且知道是哪一版。</li><li>有一个决策人签字的汇总表。</li><li>回批表逐条写清已改/未改/原因，并有下一次审片时间。</li></ul></section>
+<h2 id="section-7">失败与修复</h2>
+<ul><li><strong>文件名 `final`：</strong>三天后出现 `final2`、`final_真`，没人知道哪一版被批准。</li><li><strong>截图没有 TC：</strong>客户圈一个区域，剪辑不知道是 2:10 还是 2:14，改错位置。</li><li><strong>多方直接改：</strong>品牌经理让剪辑改，创始人让改回去；剪辑变成两个意见的战场。</li></ul>
+
+<h2 id="section-8">验收</h2>
+<ul><li><strong>版本不唯一：</strong>链接会覆盖，文件名没有版本，客户看的和剪辑改的不是同一条。</li><li><strong>标注没有时间码：</strong>“这里太慢”没有分钟秒，剪辑只能全片猜。</li><li><strong>没有决策人：</strong>三个人都能提意见，没有人能说“这条不改”。</li><li><strong>回批没有记录：</strong>改完只发“已改”，客户不知道改了哪几条，下一次又重提。</li></ul>
+
+<ul><li>每次审片只有一个只读链接，文件名带版本和日期。</li><li>所有意见都能落到时间码，且知道是哪一版。</li><li>有一个决策人签字的汇总表。</li><li>回批表逐条写清已改/未改/原因，并有下一次审片时间。</li></ul>
+
+<h2 id="section-9">可复用产出</h2>
+<p><a href="../../assets/templates/deep-remote-review-record.zh.md" download>下载deep remote review工作记录模板（Markdown）</a></p>
+<p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实。</p>
 <!-- DEEP_DIVE_START -->
-<h2 id="section-11">深读</h2>
+<h2 id="section-10">深读</h2>
 <p><strong>约 8 分钟。</strong> 下面把同一套判断放进两个不同条件，再看一个反例和一个可复用模型；不是重复前文，而是决定什么时候该换做法。</p>
 <h3>条件 A：商业客户/多决策人</h3>
 <p>多决策人项目，审片流程要先把“谁拍板”写进合同或邮件，不要等到第三版才问。每轮审片只开一个窗口，比如 48 小时；窗口结束后收到的意见进入下一轮，不插队。窗口不是催促，是让所有人同时看同一版，避免 A 看完、B 又改、C 没看。</p>
@@ -170,21 +188,21 @@
 <h3>可复用模型</h3>
 <p><strong>版本 → 标注 → 汇总 → 回批。</strong> 版本让所有人看同一条；标注让意见可定位；汇总让冲突有裁决；回批让修改可追踪。四段闭合，远程审片才不是“发链接—等语音—猜意见”。</p>
 <p>每轮结束写一行记录：版本号、收到多少条、必须改多少、谁批准、下一次什么时候看。项目结束后这行记录就是交付证据，也是下一次报价的依据。</p>
-<!-- DEEP_DIVE_END -->
-<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="diagram" data-image-nature="editorial-illustration">
-  <img src="../../assets/notes/deep-remote-review.svg" alt="看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。">
-  <figcaption>看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-</figure>
+<!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-12">参考与延伸阅读</h2>
+<h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S35] <a href="https://www.avid.com/resource-center">Avid 资源中心：Avid 资源中心</a> — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
 <li>[S28] <a href="https://partnerhelp.netflixstudios.com/">Netflix 制作与交付帮助：Netflix 制作与交付帮助</a> — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
 </ul></aside>
-<div class="related"><h2 id="section-13">相关内容</h2><ul><li><a href="../../article/versioning/">版本管理：别用“final 真的 final”</a></li><li><a href="../../article/platform-deliverables/">平台多版本交付：一版母版，多版安全区</a></li><li><a href="https://tvcn.org/article/method-client-revision/">客户反复改</a></li></ul></div>
-</div>
+<div class="related"><h2 id="section-12">相关内容</h2><ul><li><a href="../../article/versioning/">版本管理：别用“final 真的 final”</a></li><li><a href="../../article/platform-deliverables/">平台多版本交付：一版母版，多版安全区</a></li><li><a href="https://tvcn.org/article/method-client-revision/">客户反复改</a></li></ul></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/deep-dialogue-edit/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <span class="pager-empty">下一篇 →</span>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -196,5 +214,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

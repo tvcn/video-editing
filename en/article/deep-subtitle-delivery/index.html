@@ -68,7 +68,7 @@
 <p>The worked example below uses a fictional 75-second exercise. Its numbers demonstrate timecodes, file naming and reading-rate calculations. They are not client results or platform review outcomes.</p>
 
 <h2 id="section-3">When to use it</h2>
-<div class="table-scroll"><table class="data-table"><caption>Conditions to settle before authoring</caption><thead><tr><th>Condition</th><th>Where to confirm it</th><th>Common mistake or limit</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><caption>Conditions to settle before authoring</caption><thead><tr><th scope="col">Condition</th><th scope="col">Where to confirm it</th><th scope="col">Common mistake or limit</th></tr></thead><tbody>
 <tr><td>Picture is locked and the version behind every cue is identified</td><td>Edit project version, reference filename, duration and frame rate</td><td>Timing the final subtitles against an unlocked proxy, then exporting against another cut</td></tr>
 <tr><td>Release country or region, account region and target player are written down</td><td>Distribution brief, official platform help pages and upload account</td><td>Treating one region's format, line or automatic-caption policy as global</td></tr>
 <tr><td>The order distinguishes SDH, translation, or both</td><td>Accessibility request, distribution agreement and audience languages</td><td>Calling a foreign-dialogue translation SDH while omitting speakers and key sounds</td></tr>
@@ -78,7 +78,7 @@
 <p>Platform rules apply to the target account and release region. On 2026-11-28, this article reviewed W3C format and accessibility material, not any single platform's upload backend. Recheck the official help pages for the relevant region before upload and record the date.</p>
 
 <h2 id="section-4">Delivery inputs and outputs</h2>
-<div class="table-scroll"><table class="data-table"><caption>A matrix prevents missing tracks and wrong versions</caption><thead><tr><th>Input</th><th>Preflight check</th><th>Output</th><th>Acceptance evidence</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><caption>A matrix prevents missing tracks and wrong versions</caption><thead><tr><th scope="col">Input</th><th scope="col">Preflight check</th><th scope="col">Output</th><th scope="col">Acceptance evidence</th></tr></thead><tbody>
 <tr><td>Locked reference video</td><td>Version, frame rate, start timecode, aspect ratio and duration</td><td>Timing reference; commercial delivery need not include another copy</td><td>Subtitles align at the opening, middle and ending</td></tr>
 <tr><td>Dialogue and speaker list</td><td>Audition every line; mark off-screen voice, phone and narration</td><td>One complete SDH track per language</td><td>Speakers are identifiable and key dialogue is not missing</td></tr>
 <tr><td>Important sound list</td><td>Decide whether doors, alarms and music changes affect understanding</td><td>Sound labels integrated into SDH</td><td>Key sound information survives with picture muted</td></tr>
@@ -100,7 +100,7 @@
 <p>The order contains expensive rework early. Until picture version and regional specification are fixed, cue layout and positioning may all change.</p>
 
 <h2 id="section-6">Format decisions</h2>
-<div class="table-scroll"><table class="data-table"><caption>Choose by use before choosing by extension</caption><thead><tr><th>Delivery situation</th><th>First choice</th><th>Alternative</th><th>How to verify</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><caption>Choose by use before choosing by extension</caption><thead><tr><th scope="col">Delivery situation</th><th scope="col">First choice</th><th scope="col">Alternative</th><th scope="col">How to verify</th></tr></thead><tbody>
 <tr><td>Own website or HTML5 player</td><td>External WebVTT track with language and default-track settings from player documentation</td><td>SRT exchange master; TTML when platform styling is required</td><td>Load in the target browser and check line breaks, placement and track switching</td></tr>
 <tr><td>A partner requests a generic subtitle exchange</td><td>SRT with speaker and important-sound labels intact</td><td>CSV glossary or proofing copy as support, never as a subtitle replacement</td><td>Import into the editing system and player; check timecodes and encoding</td></tr>
 <tr><td>The platform requires TTML or IMSC1</td><td>Convert from the approved subtitle master while preserving language and timing maps</td><td>A platform-supported subtitle authoring workflow</td><td>Use platform preview to inspect font substitution, line height and placement</td></tr>
@@ -112,7 +112,7 @@
 
 <h2 id="section-7">Worked example: 75 seconds with two SDH tracks and English description</h2>
 <p>Conditions: a fictional 1920×1080, 25 fps exercise starting at 00:00:00:00 and lasting 75 seconds. Lin searches a kitchen table for keys; a door slams off-screen; Lin then runs toward the exit. The brief requires English SDH, Spanish SDH, an English description script and a full-length description mix. The example uses WebVTT for a self-hosted player and SRT for exchange. No platform is claimed to have accepted these files.</p>
-<div class="table-scroll"><table class="data-table"><caption>Delivery package</caption><thead><tr><th>File</th><th>Purpose</th><th>Key parameters</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><caption>Delivery package</caption><thead><tr><th scope="col">File</th><th scope="col">Purpose</th><th scope="col">Key parameters</th></tr></thead><tbody>
 <tr><td>keys-locked-v03-reference.mp4</td><td>Timing reference, excluded from the commercial package</td><td>75.000 seconds, 25 fps, starts at 00:00:00:00</td></tr>
 <tr><td>keys-en-SDH.vtt</td><td>English SDH master</td><td>Language en, complete speakers and sound labels</td></tr>
 <tr><td>keys-es-SDH.vtt</td><td>Spanish SDH master</td><td>Language es, complete and independent</td></tr>
@@ -121,7 +121,7 @@
 <tr><td>keys-delivery-manifest.md</td><td>Version, region, format, files and acceptance record</td><td>Open issues and review dates included</td></tr>
 </tbody></table></div></div>
 <p>Both subtitle tracks use the same time axis. The first English cue has 28 visible characters when spaces are excluded and lasts 2.8 seconds, giving 10.00 characters per second. The Spanish cue has 29 visible characters over the same duration, giving 10.36. The sound label lasts 2.4 seconds. This calculation counts punctuation but not spaces and is only an internal comparison.</p>
-<div class="table-scroll"><table class="data-table"><caption>Cue timing and reading-rate calculation</caption><thead><tr><th>Timecode</th><th>English SDH</th><th>Spanish SDH</th><th>Calculation and decision</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><caption>Cue timing and reading-rate calculation</caption><thead><tr><th scope="col">Timecode</th><th scope="col">English SDH</th><th scope="col">Spanish SDH</th><th scope="col">Calculation and decision</th></tr></thead><tbody>
 <tr><td>00:00:02,000–00:00:04,800</td><td>LIN: The keys aren't on the table.</td><td>LIN: Las llaves no están en la mesa.</td><td>28÷2.8=10.00; 29÷2.8=10.36. Keep both as complete sentences.</td></tr>
 <tr><td>00:00:07,200–00:00:09,600</td><td>[Door slams]</td><td>[Puerta se cierra de golpe]</td><td>11÷2.4=4.58 for English; synchronize both with the off-screen sound.</td></tr>
 </tbody></table></div></div>
@@ -129,7 +129,7 @@
 <p>The final decision is separate tracks, not burned-in bilingual text. If the target player cannot expose subtitles and description together, ship a main version and a described version and document how viewers reach each one.</p>
 
 <h2 id="section-8">Failures and fixes</h2>
-<div class="table-scroll"><table class="data-table"><caption>Different symptoms require different repairs</caption><thead><tr><th>Symptom</th><th>Actual cause</th><th>Fix</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><caption>Different symptoms require different repairs</caption><thead><tr><th scope="col">Symptom</th><th scope="col">Actual cause</th><th scope="col">Fix</th></tr></thead><tbody>
 <tr><td>The opening aligns but the ending drifts earlier or later</td><td>Subtitles were authored at 24 fps against 25 fps picture, or the reference version changed</td><td>Recheck frame rate and reference hash; rebuild the timing map from the locked master and sample opening, middle and ending</td></tr>
 <tr><td>Automatic transcription is accurate but speakers remain unclear</td><td>Only words were proofread; no speaker or off-screen source map exists</td><td>Add speaker labels and verify phone, narration and off-screen sources; check sustained readability on the target picture</td></tr>
 <tr><td>Both languages shrink into two lines and disappear on a phone</td><td>Translation was treated as an add-on to SDH instead of a separate track</td><td>Split the language tracks, rebreak cues by meaning and remove the incentive to shrink type</td></tr>
@@ -180,8 +180,12 @@
 <li>[S68] <a href="https://www.w3.org/TR/webvtt1/">W3C: WebVTT specification</a> — Accessed 2026-11-28. Used to check WebVTT timecodes, cue structure and track text; not used to prove platform acceptance or validate the example reading rate.</li>
 <li>[S06] <a href="https://www.w3.org/WAI/media/av/captions/">W3C: Captions and subtitles</a> — Accessed 2026-11-28. Used to check caption, speaker, important-sound and accessibility concepts; actual format, line count and playback remain subject to the project and regional specification.</li>
 </ul></aside>
-<div class="related"><a href="/article/dit-data-handoff/">DIT and Data Handoff: The First Handoff from Set to Post <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/deep-camera-move/">Camera move: handheld, stabiliser, coverage <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+<div class="related"><a href="../../../en/article/dit-data-handoff/">DIT and Data Handoff: The First Handoff from Set to Post <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/edit-pacing/">Pacing Is Not Speed; It Is When They Want the Next Line <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/deep-camera-move/">Camera move: handheld, stabiliser, coverage <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/deep-sound-mix/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/deep-master-delivery/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -193,5 +197,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

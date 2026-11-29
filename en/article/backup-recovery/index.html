@@ -51,21 +51,44 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://post.tvcn.org/">Post</a><span>/</span><span>Backup Recovery: Rehearse One Restore</span></div>
-<header class="article-hero"><p class="eyebrow">Post / Assets</p><h1>Backup Recovery: Rehearse One Restore</h1><p class="article-deck">Backup is not finished when the copy ends; restore one random file to prove it.</p><div class="article-meta"><span>8 min read · Data safety</span><span>TVCN Post Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Start with the answer</a></li><li><a href="#section-2">Conditions</a></li><li><a href="#section-3">Worked example</a></li><li><a href="#section-4">Decision table</a></li><li><a href="#section-5">Reusable output</a></li><li><a href="#section-1">On set</a></li><li><a href="#section-2">Do this</a></li><li><a href="#section-3">Avoid</a></li><li><a href="#section-4">Put 3-2-1 on the desk</a></li><li><a href="#section-5">Restore drill</a></li><li><a href="#section-6">Fake backups</a></li><li><a href="#section-7">Backup acceptance log</a></li><li><a href="#section-8">Restore log</a></li><li><a href="#section-14">Judge</a></li><li><a href="#section-15">Failures</a></li><li><a href="#section-16">Extend</a></li><li><a href="#section-17">Check</a></li><li><a href="#section-18">Boundary</a></li><li><a href="#section-19">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Post / Assets</p><h1>Backup Recovery: Rehearse One Restore</h1><p class="article-deck">Backup is not finished when the copy ends; restore one random file to prove it.</p><div class="article-meta"><span>8 min read · Data safety</span><span>TVCN Post Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>A backup is not done until a random file restores. Test recovery, not just copying.</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure data-media-id="backup-recovery-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/backup-recovery-en.svg" alt="Structure diagram for Backup Recovery: Rehearse One Restore.">
+  <figcaption>Watch “Follow 3-2-1: three copies, two media types, one” and “Restore one random file to another machine.”; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">Start with the answer</h2>
+<p>Task：Three copies: card/in-camera, on-set SSD and backup drive.</p>
+<p>Conclusion：Backup is not finished when the copy ends; restore one random file to prove it.</p>
+<p><strong>Put 3-2-1 on the desk</strong></p>
+<p>Three copies: card/in-camera, on-set SSD and backup drive. Two media types: SSD/HDD or LTO. One offsite: cloud or another building. RAID is not backup; it survives a dead drive, not deletion, ransomware or fire.</p>
+<ol><li>Checksum the card copy before formatting. Do not wipe the card until two readable copies exist.</li><li>Power and carry the on-set SSD and backup drive separately; never in the same bag.</li><li>Check the backup log at wrap. Rerun a failed job immediately; do not wait until the studio.</li></ol>
 
-<h2 id="section-1">Start with the answer</h2>
-<p>Task: turn Backup Recovery: Rehearse One Restore into one executable work judgement instead of staying at the level of specs or labels.</p>
-<p>Conclusion: Backup is not finished when the copy ends; restore one random file to prove it. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
-<h2 id="section-2">Conditions</h2>
+<p><strong>Restore drill</strong></p>
+<ol><li>Pick a random file, not the one just copied; restore it from the backup to another machine.</li><li>Open or relink it and confirm it plays and imports into the NLE. File size alone is not proof.</li><li>Log restore time, path and checksum; have a different person run the next drill.</li></ol>
+<p>Drill quarterly, and at least once before a project delivery.</p>
+
+<p><strong>Fake backups</strong></p>
+<ol><li>RAID as backup: a second drive dies during rebuild and everything is gone. RAID is not version history.</li><li>Sync as backup: delete locally and the cloud deletes too. Sync is not backup.</li><li>Backing up only in the same building: fire or flood takes both. Offsite must be offsite.</li><li>Copying without checksums: a bad file passes silently until someone opens it.</li></ol>
+
+<p><strong>Restore log</strong></p>
+<p>Every drill logs date, random file, source drive, checksum, target machine, open result, duration and operator. A drill without an open result does not pass.</p>
+
+<p><strong>Boundary</strong></p>
+<p>This page only covers “Backup Recovery: Rehearse One Restore”; it does not replace CG Integration: Match Light, Shadow, Atmosphere, Cleanup: Remove the Mistake, Keep the Information, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+
+<h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Input or condition</th>
-<th>Where to confirm</th>
-<th>Not applicable / common error</th>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
 </tr>
 </thead>
 <tbody>
@@ -86,85 +109,89 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Worked example</h2>
-<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<h2 id="section-4">Do this</h2>
+<p>Use 3-2-1: three copies, two media types, one offsite. Restore one random file to another machine and open it.</p>
+
+<ol><li>Follow 3-2-1: three copies, two media types, one off-site.</li><li>Restore one random file to another machine.</li><li>Open it, confirm playback or relink, and record the recovery time.</li></ol>
+
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: Backup is not finished when the copy ends;</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Step</th>
-<th>Operation</th>
-<th>Observable result</th>
+<th scope="col">Step</th>
+<th scope="col">Operation</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>Follow 3-2-1: three copies, two media types, one off-site</td>
-<td>The action can be restated and its basis identified</td>
+<td>Three copies, two media types and one offsite copy are…</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Restore one random file to another machine</td>
-<td>The action can be restated and its basis identified</td>
+<td>A random file restores on another machine and plays or…</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Open it, confirm playback or relink, and record the recovery time</td>
-<td>The action can be restated and its basis identified</td>
+<td>Restore time, steps and checksum are logged; another person can…</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">Decision table</h2>
+<h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Situation</th>
-<th>Preferred action</th>
-<th>Alternative</th>
-<th>Verification</th>
+<th scope="col">Situation</th>
+<th scope="col">Preferred action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Verification</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Scope of the claim is unclear</td>
-<td>Check the boundary against the source block</td>
-<td>Quote only what can be confirmed</td>
-<td>The scope of the claim is explicit</td>
+<td>This page only covers “Backup Recovery: Rehearse One Restore”; it…</td>
+<td>Follow 3-2-1: three copies, two media types, one off-site.</td>
+<td>Restore one random file to another machine.</td>
+<td>Three copies, two media types and one offsite copy are…</td>
 </tr>
 <tr>
-<td>Field conditions change</td>
-<td>Confirm gear and scene before analogy</td>
-<td>Move to a smaller observation point</td>
-<td>Another person can restate the phenomenon</td>
+<td>Do not copy without restoring; a failing drive does not…</td>
+<td>Open it, confirm playback or relink, and record the recovery…</td>
+<td>Check 1 is only staged (“Three copies, two media types…</td>
+<td>A random file restores on another machine and plays or…</td>
 </tr>
 <tr>
-<td>Key check cannot be reproduced</td>
-<td>Recheck gear and scene, then retest</td>
-<td>Retest one setting lower</td>
-<td>The checklist passes item by item</td>
+<td>Backup is not finished when the copy ends;</td>
+<td>Three copies: card/in-camera, on-set SSD and backup drive.</td>
+<td>Do not copy without restoring; a failing drive does not…</td>
+<td>Restore time, steps and checksum are logged; another person can…</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-5">Reusable output</h2>
+<h2 id="section-7">Failure and fix</h2>
+<p>Do not copy without restoring; a failing drive does not warn you.</p>
+
+<p>Any one of these means stop and fix it before post:</p>
+<ul><li><strong>1.</strong> Check 1 is only staged (“Three copies, two media types, and one off-sit…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A random file restores on another machine and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not copy without restoring; a failing drive does not warn you.</li></ul>
+
+<h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/backup-recovery-record.en.md" download>Download the Backup Recovery: Rehearse One Restore work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<section><h2 id="section-1">On set</h2><p>Use 3-2-1: three copies, two media types, one offsite. Restore one random file to another machine and open it.</p></section>
-<section><h2 id="section-2">Do this</h2><ol><li>Follow 3-2-1: three copies, two media types, one off-site.</li><li>Restore one random file to another machine.</li><li>Open it, confirm playback or relink, and record the recovery time.</li></ol></section>
-<section><h2 id="section-3">Avoid</h2><p>Do not copy without restoring; a failing drive does not warn you.</p></section>
-<section><h2 id="section-4">Put 3-2-1 on the desk</h2><p>Three copies: card/in-camera, on-set SSD and backup drive. Two media types: SSD/HDD or LTO. One offsite: cloud or another building. RAID is not backup; it survives a dead drive, not deletion, ransomware or fire.</p><ol><li>Checksum the card copy before formatting. Do not wipe the card until two readable copies exist.</li><li>Power and carry the on-set SSD and backup drive separately; never in the same bag.</li><li>Check the backup log at wrap. Rerun a failed job immediately; do not wait until the studio.</li></ol></section>
-<section><h2 id="section-5">Restore drill</h2><ol><li>Pick a random file, not the one just copied; restore it from the backup to another machine.</li><li>Open or relink it and confirm it plays and imports into the NLE. File size alone is not proof.</li><li>Log restore time, path and checksum; have a different person run the next drill.</li></ol><p>Drill quarterly, and at least once before a project delivery.</p></section>
-<section><h2 id="section-6">Fake backups</h2><ol><li>RAID as backup: a second drive dies during rebuild and everything is gone. RAID is not version history.</li><li>Sync as backup: delete locally and the cloud deletes too. Sync is not backup.</li><li>Backing up only in the same building: fire or flood takes both. Offsite must be offsite.</li><li>Copying without checksums: a bad file passes silently until someone opens it.</li></ol></section>
-<section><h2 id="section-7">Backup acceptance log</h2><ul><li>Three copies, two media types and one offsite copy are identifiable; each has a checksum.</li><li>A random file restores on another machine and plays or relinks.</li><li>Restore time, steps and checksum are logged; another person can repeat it.</li><li>Two readable copies exist before card formatting; the backup log has no failed jobs.</li></ul></section>
-<section><h2 id="section-8">Restore log</h2><p>Every drill logs date, random file, source drive, checksum, target machine, open result, duration and operator. A drill without an open result does not pass.</p></section>
-<section><h2 id="section-14">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Three copies, two media types, and one off-site copy can all be named.</li><li><strong>2.</strong> A random file restores on another machine and opens.</li><li><strong>3.</strong> Recovery time and steps are logged so the next test repeats them.</li></ul></section>
-<section><h2 id="section-15">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Three copies, two media types, and one off-sit…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“A random file restores on another machine and…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not copy without restoring; a failing drive does not warn you.</li></ul></section>
-<section><h2 id="section-16">Extend</h2><p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Follow 3-2-1: three copies, two media types, one”. Note one timecode and one difference before keeping it.</p></section>
-<h2 id="section-17">Check</h2>
+<h2 id="section-9">Check</h2>
+<ul><li>Three copies, two media types and one offsite copy are identifiable; each has a checksum.</li><li>A random file restores on another machine and plays or relinks.</li><li>Restore time, steps and checksum are logged; another person can repeat it.</li><li>Two readable copies exist before card formatting; the backup log has no failed jobs.</li></ul>
+
+<p>This page passes on three observable checks, not slogans:</p>
+<ul><li><strong>1.</strong> Three copies, two media types, and one off-site copy can all be named.</li><li><strong>2.</strong> A random file restores on another machine and opens.</li><li><strong>3.</strong> Recovery time and steps are logged so the next test repeats them.</li></ul>
+
 <ul><li>Three copies, two media types, and one off-site copy can all be named.</li><li>A random file restores on another machine and opens.</li><li>Recovery time and steps are logged so the next test repeats them.</li></ul>
 
-<section><h2 id="section-18">Boundary</h2><p>This page only covers “Backup Recovery: Rehearse One Restore”; it does not replace CG Integration: Match Light, Shadow, Atmosphere, Cleanup: Remove the Mistake, Keep the Information, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p></section><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/backup-recovery-en.svg" alt="Editorial cover for Backup Recovery: Rehearse One Restore" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / POST</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/backup-recovery-steps.svg" alt="Structure diagram for Backup Recovery: Rehearse One Restore." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Follow 3-2-1: three copies, two media types, one” and “Restore one random file to another machine.”; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
-
-
+<h2 id="section-10">Extend</h2>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Follow 3-2-1: three copies, two media types, one”. Note one timecode and one difference before keeping it.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -176,14 +203,18 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-19">References and further reading</h2>
+<h2 id="section-11">References and further reading</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Fake backups” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S35] <a href="https://www.avid.com/resource-center">Avid: Resource Center</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
-<div class="related"><a href="/article/cg-integration/">CG Integration: Match Light, Shadow, Atmosphere <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/cleanup/">Cleanup: Remove the Mistake, Keep the Information <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+<div class="related"><a href="../../../en/article/cg-integration/">CG Integration: Match Light, Shadow, Atmosphere <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/cleanup/">Cleanup: Remove the Mistake, Keep the Information <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/proxy-cache/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/hdr-workflow/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -195,5 +226,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

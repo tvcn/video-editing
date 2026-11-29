@@ -51,18 +51,35 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>HDR：先有 HDR 的素材和监看</span></div>
-<header class="article-hero"><p class="eyebrow">后期 / 调色</p><h1>HDR：先有 HDR 的素材和监看</h1><p class="article-deck">HDR 不是把 SDR 拉亮；拍摄、监看、交付都得真的支持 HDR。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 后期组</span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">适用条件</a></li><li><a href="#section-2">完整例子</a></li><li><a href="#section-3">决策表</a></li><li><a href="#section-4">可复用产出</a></li><li><a href="#section-1">HDR 先保高光，再谈“亮”</a></li><li><a href="#section-2">边界</a></li><li><a href="#section-3">HDR 先有监看，再谈交付</a></li><li><a href="#section-4">现场</a></li><li><a href="#section-5">怎么做</a></li><li><a href="#section-6">别踩</a></li><li><a href="#section-11">判断</a></li><li><a href="#section-12">失败</a></li><li><a href="#section-13">延伸</a></li><li><a href="#section-14">验收</a></li><li><a href="#section-15">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">后期 / 调色</p><h1>HDR：先有 HDR 的素材和监看</h1><p class="article-deck">HDR 不是把 SDR 拉亮；拍摄、监看、交付都得真的支持 HDR。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 后期组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>HDR 不是把暗部无限拉亮，而是保留从窗到暗角的信息。曝光时让高光刚好不贴顶，用假色或波形确认；暗部留噪声空间，后期再决定压多少。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure data-media-id="hdr-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/hdr.svg" alt="HDR：先有 HDR 的素材和监看的结构示意图。">
+  <figcaption>看“确认监看支持 HDR，素材有 10-…”和“交付 HDR10 或 HLG 时单独…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">先看结论</h2>
+<p>任务：交付前用目标屏幕看一遍：HDR 母版在普通屏上可能发灰</p>
+<p>结论：HDR 不是把 SDR 拉亮；拍摄、监看、交付都得真的支持 HDR。</p>
+<p><strong>HDR 先保高光，再谈“亮”</strong></p>
+<p>交付前用目标屏幕看一遍：HDR 母版在普通屏上可能发灰，需要单独做 SDR 版本，不要一版通投。</p>
 
-<h2 id="section-1">适用条件</h2>
+<p><strong>HDR 先有监看，再谈交付</strong></p>
+<p>没有 HDR 监视器就做 HDR，等于闭眼调色。先确认监看链路：摄影机 log → HDR 监视器 → 交付 PQ/HLG；任何一段是 SDR，都只能做“猜”。</p>
+<ol><li>监看亮度按交付标准设置，不要用电视默认“鲜艳”模式；环境光保持低。 </li><li>先在 PQ 里调高光，再做 SDR trim；不要用 SDR 版本反推 HDR。</li><li>交付前在普通 SDR 电视上看一遍，确认高光不刺眼、暗部不死黑。</li></ol>
+<p>验收：HDR 和 SDR 两版都看，肤色一致、高光有细节；只有一版能看，说明转换不是可逆的。</p>
+
+<h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入/条件</th>
-<th>从哪里确认</th>
-<th>不适用或常见错误</th>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -83,82 +100,89 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-2">完整例子</h2>
-<p>条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。</p>
+<p>HDR 不是风格滤镜。没有 HDR 屏幕和正确元数据，观众看到的可能比 SDR 更差；先确认交付链，再决定拍不拍。</p>
+
+<h2 id="section-4">怎么做</h2>
+<p>先确认监看支持 HDR、素材有 10-bit 和 Log；交付 HDR10 或 HLG 时单独做一版，不要从 SDR 拉。</p>
+
+<ol><li>确认监看支持 HDR，素材有 10-bit 和 Log。</li><li>交付 HDR10 或 HLG 时单独做一版。</li><li>不要从 SDR 版本拉亮，保留 HDR 的高光和暗部。</li></ol>
+
+<h2 id="section-5">完整例子</h2>
+<p>条件：HDR 不是把 SDR 拉亮；</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>步骤</th>
-<th>操作</th>
-<th>可观察结果</th>
+<th scope="col">步骤</th>
+<th scope="col">操作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>确认监看支持 HDR，素材有 10-bit 和 Log</td>
-<td>能复述动作并指出判断依据</td>
+<td>素材是 10-bit Log，监看链路真的支持 HDR。</td>
 </tr>
 <tr>
 <td>2</td>
 <td>交付 HDR10 或 HLG 时单独做一版</td>
-<td>能复述动作并指出判断依据</td>
+<td>HDR 版是单独做的，不是从 SDR 拉亮。</td>
 </tr>
 <tr>
 <td>3</td>
 <td>不要从 SDR 版本拉亮，保留 HDR 的高光和暗部</td>
-<td>能复述动作并指出判断依据</td>
+<td>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">决策表</h2>
+<h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>替代动作</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>结论适用范围不清</td>
-<td>回到来源块核对适用边界</td>
-<td>只引用可确认的部分</td>
-<td>能说出结论的适用范围</td>
+<td>HDR 不是风格滤镜</td>
+<td>确认监看支持 HDR，素材有 10-bit 和 Log。</td>
+<td>交付 HDR10 或 HLG 时单独做一版。</td>
+<td>素材是 10-bit Log，监看链路真的支持 HDR。</td>
 </tr>
 <tr>
-<td>现场条件变化时</td>
-<td>停止类比，先确认设备与场景</td>
-<td>换一个更小的观察点</td>
-<td>现象可以被第二个人复述</td>
+<td>别把 SDR 拉亮当 HDR</td>
+<td>不要从 SDR 版本拉亮，保留 HDR 的高光和暗部。</td>
+<td>只做到“素材是 10-bit Log</td>
+<td>HDR 版是单独做的，不是从 SDR 拉亮。</td>
 </tr>
 <tr>
-<td>关键判据无法复现</td>
-<td>核对设备与场景再重测</td>
-<td>降低一档配置重测</td>
-<td>验收清单逐条通过</td>
+<td>HDR 不是把 SDR 拉亮；</td>
+<td>交付前用目标屏幕看一遍：HDR 母版在普通屏上可能发灰</td>
+<td>别把 SDR 拉亮当 HDR</td>
+<td>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">可复用产出</h2>
+<h2 id="section-7">失败与修复</h2>
+<p>别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息。</p>
+
+<p>下面任一条出现，先停，不要靠后期补：</p>
+<ul><li><strong>1.</strong> 只做到“素材是 10-bit Log，监看链路真的支持 HDR”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“HDR 版是单独做的，不是从 SDR 拉亮”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息。</li></ul>
+
+<h2 id="section-8">可复用产出</h2>
 <p><a href="../../assets/templates/hdr-record.zh.md" download>下载HDR：先有 HDR 的素材和监看工作记录模板（Markdown）</a></p>
 <p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<section><h2 id="section-1">HDR 先保高光，再谈“亮”</h2><p>交付前用目标屏幕看一遍：HDR 母版在普通屏上可能发灰，需要单独做 SDR 版本，不要一版通投。</p><h2 id="section-2">边界</h2><p>HDR 不是风格滤镜。没有 HDR 屏幕和正确元数据，观众看到的可能比 SDR 更差；先确认交付链，再决定拍不拍。</p><h2 id="section-3">HDR 先有监看，再谈交付</h2>
-<p>没有 HDR 监视器就做 HDR，等于闭眼调色。先确认监看链路：摄影机 log → HDR 监视器 → 交付 PQ/HLG；任何一段是 SDR，都只能做“猜”。</p>
-<ol><li>监看亮度按交付标准设置，不要用电视默认“鲜艳”模式；环境光保持低。 </li><li>先在 PQ 里调高光，再做 SDR trim；不要用 SDR 版本反推 HDR。</li><li>交付前在普通 SDR 电视上看一遍，确认高光不刺眼、暗部不死黑。</li></ol>
-<p>验收：HDR 和 SDR 两版都看，肤色一致、高光有细节；只有一版能看，说明转换不是可逆的。</p></section>
-<section><h2 id="section-4">现场</h2><p>先确认监看支持 HDR、素材有 10-bit 和 Log；交付 HDR10 或 HLG 时单独做一版，不要从 SDR 拉。</p></section>
-<section><h2 id="section-5">怎么做</h2><ol><li>确认监看支持 HDR，素材有 10-bit 和 Log。</li><li>交付 HDR10 或 HLG 时单独做一版。</li><li>不要从 SDR 版本拉亮，保留 HDR 的高光和暗部。</li></ol></section>
-<section><h2 id="section-6">别踩</h2><p>别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息。</p></section>
-<section><h2 id="section-11">判断</h2><p>这一页的判断只看三条可观察的验收，不靠口号：</p><ul><li><strong>1.</strong> 素材是 10-bit Log，监看链路真的支持 HDR。</li><li><strong>2.</strong> HDR 版是单独做的，不是从 SDR 拉亮。</li><li><strong>3.</strong> HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立。</li></ul></section>
-<section><h2 id="section-12">失败</h2><p>下面任一条出现，先停，不要靠后期补：</p><ul><li><strong>1.</strong> 只做到“素材是 10-bit Log，监看链路真的支持 HDR”的形式，换一个机位或场景就重现不了。</li><li><strong>2.</strong> 把“HDR 版是单独做的，不是从 SDR 拉亮”留到后期或口头解释，现场没有留下能复查的记录。</li><li><strong>3.</strong> 别把 SDR 拉亮当 HDR；高光是假的，暗部也没有信息。</li></ul></section>
-<section><h2 id="section-13">延伸</h2><p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“确认监看支持 HDR，素材有 10-…”；记下一个时间码和一处差异，再决定是否保留。</p></section>
-<h2 id="section-14">验收</h2>
-<ul><li>素材是 10-bit Log，监看链路真的支持 HDR。</li><li>HDR 版是单独做的，不是从 SDR 拉亮。</li><li>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立。</li></ul><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../assets/notes/hdr.svg" alt="HDR：先有 HDR 的素材和监看 编辑封面" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>这是为这一页画的编辑封面，不是实拍。</span><span class="mono">TVCN 图解</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / POST</div><h3 class="diagram-title">结构图</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/hdr-steps.svg" alt="HDR：先有 HDR 的素材和监看的结构示意图。" loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>看“确认监看支持 HDR，素材有 10-…”和“交付 HDR10 或 HLG 时单独…”两处，判断剪掉一个镜头后，节奏是更快还是更乱。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption></figure>
+<h2 id="section-9">验收</h2>
+<p>这一页的判断只看三条可观察的验收，不靠口号：</p>
+<ul><li><strong>1.</strong> 素材是 10-bit Log，监看链路真的支持 HDR。</li><li><strong>2.</strong> HDR 版是单独做的，不是从 SDR 拉亮。</li><li><strong>3.</strong> HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立。</li></ul>
 
+<ul><li>素材是 10-bit Log，监看链路真的支持 HDR。</li><li>HDR 版是单独做的，不是从 SDR 拉亮。</li><li>HDR 和 SDR 两版都看一遍，高光与暗部都能各自成立。</li></ul>
 
+<h2 id="section-10">延伸</h2>
+<p><strong>10 分钟练习：</strong>拿一段 30 秒素材做 A/B，只改“确认监看支持 HDR，素材有 10-…”；记下一个时间码和一处差异，再决定是否保留。</p><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -170,14 +194,18 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-15">参考与延伸阅读</h2>
+<h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S24] <a href="https://acescentral.com/">ACESCentral：ACES 色彩规范</a> — 2026-11-26 访问。用于核对「HDR 先保高光，再谈“亮”」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 <li>[S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R BT.709</a> — 2026-11-26 访问。用于核对「HDR 先有监看，再谈交付」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 <li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve：官方文档</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
 </ul><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/hdr-workflow/">HDR 全流程：从监看到交付，不要只在最后加亮 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/keying/">抠像：先抠边缘，再调色 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/lut/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/scopes/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -189,5 +217,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

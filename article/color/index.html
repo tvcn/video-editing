@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>调色：先统一，再风格</span></div>
-    <header class="article-hero"><p class="eyebrow">后期 / 调色</p><h1>调色：先统一，再风格</h1><p class="article-deck">先确认输入、显示和交付空间，再用灰卡区域分离偏色与亮度问题；完成镜头匹配后共享一个风格节点，并保留每镜修正记录。</p><div class="article-meta"><span>11 分钟阅读 · 中级</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子：用灰卡 ROI 判断四个镜头</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">后期 / 调色</p><h1>调色：先统一，再风格</h1><p class="article-deck">先确认输入、显示和交付空间，再用灰卡区域分离偏色与亮度问题；完成镜头匹配后共享一个风格节点，并保留每镜修正记录。</p><div class="article-meta"><span>11 分钟阅读 · 中级</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子：用灰卡 ROI 判断四个镜头</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">经验说明</a></li></ol></nav>
     
     
     <article class="article-body"><!-- DIAGRAM_START -->
@@ -69,9 +69,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入或条件</th>
-<th>从哪里确认</th>
-<th>不适用或常见错误</th>
+<th scope="col">输入或条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -125,13 +125,13 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>镜头</th>
-<th>灰卡 ROI R / G / B</th>
+<th scope="col">镜头</th>
+<th scope="col">灰卡 ROI R / G / B</th>
 <th style="text-align: right;">通道均值</th>
-<th>相对 A 的通道差</th>
-<th>诊断</th>
-<th>优先修正</th>
-<th>复验目标</th>
+<th scope="col">相对 A 的通道差</th>
+<th scope="col">诊断</th>
+<th scope="col">优先修正</th>
+<th scope="col">复验目标</th>
 </tr>
 </thead>
 <tbody>
@@ -179,10 +179,10 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>替代动作</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
@@ -234,9 +234,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现象</th>
-<th>真正原因</th>
-<th>修复动作</th>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
 </tr>
 </thead>
 <tbody>
@@ -326,7 +326,11 @@
 <p>本文是调色操作顺序与复盘方法的说明，不是外部来源汇编。文中不含项目数量、客户名称、性能统计或实验室测量；ROI、IRE 与控制参数均为虚构教学例子。适用范围限于已确认色彩管线的后期镜头匹配，不包含影院、HDR、广播认证或法律意见。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a></p></aside>
 <div class="related"><a href="/article/color-management/">色彩管理：把 LUT 放在正确的位置 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/conform-online/">Conform / Online：套底、回批与母版 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/sound"><span class="mono">上一篇</span>声音：先对白，再音乐</a><a href="/article/edit-pacing"><span class="mono">下一篇</span>节奏不是快，是观众什么时候想听下一句</a></nav>
-  </div>
+  </div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/sound/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/edit-pacing/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -338,5 +342,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>
