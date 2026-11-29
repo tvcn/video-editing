@@ -66,7 +66,7 @@
 <p>The color task is to make shots in one scene continuous under controlled viewing conditions, then let style serve the story rather than giving every shot its own settings. The order is to verify input, display and delivery spaces; separate cast from luminance; match exposure, white balance, contrast and skin; then apply one shared look node. If a stage fails, do not hide it with a stronger LUT.</p>
 <p>The gray-card regions and character below are fictional teaching examples. The numbers demonstrate how to reason about cast versus luminance. They are not measurements or claims about a camera, display or software output.</p>
 <h2 id="section-3">When to use it</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Input or condition</th>
@@ -106,7 +106,7 @@
 <td>Chasing HDR, Rec.709 and cinema looks without a common acceptance basis</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Use this for narrative and commercial shorts that need multi-shot matching when source information is reliable. If white balance failed severely and no neutral reference survives, assess whether a gray card, pickup or trusted same-scene shot can be recovered; this page does not promise lossless repair of every cast.</p>
 <h2 id="section-4">How to do it</h2>
 <ol>
@@ -122,7 +122,7 @@
 <p>Matching precedes style because a look changes channels and tonal relationships together. Matching after style makes every shot chase a different filter. Controls multiply while continuity and skin may still deteriorate.</p>
 <h2 id="section-5">Worked example: diagnose four shots with gray-card regions</h2>
 <p>Conditions: a fictional rainy-night interior scene with four shots compared in one working space through the same Rec.709 display transform. Regions of interest are normalized three-channel readings from the same gray card; A is the reference. Values are teaching assumptions, not measurements. Project acceptance targets are a gray-card channel range no greater than 0.02, subject midtones within 2 IRE of the reference and no new highlight or shadow clipping.</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Shot</th>
@@ -172,11 +172,11 @@
 <td>Channel range≤0.02; no highlight cast from darkening</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Calculation: B's channel range is 0.49−0.43=0.06, so it is not merely dark; its mean of 0.457 is 0.043 below A, so luminance still needs attention after balance. D's mean is only 0.003 below A but its channel range is 0.04, so simply brightening it cannot work. The +0.3, +0.2 and −0.1 stop values are starting control positions. Verification targets decide the result; control values are not measurement conclusions.</p>
 <p>After all four shots pass neutral, luminance and contrast matching, share one teaching look node: saturation 0.90 and contrast 1.05. Recheck skin, brand color, highlights and shadows across A–D. If one shot drifts because of source differences, return to its primary correction rather than applying another unique LUT.</p>
 <h2 id="section-6">Decision table</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Situation</th>
@@ -229,9 +229,9 @@
 <td>Reference and master follow the same transform chain</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-7">Failures and fixes</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Symptom</th>
@@ -276,7 +276,7 @@
 <td>Compare neutral ROI, reference shot and actual display together; record the basis</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-8">Acceptance checklist</h2>
 <ul>
 <li>[ ] Input, working, display and output transforms are recorded for every shot.</li>

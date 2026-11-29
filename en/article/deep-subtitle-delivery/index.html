@@ -74,7 +74,7 @@
 <tr><td>The order distinguishes SDH, translation, or both</td><td>Accessibility request, distribution agreement and audience languages</td><td>Calling a foreign-dialogue translation SDH while omitting speakers and key sounds</td></tr>
 <tr><td>The description path is a separate audio track, alternate web playback or script only</td><td>Player capability, platform audio specification and brief</td><td>Delivering narration without the matching master or a way to play it</td></tr>
 <tr><td>Dialogue, speaker list and important sounds are traceable</td><td>Script, sound list, final mix and picture</td><td>Guessing speakers from automatic transcription or omitting a sound because it is hard to hear</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <p>Platform rules apply to the target account and release region. On 2026-11-28, this article reviewed W3C format and accessibility material, not any single platform's upload backend. Recheck the official help pages for the relevant region before upload and record the date.</p>
 
 <h2 id="section-4">Delivery inputs and outputs</h2>
@@ -85,7 +85,7 @@
 <tr><td>Language versions and glossary</td><td>Names, brands and forms of address agree; each track uses one primary language</td><td>Independent subtitle file for each language</td><td>Language label, filename and track title agree</td></tr>
 <tr><td>Visual information and final mix</td><td>Find essential action, on-screen text and spatial relations in dialogue gaps</td><td>Description script and, when required, a separate description mix</td><td>Description does not cover key dialogue and has a defined playback path</td></tr>
 <tr><td>Destination specification</td><td>Format, encoding, language labels, safe area, naming and packaging</td><td>Delivery package, manifest and change record</td><td>Full playback after import into the target player or test page</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 
 <h2 id="section-5">How to do it</h2>
 <ol>
@@ -107,7 +107,7 @@
 <tr><td>No selectable subtitle track is available</td><td>Open captions as an explicitly approved alternative</td><td>Retain the switchable SRT or WebVTT master</td><td>Check obstruction and readability on the smallest target screen</td></tr>
 <tr><td>Two languages are required</td><td>Two independent, complete subtitle tracks</td><td>Two separate playback versions</td><td>Switch to each language and confirm no residual text from the other</td></tr>
 <tr><td>Audio description is required</td><td>Separate description audio plus script, packaged for the player's capabilities</td><td>A described video version or alternate web playback</td><td>Play the described version in full and confirm key sounds remain audible</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <p>These are engineering choices, not platform promises. Upload support, forced narratives, default language and audio-track count must come from the current official specification for the destination region.</p>
 
 <h2 id="section-7">Worked example: 75 seconds with two SDH tracks and English description</h2>
@@ -119,12 +119,12 @@
 <tr><td>keys-en-SDH.srt, keys-es-SDH.srt</td><td>Exchange copies</td><td>Text and timing map one-to-one to WebVTT</td></tr>
 <tr><td>keys-en-AD.wav, keys-en-AD-script.md</td><td>English description mix and script</td><td>WAV lasts 75 seconds; silence where there is no description</td></tr>
 <tr><td>keys-delivery-manifest.md</td><td>Version, region, format, files and acceptance record</td><td>Open issues and review dates included</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <p>Both subtitle tracks use the same time axis. The first English cue has 28 visible characters when spaces are excluded and lasts 2.8 seconds, giving 10.00 characters per second. The Spanish cue has 29 visible characters over the same duration, giving 10.36. The sound label lasts 2.4 seconds. This calculation counts punctuation but not spaces and is only an internal comparison.</p>
 <div class="table-scroll"><table class="data-table"><caption>Cue timing and reading-rate calculation</caption><thead><tr><th>Timecode</th><th>English SDH</th><th>Spanish SDH</th><th>Calculation and decision</th></tr></thead><tbody>
 <tr><td>00:00:02,000–00:00:04,800</td><td>LIN: The keys aren't on the table.</td><td>LIN: Las llaves no están en la mesa.</td><td>28÷2.8=10.00; 29÷2.8=10.36. Keep both as complete sentences.</td></tr>
 <tr><td>00:00:07,200–00:00:09,600</td><td>[Door slams]</td><td>[Puerta se cierra de golpe]</td><td>11÷2.4=4.58 for English; synchronize both with the off-screen sound.</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <p>Description runs from 00:00:18,000 to 00:00:22,000, where the exercise has no dialogue. The script reads “Lin sweeps both hands across the empty table, then turns toward the door.” The mix enters only in that window and stays silent elsewhere. If real dialogue fills the gap, shorten the description, move it or supply a separate described version; never cover a key line to fit.</p>
 <p>The final decision is separate tracks, not burned-in bilingual text. If the target player cannot expose subtitles and description together, ship a main version and a described version and document how viewers reach each one.</p>
 
@@ -136,7 +136,7 @@
 <tr><td>Description covers a key line</td><td>Description was written before the final mix and no exclusion window was reserved</td><td>Mark forbidden windows against the final mix; shorten or relocate description, or create a separate described version, then listen in full</td></tr>
 <tr><td>Import changes fonts, loses styling or strips sound labels</td><td>The destination format or player does not support the source treatment</td><td>Keep a plain-text master and rebuild minimal styling to the destination specification; approve only after preview</td></tr>
 <tr><td>The web player works but platform upload fails</td><td>WebVTT was assumed to be universal</td><td>Stop repeated uploads; convert to the official regional specification and record format, account region and review date</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 
 <h2 id="section-9">Acceptance checklist</h2>
 <ul>
