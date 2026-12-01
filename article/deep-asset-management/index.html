@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>资产管理：结构、代理、版本</span></div>
-<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>资产管理：结构、代理、版本</h1><p class="article-deck">后期效率不是软件快，而是项目结构、代理和版本让每个人都知道最新文件在哪。</p><div class="article-meta"><span>8 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>资产管理：结构、代理、版本</h1><p class="article-deck">后期效率不是软件快，而是项目结构、代理和版本让每个人都知道最新文件在哪。</p><div class="article-meta"><span>7 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>后期效率不是软件快，而是项目结构、代理和版本让每个人都知道最新文件在哪。 本页把「项目结构：文件夹比软件重要」「代理与缓存：别让硬盘先满」「版本管理：别用“final 真的 final”」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -61,11 +61,16 @@
   <img src="../../assets/notes/deep-asset-management.svg" width="1280" height="720" alt="资产管理：结构、代理、版本 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「项目结构：文件夹比软件重要」向右看：先用「四个根文件夹存在，媒体、项目、导出、文档各归其位」定输入，再用「文件名包含日期、场次和机位，能直接排序」做动作，最后用「换一台机器或换软件后，仍能按路径找到原始素材」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-remote-review-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-remote-review.svg" width="1280" height="720" alt="资产管理：结构、代理、版本与远程审片：版本、标注与回批的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-remote-review/">远程审片：版本、标注与回批</a>：看“远程审片的四段 结构图：看各步之间的顺序与判断点 版本：一条可播放的链接 标注：时间码 + 哪一版 汇总：一个人做决定 回批：改”，再回本页核“后期效率不是软件快，而是项目结构、代理和版本让每个人都知道最新文件在哪”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话中把「项目结构：文件夹比软件重要」「代理与缓存：别让硬盘先满」「版本管理：别用“final 真的 final”」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
-<p>结论：先用「四个根文件夹存在，媒体、项目、导出、文档各归其位」确定输入；再用「文件名包含日期、场次和机位，能直接排序」做一次最小动作；最后用「换一台机器或换软件后，仍能按路径找到原始素材」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<p>任务：在一次工作会话里把项目结构、代理缓存和版本命名接成闭环，交出一张写有四个根目录、命名规则和相对路径的记录。</p>
+<p>结论：媒体、项目、导出、文档四个根目录各归其位；文件名含日期、场次、机位，能直接排序；换一台机器仍按路径找到原始素材。代理与缓存放在第二块盘，系统盘保留至少 20%。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -106,48 +111,52 @@
 <p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
 <h2 id="section-4">怎么做</h2>
 <ol>
-<li>用三行表写下素材、环境与验收判据，第一行直接抄入「四个根文件夹存在，媒体、项目、导出、文档各归其位」。</li>
-<li>只按「项目结构：文件夹比软件重要」做 20 分钟最小动作，不加入「代理与缓存：别让硬盘先满」的方法。</li>
-<li>接上「代理与缓存：别让硬盘先满」：把「文件名包含日期、场次和机位，能直接排序」作为中途检查点，达不到就停在这里修。</li>
-<li>用「版本管理：别用“final 真的 final”」做对照，按「换一台机器或换软件后，仍能按路径找到原始素材」判断变化是否可见。</li>
-<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
-<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+<li>建媒体、项目、导出、文档 4 个根目录，各放 1 份示例文件。</li>
+<li>把桌面素材搬进媒体目录，检查系统盘剩余空间是否达到 20%。</li>
+<li>代理与缓存移到第二块盘，删 1 次缓存后重建。</li>
+<li>文件名改成日期加版本号，把旧版移到归档。</li>
+<li>写相对路径与媒体清单，换 1 台机器打开工程。</li>
+<li>请接手人按清单找 1 个镜头，能找到且无脱机提示才算完成。</li>
 </ol>
-<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。四个根目录各 1 份示例，系统盘留 20%，换 1 台机器按清单找镜头。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
-<th scope="col">结果与判据</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>按「四个根文件夹存在，媒体、项目、导出、文档各归其位」写条件表并锁定素材与设备</td>
-<td>三行齐全，下一个人能读出输入</td>
+<td>建媒体、项目、导出、文档 4 个根目录，各放 1 份示例</td>
+<td>4 个目录齐全，文件名按日期/场次/机位 3 项排序</td>
 </tr>
 <tr>
 <td>2</td>
-<td>做 A 版，只执行「项目结构：文件夹比软件重要」</td>
-<td>「四个根文件夹存在，媒体、项目、导出、文档各归其位」成立再继续，否则停在单点</td>
+<td>桌面素材搬进媒体目录，查 1 次系统盘容量</td>
+<td>系统盘剩余 20% 以上，没有红色警告</td>
 </tr>
 <tr>
 <td>3</td>
-<td>做 B 版，加入「代理与缓存：别让硬盘先满」并检查「文件名包含日期、场次和机位，能直接排序」</td>
-<td>两版只有一个变量不同</td>
+<td>代理与缓存移到第 2 块盘，删 1 次缓存后重建</td>
+<td>原始素材 0 条减少，同 1 路径可再次打开</td>
 </tr>
 <tr>
 <td>4</td>
-<td>用「版本管理：别用“final 真的 final”」复核「换一台机器或换软件后，仍能按路径找到原始素材」</td>
-<td>能指出可观察变化则保留，否则撤销</td>
+<td>文件名改日期加版本号，归档 2 个旧版</td>
+<td>按名称排序能指出最新与上一版，各 1 个</td>
+</tr>
+<tr>
+<td>5</td>
+<td>写相对路径与媒体清单，换 1 台机器打开工程</td>
+<td>0 条脱机提示，对方按清单找到 1 个镜头</td>
 </tr>
 </tbody>
 </table></div>
-<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<p>失败对照：第 3 步若删缓存后原始素材少 1 条，说明把可重建缓存当成了唯一副本，先从备份恢复原始媒体再重建缓存。不要把素材留在桌面，重装系统后 4 个根目录里就找不到它。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +169,28 @@
 </thead>
 <tbody>
 <tr>
-<td>别把素材放在桌面；系统重装就没了</td>
-<td>回到条件表第一行，把「四个根文件夹存在，媒体、项目、导出、文档各归其位」写成可勾选判据</td>
-<td>先退回「项目结构：文件夹比软件重要」单页</td>
-<td>第三个人能照表复述输入</td>
+<td>素材散在桌面，系统重装就没了</td>
+<td>建四个根目录并把素材搬进媒体目录</td>
+<td>先只建媒体和项目两个目录跑一天</td>
+<td>四个根目录都在，文件名按日期、场次、机位排序</td>
 </tr>
 <tr>
-<td>别删原始素材换空间；缓存可以重建，素材不能</td>
-<td>退回保底版本，只保留一个改动再重做</td>
-<td>缩短到 10 分钟只测这一点</td>
-<td>两版回放只有一个变量不同</td>
+<td>为腾空间删了原始素材，只剩缓存</td>
+<td>先删可重建的代理与缓存，保留原始媒体</td>
+<td>用一小段素材重建缓存验证</td>
+<td>同一路径能找到原始素材，缓存能重建</td>
 </tr>
 <tr>
-<td>别用“最新版”当文件名；三个月后没人知道它最新在哪</td>
-<td>把「换一台机器或换软件后，仍能按路径找到原始素材」改写成能看见或听到的动作</td>
-<td>换一个更近的观察点</td>
-<td>不看说明也能指出变化</td>
+<td>文件名写“最新版”，三个月后不知道哪个新</td>
+<td>用日期加版本号命名，把旧版移到归档</td>
+<td>只保留两个版本做对照</td>
+<td>按文件名排序就能看出先后</td>
 </tr>
 <tr>
-<td>交接后对方复做不出来</td>
-<td>补齐变量日志与失败版本</td>
-<td>约定同条件复核时间</td>
-<td>对方按记录独立完成一次</td>
+<td>换机器后按路径找不到素材</td>
+<td>把相对路径和媒体清单写进交接</td>
+<td>让对方只按清单找一镜</td>
+<td>对方在新机器上打开工程不弹脱机提示</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,41 +205,38 @@
 </thead>
 <tbody>
 <tr>
-<td>别把素材放在桌面；系统重装就没了</td>
-<td>输入条件没有落到可核对的记录</td>
-<td>用「四个根文件夹存在，媒体、项目、导出、文档各归其位」重写条件表第一行</td>
+<td>重装后素材没了</td>
+<td>素材放在桌面或系统盘</td>
+<td>搬进项目媒体根目录</td>
 </tr>
 <tr>
-<td>别删原始素材换空间；缓存可以重建，素材不能</td>
-<td>两版同时改动多个因素，无法归因</td>
-<td>退回保底版本，只保留一个改动</td>
+<td>删了缓存才发现原始素材也没了</td>
+<td>把可重建缓存当唯一副本</td>
+<td>从备份恢复原始素材，再生成缓存</td>
 </tr>
 <tr>
-<td>别用“最新版”当文件名；三个月后没人知道它最新在哪</td>
-<td>验收句只写结论，没有可观察信号</td>
-<td>把「换一台机器或换软件后，仍能按路径找到原始素材」改成具体动作或状态</td>
+<td>不知道哪版最新</td>
+<td>用“最新版”命名</td>
+<td>改成日期加版本号</td>
 </tr>
 <tr>
-<td>下一个人照记录做不出同样结果</td>
-<td>失败版本与变量日志没有留存</td>
-<td>存档失败版本并补写变量日志</td>
+<td>换机器脱机</td>
+<td>路径和清单没交接</td>
+<td>附媒体清单和相对路径</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-8">验收清单</h2>
 <ul>
-<li>[ ] 四个根文件夹存在，媒体、项目、导出、文档各归其位</li>
-<li>[ ] 文件名包含日期、场次和机位，能直接排序</li>
-<li>[ ] 换一台机器或换软件后，仍能按路径找到原始素材</li>
-<li>[ ] 代理和缓存在第二块盘，剪辑盘仍有可用空间</li>
-<li>[ ] 系统盘保留至少 20%，没有红色警告</li>
-<li>[ ] 清缓存后项目能重建，原始素材一条没少</li>
-<li>[ ] 已用「四个根文件夹存在，媒体、项目、导出、文档各归其位」「文件名包含日期、场次和机位，能直接排序」「换一台机器或换软件后，仍能按路径找到原始素材」逐项判定并留下勾选记录。</li>
-<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+<li>[ ] 媒体、项目、导出、文档 4 个根目录各归其位</li>
+<li>[ ] 文件名含日期、场次、机位 3 项，能直接排序</li>
+<li>[ ] 代理和缓存在第 2 块盘，系统盘保留至少 20%</li>
+<li>[ ] 清 1 次缓存后项目能重建，原始素材 0 条减少</li>
+<li>[ ] 相对路径与媒体清单齐全，换 1 台机器 0 条脱机提示</li>
+<li>[ ] 接手人按清单找到 1 个镜头；失败版与原因各有存档。</li>
 </ul>
 <h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/deep-asset-management-record.zh.md" download>下载资产管理：结构、代理、版本记录模板（Markdown）</a></p>
-<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<p><a href="../../assets/templates/deep-asset-management-record.zh.md" download>下载资产管理记录模板（Markdown）</a> 模板包含本页专属字段：4 个根目录清单、日期/场次/机位 3 项命名、系统盘 20% 读数、第 2 块盘缓存与 1 次重建、相对路径与媒体清单、换 1 台机器的脱机结果。每份只记录可观察事实，不用「最新版」这类无法排序的名称。</p>
 <h2 id="section-10">边界</h2>
 <ul>
 <li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
@@ -248,6 +254,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://story.tvcn.org/article/deep-structure-turn/">结构转折：中点、结尾、格式</a>，下游读 <a href="https://animation.tvcn.org/article/asset-handoff/">资产交接：命名、版本、缓存</a>，横向读 <a href="https://post.tvcn.org/article/deep-color-pipeline/">色彩管线：管理、一级、LUT</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg：文档</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（FFmpeg 编解码/封装文档，不是交付规范）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -256,9 +263,9 @@
 </ul></aside>
 <div class="related"><a href="/article/deep-color-pipeline/">色彩管线：管理、一级、LUT <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/deep-edit-rhythm/">剪辑节奏：精剪、并行、音乐 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/archive-reuse/">← 上一篇</a>
+    <a href="../../article/cutting-points/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/deep-edit-rhythm/">下一篇 →</a>
+    <a href="../../article/deep-color-pipeline/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

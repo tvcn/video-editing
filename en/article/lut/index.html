@@ -58,13 +58,13 @@
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="lut-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/lut-en.svg" alt="Structure diagram for LUT: A Starting Point, Not a Finish.">
-  <figcaption>Watch “Balance exposure and white balance before the LUT.” and “Check whether blacks lifted or highlights picked up”; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Balance exposure and white balance before the LUT." and "Check whether blacks lifted or highlights picked up"; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT…</p>
-<p>Conclusion：A LUT is a start, not a finish. Return to primary correction and check blacks and highlights.</p>
+<p>Task:Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer)</p>
+<p>Conclusion:A LUT is a start, not a finish. Return to primary correction and check blacks and highlights.</p>
 <p><strong>Kinds of LUT</strong></p>
 <p>Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer). A technical LUT belongs at the front of colour management; a creative LUT comes after the primary grade. Do not stack all three in one node.</p>
 <p>Confirm the LUT’s input colour space and cube size. Put a Rec.709 LUT on Log footage and black level and highlights will be wrong.</p>
@@ -79,7 +79,7 @@
 <p>Log LUT name, input colour space, strength, node position, output transform and viewing standard. Watch the whole timeline in Rec.709 before delivery, not a single frame.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “LUT: A Starting Point, Not a Finish”; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "LUT: A Starting Point, Not a Finish"; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
@@ -93,12 +93,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Balance exposure and white bala…</td>
-<td>This page only covers “LUT: A Starting Point, Not a Finish”; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S24] <a href="https://acescentral.com/">ACESCentral: ACES</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R BT.709</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve: Official Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Node order” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test</td>
+<td>Summary and field note: Balance exposure and white balance before the LUT</td>
+<td>This page only covers "LUT: A Starting Point, Not a Finish"; it does not replace Mastering: One File to Rule the Delivery, Mixing: Land the Dialogue Before the Music, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Balance exposure and white…</td>
+<td>Field practice: Balance exposure and white balance before the LUT</td>
 <td>Do not use a LUT as a repair; it only tints the problem one color</td>
 </tr>
 <tr>
@@ -127,20 +127,21 @@
 <tr>
 <td>1</td>
 <td>Balance exposure and white balance before the LUT</td>
-<td>Before the LUT: exposure is correct and white balance neutral…</td>
+<td>Before the LUT: exposure is correct and white balance neutral; black level neither lifts nor crushes on the waveform.</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Check whether blacks lifted or highlights picked up a cast</td>
-<td>After the LUT: highlights are not visibly tinted and skin…</td>
+<td>After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Fix in primary and then decide how much LUT strength to keep</td>
-<td>At 50% LUT strength the image still holds; that proves…</td>
+<td>At 50% LUT strength the image still holds; that proves the base grade is right</td>
 </tr>
 </tbody>
 </table></div>
+<p>Recompute: separate 3 LUT types, lower strength to 50%, and check 2 shots for 10 seconds each so highlights and skin still hold.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -153,22 +154,22 @@
 </thead>
 <tbody>
 <tr>
-<td>This page only covers “LUT: A Starting Point, Not a…</td>
+<td>This page only covers "LUT: A Starting Point, Not a Finish"</td>
 <td>Balance exposure and white balance before the LUT.</td>
 <td>Check whether blacks lifted or highlights picked up a cast.</td>
-<td>Before the LUT: exposure is correct and white balance neutral…</td>
+<td>Before the LUT: exposure is correct and white balance neutral; black level neither lifts nor crushes on the waveform.</td>
 </tr>
 <tr>
-<td>Do not use a LUT as a repair; it only…</td>
-<td>Fix in primary and then decide how much LUT strength…</td>
-<td>Check 1 is only staged (“The footage is correctly exposed…</td>
-<td>After the LUT: highlights are not visibly tinted and skin…</td>
+<td>Do not use a LUT as a repair; it only tints the problem one color</td>
+<td>Fix in primary and then decide how much LUT strength to keep</td>
+<td>Check 1 is only staged ("The footage is correctly exposed and neutral before the LUT</td>
+<td>After the LUT: highlights are not visibly tinted and skin has not gone uniformly orange or green</td>
 </tr>
 <tr>
 <td>A LUT is a start</td>
-<td>Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT…</td>
-<td>Do not use a LUT as a repair; it only…</td>
-<td>At 50% LUT strength the image still holds; that proves…</td>
+<td>Separate three kinds: technical LUT (Log→Rec.709, colour-space conversion), creative LUT (a look) and calibration LUT (monitor or printer)</td>
+<td>Do not use a LUT as a repair; it only tints the problem one color</td>
+<td>At 50% LUT strength the image still holds; that proves the base grade is right</td>
 </tr>
 </tbody>
 </table></div>
@@ -176,7 +177,7 @@
 <p>Do not use a LUT as a repair; it only tints the problem one color.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“The footage is correctly exposed and neutral b…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“After the LUT, blacks are not lifted and highl…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT as a repair; it only tints the problem one color.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("The footage is correctly exposed and neutral before the LUT"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("After the LUT, blacks are not lifted and highlights show no obvious cast"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use a LUT as a repair; it only tints the problem one color.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/lut-record.en.md" download>Download the LUT: A Starting Point, Not a Finish work record (Markdown)</a></p>
@@ -190,7 +191,7 @@
 <ul><li>The footage is correctly exposed and neutral before the LUT.</li><li>After the LUT, blacks are not lifted and highlights show no obvious cast.</li><li>Lower the LUT strength and the image still returns to a deliverable state.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Balance exposure and white balance before the LUT.”. Note one timecode and one difference before keeping it.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Balance exposure and white balance before the LUT.". Note one timecode and one difference before keeping it.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -202,17 +203,18 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://story.tvcn.org/en/article/character-arc/">Character Arc: Not Better, Different Choices</a> upstream, <a href="https://tools.tvcn.org/en/article/davinci-node/">DaVinci Nodes: Nodes Are Not Filters</a> downstream and <a href="https://post.tvcn.org/en/article/hdr/">HDR: You Need HDR on Set and in the Room</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S24] <a href="https://acescentral.com/">ACESCentral: ACES</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R BT.709</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Do this” section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve: Official Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Node order” section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S24] <a href="https://acescentral.com/">ACESCentral: ACES</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against ACES color specification, not a grading tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R BT.709</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Do this" section against BT.709 HD television parameters, not on-set exposure advice; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve: Official Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Node order" section against official Resolve product/documentation entry, not a third-party tutorial; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/mastering/">Mastering: One File to Rule the Delivery <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/mix-dialogue/">Mixing: Land the Dialogue Before the Music <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/secondary-correction/">← Previous</a>
+    <a href="../../../en/article/loudness/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/hdr/">Next →</a>
+    <a href="../../../en/article/mastering/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

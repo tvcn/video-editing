@@ -60,6 +60,11 @@
   <img src="../../assets/notes/sound-bridge.svg" width="1280" height="720" alt="声音桥接时间线：J-cut 在画面切换前放入下一场声音，L-cut 在画面切换后保留上一场声音，两者都要避免对白重叠并保持画面独立成立。">
   <figcaption>先看画面切点与音频起止是否错开，再判断桥的是地点、情绪还是信息；对白不能无意相撞，静音版也必须成立。图中为 TVCN 原创时间线示意，不是实际软件界面。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="transitions-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/transitions.svg" width="1280" height="720" alt="声音先走：J-cut 与 L-cut与转场：不是遮住时间，是交代时间的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/transitions/">转场：不是遮住时间，是交代时间</a>：看“先问硬切能否交代时间、地点和人物”，再回本页核“先让画面硬切成立，再只在不顺的一处让下一场声音提前或上一场声音延后”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">任务与结论</h2>
@@ -121,44 +126,45 @@
 </ol>
 <p>先硬切、后定位、再加桥，可以避免把声音桥变成默认装饰。每一次桥都应该修复一个可描述的问题；没有问题时，硬切通常更直接。</p>
 <h2 id="section-5">完整例子：同一场戏的两个声音桥</h2>
-<p>条件：虚构室内对话戏，24 fps 非丢帧，序列从 00:00:00:00 开始。林岚在走廊接到电话，随后切到屋内听电话的她。两个画面切点分别固定在 00:00:12:00 和 00:00:28:00。所有源片段时间码均以各自素材起点计算。</p>
+<p>条件：虚构室内对话，24 fps 非丢帧，00:00:00:00 起；2 个画面切点固定在 12:00 和 28:00，所有源时间码按各自素材起点算。核算：J-cut 前量 12:00−11:00=1 秒=24 帧，L-cut 后量 29:00−28:00=1 秒=24 帧。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">计算或操作</th>
-<th scope="col">结果</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>第一个硬切：A 画面到 12:00，B 画面从 12:00 开始；A 最后一句在 10:18 结束</td>
-<td>画面能成立，但观众晚 24 帧才听见 B 的空间与来电者</td>
+<td>第一个硬切 A→B 在 12:00，A 尾句 10:18 结束</td>
+<td>画面成立，但 B 空间晚 24 帧才听见</td>
 </tr>
 <tr>
 <td>2</td>
-<td>J-cut：B 的台词源 02:10:00–02:11:12，长 36 帧；放到时间线 11:00–12:12</td>
-<td>声音比画面早 24 帧进入，并在新画面继续 12 帧；A 台词与 B 台词之间留 12 帧间隔</td>
+<td>J-cut：B 源 02:10:00–02:11:12 共 36 帧放 11:00–12:12</td>
+<td>声音早 24 帧进入、新画面续 12 帧，A/B 留 12 帧间隔</td>
 </tr>
 <tr>
 <td>3</td>
-<td>第二个硬切：A 说话者画面到 28:00，B 听者画面从 28:00 开始；B 的回复从 29:00 开始</td>
-<td>若 A 声音在 28:00 齐切，最后一个词的尾音会被截断</td>
+<td>第二个硬切在 28:00，B 回复从 29:00 开始</td>
+<td>A 声音在 28:00 齐切会截断尾音</td>
 </tr>
 <tr>
 <td>4</td>
-<td>L-cut：A 的台词源 01:20:00–01:22:00，长 48 帧；放到时间线 27:00–29:00</td>
-<td>画面在 28:00 切走，A 的声音保留 24 帧；B 在 29:00 才回答，没有对白重叠</td>
+<td>L-cut：A 源 01:20:00–01:22:00 共 48 帧放 27:00–29:00</td>
+<td>画面 28:00 切走、A 声留 24 帧，0 处对白重叠</td>
 </tr>
 <tr>
 <td>5</td>
-<td>两条桥的环境声在各自切点前后各取 6 帧做交叉淡化</td>
-<td>连接处保持连续；尾音、呼吸和首个辅音不被淡化截断</td>
+<td>两桥切点前后各取 6 帧共同环境声做交叉淡化</td>
+<td>连接连续，尾音、呼吸、首辅音 0 处被截</td>
 </tr>
 </tbody>
 </table></div>
-<p>重叠核算：J-cut 的桥前量为 12:00−11:00=1 秒，即 24 帧；L-cut 的桥后量为 29:00−28:00=1 秒，即 24 帧。两处都不是“移动整个场景”，而是只改音频落点。若第二个切点前 A 已经无话，L-cut 应改为保留环境声或直接硬切；若 B 的台词承担揭示，提前 1 秒会泄露答案，应缩短到 6–12 帧或改用画面反应。</p>
+<p>失败对照：第 5 步若辅音像被咬掉，说明切点落在音节中间或淡化盖住起音；恢复完整源区间，把 6 帧淡化移到波形较稳的环境声段，不要统一套桥长。</p>
+<p>最终决定：两桥前量/后量各 24 帧、0 处辅音截断、0 处对白重叠，3 条都过才保留；若 B 台词揭示答案，把前量缩到 6–12 帧改用画面反应。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -299,6 +305,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/path-post/">剪辑、调色与声音</a>，下游读 <a href="https://shoot.tvcn.org/article/deep-sound-rig/">声音吊杆：双系统、无线、杆操</a>，横向读 <a href="https://post.tvcn.org/article/cutting-points/">剪辑点：信息、动作、视线与声音的交接</a>。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
 <li>[S27] <a href="https://www.itu.int/rec/R-REC-BS.1770/en">ITU-R BS.1770：响度与真峰值测量</a> — 2026-11-28 访问。用于区分节目响度测量与剪辑桥接；不用于证明桥长、淡入淡出或 J/L 的创意效果。</li>
@@ -307,9 +314,9 @@
 <div class="related"><a href="/article/sound-post/">声音后期先修噪声，再谈氛围 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/sound-post-workflow/">声音后期：从对白到终混的顺序 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/vfx-composite"><span class="mono">上一篇</span>合成：先让两层信同一种光</a><a href="/article/subtitles"><span class="mono">下一篇</span>字幕：让观众读完，不是逐字抄</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/vfx-composite/">← 上一篇</a>
+    <a href="../../article/sound/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/subtitles/">下一篇 →</a>
+    <a href="../../article/sound-post/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

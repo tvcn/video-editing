@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>声音混音：对白、响度、拟音</span></div>
-<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>声音混音：对白、响度、拟音</h1><p class="article-deck">混音不是把声音调大；对白、响度和拟音要各就各位，观众才不累。</p><div class="article-meta"><span>8 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>声音混音：对白、响度、拟音</h1><p class="article-deck">混音不是把声音调大；对白、响度和拟音要各就各位，观众才不累。</p><div class="article-meta"><span>6 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>混音不是把声音调大；对白、响度和拟音要各就各位，观众才不累。 本页把「声音后期：从对白到终混的顺序」「响度：平台目标与真峰值」「Foley：脚步、衣服、门把手」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -61,11 +61,16 @@
   <img src="../../assets/notes/deep-sound-mix.svg" width="1280" height="720" alt="声音混音：对白、响度、拟音 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「声音后期：从对白到终混的顺序」向右看：先用「整片积分响度落在平台目标附近，不是凭耳朵猜」定输入，再用「真峰值不超过 -1 dB，没有连续红区」做动作，最后用「对白仍然清楚，音乐和环境没有把动态压死」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-dialogue-edit.svg" width="1280" height="720" alt="声音混音：对白、响度、拟音与对白剪辑：让停顿说话的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“混音不是把声音调大”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话中把「声音后期：从对白到终混的顺序」「响度：平台目标与真峰值」「Foley：脚步、衣服、门把手」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
-<p>结论：先用「整片积分响度落在平台目标附近，不是凭耳朵猜」确定输入；再用「真峰值不超过 -1 dB，没有连续红区」做一次最小动作；最后用「对白仍然清楚，音乐和环境没有把动态压死」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<p>任务：在一次工作会话里把对白、响度测量和 Foley 接成闭环，交出一张写有平台目标、真峰值和对白可懂度的记录。</p>
+<p>结论：整片积分响度按平台目标测，不凭耳朵猜；真峰值不超过 −1 dB，没有连续红区；对白仍然清楚，音乐和环境没有把动态压死。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -79,7 +84,7 @@
 <tr>
 <td>「声音后期：从对白到终混的顺序」的输入</td>
 <td>对应单页、素材清单与现场记录</td>
-<td>一条品牌片在粗剪时就铺满音乐，客户觉得“有情绪”。等到终混，对白被音乐盖住，只能整体降音乐；降完片子又变得平。…</td>
+<td>粗剪就铺满音乐，终混时对白被盖、降完又变平。</td>
 </tr>
 <tr>
 <td>「响度：平台目标与真峰值」的中间结果</td>
@@ -106,48 +111,57 @@
 <p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
 <h2 id="section-4">怎么做</h2>
 <ol>
-<li>用三行表写下素材、环境与验收判据，第一行直接抄入「整片积分响度落在平台目标附近，不是凭耳朵猜」。</li>
-<li>只按「声音后期：从对白到终混的顺序」做 20 分钟最小动作，不加入「响度：平台目标与真峰值」的方法。</li>
-<li>接上「响度：平台目标与真峰值」：把「真峰值不超过 -1 dB，没有连续红区」作为中途检查点，达不到就停在这里修。</li>
-<li>用「Foley：脚步、衣服、门把手」做对照，按「对白仍然清楚，音乐和环境没有把动态压死」判断变化是否可见。</li>
-<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
-<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+<li>solo 对白听 1 遍，逐句标出听不清的 2 处并修掉。</li>
+<li>补连续底噪跨过 1 个切点，只留环境声听 1 遍。</li>
+<li>用表测积分响度与真峰值各 1 次，只调 1 处增益复测。</li>
+<li>加音乐前留 1 处安静，再听 1 遍。</li>
+<li>加脚步、衣服、门把手 3 类 Foley，按画面左右摆 1 次。</li>
+<li>加环境后再听 1 遍，记录 2 处动态仍在。</li>
 </ol>
-<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。solo 对白 1 遍，1 个切点补底噪，响度与真峰值各测 1 次，3 类 Foley 按画面摆位。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
-<th scope="col">结果与判据</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>按「整片积分响度落在平台目标附近，不是凭耳朵猜」写条件表并锁定素材与设备</td>
-<td>三行齐全，下一个人能读出输入</td>
+<td>solo 对白听 1 遍，标出 2 处听不清并修掉</td>
+<td>2 处修完不看字幕也能听懂</td>
 </tr>
 <tr>
 <td>2</td>
-<td>做 A 版，只执行「声音后期：从对白到终混的顺序」</td>
-<td>「整片积分响度落在平台目标附近，不是凭耳朵猜」成立再继续，否则停在单点</td>
+<td>补连续底噪跨过 1 个切点，只留环境声听 1 遍</td>
+<td>切点前后底噪 0 处断开</td>
 </tr>
 <tr>
 <td>3</td>
-<td>做 B 版，加入「响度：平台目标与真峰值」并检查「真峰值不超过 -1 dB，没有连续红区」</td>
-<td>两版只有一个变量不同</td>
+<td>用表测积分响度与真峰值各 1 次，只调 1 处增益</td>
+<td>响度接近平台目标，真峰值不超过 −1 dB</td>
 </tr>
 <tr>
 <td>4</td>
-<td>用「Foley：脚步、衣服、门把手」复核「对白仍然清楚，音乐和环境没有把动态压死」</td>
-<td>能指出可观察变化则保留，否则撤销</td>
+<td>音乐前留 1 处安静，再听 1 遍</td>
+<td>观众指出音乐进入对应的是哪 1 个动作变化</td>
+</tr>
+<tr>
+<td>5</td>
+<td>加脚步/衣服/门把手 3 类 Foley，按画面左右摆 1 次</td>
+<td>观众能指出声音从哪 1 边来</td>
+</tr>
+<tr>
+<td>6</td>
+<td>加环境后再听 1 遍，记录 2 处动态</td>
+<td>对白仍清楚，音乐环境没有把动态压死</td>
 </tr>
 </tbody>
 </table></div>
-<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<p>失败对照：第 3 步若真峰值连续红区，回到平台目标按表测积分响度与真峰值，只调 1 处增益再测 1 次。不要在粗剪就铺满音乐，那样对白被盖后再降音乐，动态就平了。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +174,28 @@
 </thead>
 <tbody>
 <tr>
-<td>一条品牌片在粗剪时就铺满音乐，客户觉得“有情绪”。等到终混，对白被音乐盖住，只能整体降音乐；降完片子又变得平。…</td>
-<td>回到条件表第一行，把「整片积分响度落在平台目标附近，不是凭耳朵猜」写成可勾选判据</td>
-<td>先退回「声音后期：从对白到终混的顺序」单页</td>
-<td>第三个人能照表复述输入</td>
+<td>粗剪就铺满音乐，终混时对白被盖、降完又变平</td>
+<td>先修对白清晰度，音乐留到最后</td>
+<td>只降音乐一版作对照</td>
+<td>对白不用字幕也能听清</td>
 </tr>
 <tr>
-<td>音乐不是遮羞布。对白不清，先修对白；环境不连续，先补底噪。把音乐留到最后，才有空间做真正的情绪</td>
-<td>退回保底版本，只保留一个改动再重做</td>
-<td>缩短到 10 分钟只测这一点</td>
-<td>两版回放只有一个变量不同</td>
+<td>环境声在切点断掉</td>
+<td>补连续底噪跨过切点</td>
+<td>只留环境声试听一遍</td>
+<td>切点前后底噪不断</td>
 </tr>
 <tr>
-<td>别把响度当竞争力；压限器压扁了，对白会更累</td>
-<td>把「对白仍然清楚，音乐和环境没有把动态压死」改写成能看见或听到的动作</td>
-<td>换一个更近的观察点</td>
-<td>不看说明也能指出变化</td>
+<td>响度靠耳朵猜，真峰值连续爆表</td>
+<td>用表测积分响度与真峰值</td>
+<td>只调一处增益复测</td>
+<td>积分响度接近平台目标，真峰值不超过 -1 dB</td>
 </tr>
 <tr>
-<td>交接后对方复做不出来</td>
-<td>补齐变量日志与失败版本</td>
-<td>约定同条件复核时间</td>
-<td>对方按记录独立完成一次</td>
+<td>音效与画面方向不符</td>
+<td>按画面左右移动摆位</td>
+<td>只修一个脚步声</td>
+<td>观众能指出声音从哪边来</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,41 +210,38 @@
 </thead>
 <tbody>
 <tr>
-<td>一条品牌片在粗剪时就铺满音乐，客户觉得“有情绪”。等到终混，对白被音乐盖住，只能整体降音乐；降完片子又变得平。…</td>
-<td>输入条件没有落到可核对的记录</td>
-<td>用「整片积分响度落在平台目标附近，不是凭耳朵猜」重写条件表第一行</td>
+<td>音乐盖住对白</td>
+<td>音乐先于对白定下来</td>
+<td>先修对白，再加音乐</td>
 </tr>
 <tr>
-<td>音乐不是遮羞布。对白不清，先修对白；环境不连续，先补底噪。把音乐留到最后，才有空间做真正的情绪</td>
-<td>两版同时改动多个因素，无法归因</td>
-<td>退回保底版本，只保留一个改动</td>
+<td>切点处环境声消失</td>
+<td>底噪没有跨切点铺</td>
+<td>补连续底噪</td>
 </tr>
 <tr>
-<td>别把响度当竞争力；压限器压扁了，对白会更累</td>
-<td>验收句只写结论，没有可观察信号</td>
-<td>把「对白仍然清楚，音乐和环境没有把动态压死」改成具体动作或状态</td>
+<td>响度爆表或片子发闷</td>
+<td>用耳朵代替测量</td>
+<td>按平台目标测积分响度和真峰值</td>
 </tr>
 <tr>
-<td>下一个人照记录做不出同样结果</td>
-<td>失败版本与变量日志没有留存</td>
-<td>存档失败版本并补写变量日志</td>
+<td>声音方向与画面相反</td>
+<td>音效摆位没按画面走</td>
+<td>按左右移动重摆</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-8">验收清单</h2>
 <ul>
-<li>[ ] 整片积分响度落在平台目标附近，不是凭耳朵猜</li>
-<li>[ ] 真峰值不超过 -1 dB，没有连续红区</li>
-<li>[ ] 对白仍然清楚，音乐和环境没有把动态压死</li>
-<li>[ ] 先 solo 对白，确认每句都能听懂</li>
-<li>[ ] 加音乐再听一遍</li>
-<li>[ ] 加环境再听一遍</li>
-<li>[ ] 已用「整片积分响度落在平台目标附近，不是凭耳朵猜」「真峰值不超过 -1 dB，没有连续红区」「对白仍然清楚，音乐和环境没有把动态压死」逐项判定并留下勾选记录。</li>
-<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+<li>[ ] solo 对白 1 遍，2 处听不清已修，不看字幕能听懂</li>
+<li>[ ] 1 个切点前后底噪 0 处断开</li>
+<li>[ ] 积分响度接近平台目标，真峰值不超过 −1 dB</li>
+<li>[ ] 音乐进入前有 1 处安静，观众能指出对应动作</li>
+<li>[ ] 3 类 Foley 按画面左右摆位，方向可指认</li>
+<li>[ ] 加环境后仍保留 2 处动态；失败版与原因各有存档。</li>
 </ul>
 <h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/deep-sound-mix-record.zh.md" download>下载声音混音：对白、响度、拟音记录模板（Markdown）</a></p>
-<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<p><a href="../../assets/templates/deep-sound-mix-record.zh.md" download>下载声音终混记录模板（Markdown）</a> 模板包含本页专属字段：solo 对白 2 处修整、1 个切点底噪、平台目标与真峰值 −1 dB 读数、音乐前 1 处安静、脚步/衣服/门把手 3 类 Foley、加环境后的 2 处动态。每份只记录可观察事实，不用「差不多」这类无法测量的结论。</p>
 <h2 id="section-10">边界</h2>
 <ul>
 <li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
@@ -248,6 +259,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://story.tvcn.org/article/deep-dialogue-subtext/">对白潜台词：一个人也能演</a>，下游读 <a href="https://shoot.tvcn.org/article/deep-sound-rig/">声音吊杆：双系统、无线、杆操</a>，横向读 <a href="https://post.tvcn.org/article/deep-color-pipeline/">色彩管线：管理、一级、LUT</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S27] <a href="https://www.itu.int/rec/R-REC-BS.1770/en">ITU-R BS.1770：响度与真峰值测量</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（BS.1770 响度测量方法，不是话筒选购）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -255,7 +267,7 @@
 </ul></aside>
 <div class="related"><a href="/article/deep-subtitle-delivery/">字幕交付：SDH、多语、音频描述 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/dit-data-handoff/">DIT 与数据交接：现场到后期的第一次交接 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/deep-camera-move/">运镜：手持、稳定器、覆盖 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-color-pipeline/">← 上一篇</a>
+    <a href="../../article/deep-remote-review/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
     <a href="../../article/deep-subtitle-delivery/">下一篇 →</a>
   </nav>

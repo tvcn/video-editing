@@ -90,8 +90,8 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：套 LUT 前先把曝光和白平衡做平；套完检查黑位是否发灰、高光…</td>
-<td>本页只解决「LUT：起点不是终点」这一个问题；不替代 母版：交付前定一个唯一版本、混音：先让对白站住，再加音乐、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。 ## 参考与延伸阅读 - [S24] <a href="https://acescentral.com/">ACESCentral：ACES 色彩规范</a> — 2026-11-26 访问。用于核对「调色验收记录」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 - [S25] <a href="https://www.itu.int/rec/R-REC-BT.709/en">ITU-R BT.709</a> — 2026-11-26 访问。用于核对「现场」一节的术语/方法/规则（BT.709 高清电视参数，不是现场曝光建议）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。 - [S30] <a href="https://www.blackmagicdesign.com/products/davinciresolve">DaVinci Resolve：官方文档</a> — 2026-11-26 访问。用于核对「节点顺序」一节的术语/方法/规则（Resolve 官方产品/文档入口，不是第三方教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试</td>
+<td>摘要与现场说明：套 LUT 前先把曝光和白平衡做平；套完检查黑位是否发灰、高光是否染色，再回一级校正</td>
+<td>本页只解决「LUT：起点不是终点」这一个问题；不替代 母版：交付前定一个唯一版本、混音：先让对白站住，再加音乐、构图：先让观众知道看哪里。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</td>
 </tr>
 <tr>
 <td>现场条件</td>
@@ -141,6 +141,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：技术、创意、校准 3 个 LUT 分开；强度先降到 50% 看黑位和高光；在高光镜与肤色镜共 2 个镜头上各看 10 秒，画面仍成立才保留。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -200,6 +201,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://story.tvcn.org/article/character-arc/">人物弧光：不是变好，是选择变了</a>，下游读 <a href="https://tools.tvcn.org/article/davinci-node/">达芬奇节点：节点不是滤镜</a>，横向读 <a href="https://post.tvcn.org/article/hdr/">HDR：先有 HDR 的素材和监看</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S24] <a href="https://acescentral.com/">ACESCentral：ACES 色彩规范</a> — 2026-11-26 访问。用于核对「调色验收记录」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -208,9 +210,9 @@
 </ul></aside>
 <div class="related"><a href="/article/mastering/">母版：交付前定一个唯一版本 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/mix-dialogue/">混音：先让对白站住，再加音乐 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/secondary-correction/">← 上一篇</a>
+    <a href="../../article/loudness/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/hdr/">下一篇 →</a>
+    <a href="../../article/mastering/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

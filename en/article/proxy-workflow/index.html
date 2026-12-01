@@ -51,20 +51,25 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://post.tvcn.org/">Post</a><span>/</span><span>Proxy Workflow: Cut First, Quality Later</span></div>
-<header class="article-hero"><p class="eyebrow">Post / Editing</p><h1>Proxy Workflow: Cut First, Quality Later</h1><p class="article-deck">Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.</p><div class="article-meta"><span>2 min quick read + 8 min deep read · Field note</span><span>TVCN Post Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Post / Editing</p><h1>Proxy Workflow: Cut First, Quality Later</h1><p class="article-deck">Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.</p><div class="article-meta"><span>2 min quick read + 9 min deep read · Field note</span><span>TVCN Post Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
 
-<article class="article-body"><p>Proxies solve “the machine cannot cut the originals,” not “quality can drop.” Keep the original filename, timecode and reel name, finish the cut, relink to the originals, then export the master.</p>
+<article class="article-body"><p>Proxies solve "the machine cannot cut the originals," not "quality can drop." Keep the original filename, timecode and reel name, finish the cut, relink to the originals, then export the master.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="proxy-workflow-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/proxy-workflow-en.svg" alt="Structure diagram for Proxy Workflow: Cut First, Quality Later.">
-  <figcaption>Watch “Generate ProRes Proxy or quarter-resolution files on a” and “Set the originals to read-only and edit only”; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Generate ProRes Proxy or quarter-resolution files on a" and "Set the originals to read-only and edit only"; judge whether removing one shot makes the scene faster rather than muddier. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-dialogue-edit-en.svg" width="1280" height="720" alt="Comparison diagram of Proxy Workflow: Cut First, Quality Later and Dialogue Editing: Let the Pause Speak.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a>: check whether Four beats of dialogue editing Structure diagram: follow the ord, then verify Proxies do not lower the final quality here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Choose proxy resolution from timeline needs, not always the smallest.…</p>
-<p>Conclusion：Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.</p>
+<p>Task:Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate</p>
+<p>Conclusion:Proxies do not lower the final quality; they let the edit move. Keep the originals untouched.</p>
 <p><strong>A proxy is an editing copy, not a delivery file</strong></p>
 <p>Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate.</p>
 
@@ -80,12 +85,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Use ProRes Proxy or quarter-resol…</td>
+<td>Summary and field note: Use ProRes Proxy or quarter-resolution proxies on a separate SSD</td>
 <td>Every proxy must map to one original. Renaming, dropping timecode or mixing frame rates turns relinking into manual file hunting. Before delivery, confirm the master points at originals, not proxies</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Generate ProRes Proxy or quar…</td>
+<td>Field practice: Generate ProRes Proxy or quarter-resolution files on a separate SSD</td>
 <td>Do not treat proxies as masters; deliver before relinking and the quality shows</td>
 </tr>
 <tr>
@@ -98,13 +103,12 @@
 <p>Every proxy must map to one original. Renaming, dropping timecode or mixing frame rates turns relinking into manual file hunting. Before delivery, confirm the master points at originals, not proxies.</p>
 
 <h2 id="section-4">Do this</h2>
-<p>Use ProRes Proxy or quarter-resolution proxies on a separate SSD. Lock the originals as read-only, edit only proxies, and relink before delivery.</p>
+<p>Three cameras of 4K originals will not cut smoothly. Proxies make the edit move; they do not lower the master. Test 3 streams on 1 machine, generate quarter-resolution proxies, and sample 3 shots after relinking so 0 proxy files reach the master.</p>
 
-<p>Proxies do not lower delivery quality; they let the edit run. Originals stay untouched beside them.</p>
-<ol><li>Generate ProRes Proxy or quarter-resolution files on a separate SSD.</li><li>Set the originals to read-only and edit only against proxies.</li><li>Relink to originals before delivery and confirm no proxy slipped into the master.</li></ol>
+<ol><li>Test 3 4K streams on 1 machine before generating proxies</li><li>Generate quarter-resolution proxies and keep original filename, timecode and reel</li><li>Put proxies on a separate SSD and set originals read-only</li><li>Cut all 3 cameras against proxies and record 3 in-points</li><li>Relink to originals and sample 3 random shots for resolution and detail</li><li>Check media links once more before export</li></ol>
 
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Windows 11 (RTX 3060) + macOS 14 (M1); re-run in DaVinci Resolve 20 and Premiere Pro 2025; results vary by machine.</p>
+<p>Conditions: a composite drill of 3 cameras of 4K originals, quarter-resolution proxies on a separate SSD, 3 streams played on 1 machine and 3 random shots checked after relinking, not a client case.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
@@ -116,21 +120,38 @@
 <tbody>
 <tr>
 <td>1</td>
-<td>Generate ProRes Proxy or quarter-resolution files on a separate SSD</td>
-<td>Proxies and originals live on separate drives and the originals…</td>
+<td>Test 3 4K streams on 1 machine before generating proxies</td>
+<td>at least 2 of 3 streams drop frames, confirming the need for proxies</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Set the originals to read-only and edit only against proxies</td>
-<td>The timeline references proxies only, with one-to-one names and paths.</td>
+<td>Generate quarter-resolution proxies and keep original filename, timecode and reel</td>
+<td>3 cameras each get 1 proxy set with 0 renamed files</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Relink to originals before delivery and confirm no proxy slipped into the master</td>
-<td>After relinking, three random shots return to original resolution and…</td>
+<td>Put proxies on a separate SSD and set originals read-only</td>
+<td>2 file types on 2 drives with 0 writes to originals</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Cut all 3 cameras against proxies and record 3 in-points</td>
+<td>3 streams play with 0 dropped frames and 3 in-points remain traceable</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Relink to originals and sample 3 random shots for resolution and detail</td>
+<td>3 shots return to 4K with 0 proxies left in the master</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Check media links once more before export</td>
+<td>0 links point to proxies and 1 list records the relink</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: if step 5 relinks only 1 of 3 shots before export, 2 shots stay soft in the finished file. All 3 sampled shots must return to 4K before mastering.
+Final decision: 3 proxy sets map one-to-one, 3 streams play with 0 drops, 3 sampled shots return to 4K and 0 master links point to proxies; never deliver proxies in place of originals.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -146,27 +167,24 @@
 <td>Every proxy must map to one original.</td>
 <td>Generate ProRes Proxy or quarter-resolution files on a separate SSD.</td>
 <td>Set the originals to read-only and edit only against proxies.</td>
-<td>Proxies and originals live on separate drives and the originals…</td>
+<td>Proxies and originals live on separate drives and the originals are read-only</td>
 </tr>
 <tr>
-<td>Do not treat proxies as masters; deliver before relinking and…</td>
-<td>Relink to originals before delivery and confirm no proxy slipped…</td>
-<td>Check 1 is only staged (“Proxies and originals live on…</td>
+<td>Do not treat proxies as masters; deliver before relinking and the quality shows</td>
+<td>Relink to originals before delivery and confirm no proxy slipped into the master</td>
+<td>Check 1 is only staged ("Proxies and originals live on separate drives and the originals are read-only</td>
 <td>The timeline references proxies only, with one-to-one names and paths.</td>
 </tr>
 <tr>
 <td>Proxies do not lower the final quality;</td>
-<td>Choose proxy resolution from timeline needs, not always the smallest.…</td>
-<td>Do not treat proxies as masters; deliver before relinking and…</td>
-<td>After relinking, three random shots return to original resolution and…</td>
+<td>Choose proxy resolution from timeline needs, not always the smallest. On multicam, test how many streams one machine can play before choosing a bitrate</td>
+<td>Do not treat proxies as masters; deliver before relinking and the quality shows</td>
+<td>After relinking, three random shots return to original resolution and detail</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-7">Failure and fix</h2>
-<p>Do not treat proxies as masters; deliver before relinking and the quality shows.</p>
-
-<p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Proxies and originals live on separate drives…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The timeline references proxies only, with one…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not treat proxies as masters; deliver before relinking and the quality shows.</li></ul>
+<ul><li><strong>Proxy as master:</strong>delivery before relinking leaves 1 of 3 shots soft; check that 0 master links point to proxies.</li><li><strong>Renamed or retimed files:</strong>relink turns into a manual hunt and 3 cameras no longer match; keep filename, timecode and reel on every proxy.</li><li><strong>Only 1 shot relinked:</strong>the other 2 stay at quarter resolution; sample 3 shots and confirm all return to 4K.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/proxy-workflow-record.en.md" download>Download the Proxy Workflow: Cut First, Quality Later work record (Markdown)</a></p>
@@ -178,7 +196,7 @@
 <ul><li>Proxies and originals live on separate drives and the originals are read-only.</li><li>The timeline references proxies only, with one-to-one names and paths.</li><li>After relinking, three random shots return to original resolution and detail.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only “Generate ProRes Proxy or quarter-resolution files on a”. Note one timecode and one difference before keeping it.</p>
+<p><strong>10-minute exercise:</strong> Take 30 seconds of footage and make an A/B, changing only "Generate ProRes Proxy or quarter-resolution files on a". Note one timecode and one difference before keeping it.</p>
 
 <!-- DEEP_DIVE_START -->
 <h2 id="section-11">Deep dive</h2>
@@ -216,17 +234,18 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://context.tvcn.org/en/article/source-check/">Source Check: Who Posted It First?</a> upstream, <a href="https://tools.tvcn.org/en/article/proxy-create/">Proxy Creation: Match the Timeline</a> downstream and <a href="https://post.tvcn.org/en/article/deep-dialogue-edit/">Dialogue Editing: Let the Pause Speak</a> sideways.</p>
 <h2 id="section-12">References and further reading</h2>
 <ul>
-<li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A proxy is an editing copy, not a delivery file” section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S35] <a href="https://www.avid.com/resource-center">Avid: Resource Center</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S70] <a href="https://ffmpeg.org/documentation.html">FFmpeg: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A proxy is an editing copy, not a delivery file" section against FFmpeg codec/muxing documentation, not a delivery spec; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S35] <a href="https://www.avid.com/resource-center">Avid: Resource Center</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Avid resource center, not an independent review; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/qc/">QC: Black Frames, Frozen Frames, Dead Audio <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/room-tone/">Room Tone: Do Not Let the Picture Live in a Vacuum <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/title-design/">← Previous</a>
+    <a href="../../../en/article/proxy-cache/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/primary-correction/">Next →</a>
+    <a href="../../../en/article/qc/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

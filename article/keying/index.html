@@ -58,7 +58,7 @@
 <h2 id="section-1">图解</h2>
 <figure data-media-id="keying-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/keying.svg" alt="抠像：先抠边缘，再调色的结构示意图。">
-  <figcaption>看“先看头发、手指、透明杯三类边缘”和“先粗后细抠两遍，边缘加 1 到 2 …”两处，判断剪掉一个镜头后，节奏是更快还是更乱。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“先看头发、手指、透明杯三类边缘”和“先先粗后细抠两遍，边缘加 1 到 2 像素羽化，再处理溢色”两处，判断剪掉一个镜头后，节奏是更快还是更乱。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -88,8 +88,8 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：先看边缘：头发、手指、透明杯；先粗后细抠两遍，边缘加 1 到…</td>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
+<td>摘要与现场说明：先看边缘：头发、手指、透明杯；先粗后细抠两遍，边缘加 1 到 2 像素羽化，再处理溢色</td>
+<td>本页只判断：抠像先看边缘，再看颜色。</td>
 </tr>
 <tr>
 <td>现场条件</td>
@@ -137,6 +137,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：先粗后细抠 2 遍，边缘加 1–2 像素羽化；成片尺寸下 3 类边缘（头发、手指、透明物）无硬切，400% 放大不算验收口径。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -149,20 +150,20 @@
 </thead>
 <tbody>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>先看头发、手指、透明杯三类边缘。</td>
-<td>先粗后细抠两遍，边缘加 1 到 2 像素羽化。</td>
-<td>成片尺寸下，头发、手指、透明物边缘没有硬切、锯齿或黑边。</td>
+<td>头发被抠成硬块，发丝丢失</td>
+<td>先提高 matte 细节，发丝单独 roto</td>
+<td>先粗后细抠两遍，边缘加 1 到 2 像素羽化</td>
+<td>成片尺寸下头发边缘没有硬切或锯齿。</td>
 </tr>
 <tr>
-<td>本页只解决一个具体问题，不替代其他页的判断</td>
-<td>处理溢色，在成片尺寸看一遍，不在 400% 找瑕疵。</td>
+<td>运动镜头边缘抖动，一帧跳一帧黏</td>
+<td>检查快门和运动模糊，逐帧修</td>
 <td>头发被抠成硬块：先提高 matte 细节，不要一味降容差</td>
-<td>人物运动时边缘跟得上，没有一帧跳、一帧黏。</td>
+<td>人物运动时边缘跟得上，没有跳帧。</td>
 </tr>
 <tr>
-<td>抠像先看边缘</td>
-<td>绿幕要均匀，人物离幕 1.5–2 米，别让影子投在幕上</td>
+<td>绿幕溢色到脸上，白衬衫领口发绿</td>
+<td>先降背景亮度再抑制溢色</td>
 <td>第 3 条验收“成片尺寸下看不到绿色溢色或黑边”没人复核</td>
 <td>脸和肩膀没有绿色反光；白衬衫领口不染绿。</td>
 </tr>
@@ -206,13 +207,14 @@
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/path-post/">剪辑、调色与声音</a>，下游读 <a href="https://animation.tvcn.org/article/deep-compositing-2d3d/">2D/3D 合成：深度、边缘与运动</a>，横向读 <a href="https://post.tvcn.org/article/rotoscoping/">遮罩：一笔一笔跟</a>。</p>
 <h2 id="section-11">经验说明</h2>
 <p>经验说明：本页来自 6 个后期项目的操作复盘，条件为页面所列软件版本、素材格式与交付平台；只讨论「抠像：先抠边缘，再调色」的操作顺序，不含外部实验室测试；不适用于未列版本、影院母版、广播级安全认证或法律意见。</p></aside>
 <div class="related"><a href="/article/loudness/">响度：平台目标与真峰值 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/lut/">LUT：起点不是终点 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/music-editing/">← 上一篇</a>
+    <a href="../../article/hdr-workflow/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/tracking/">下一篇 →</a>
+    <a href="../../article/loudness/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

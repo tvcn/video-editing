@@ -60,6 +60,11 @@
   <img src="../../../assets/notes/sound-bridge-en.svg" width="1280" height="720" alt="Sound-bridge timeline: a J-cut brings next-scene sound before the picture cut, an L-cut keeps previous-scene sound after it, and both avoid accidental dialogue overlap while picture stands alone.">
   <figcaption>Inspect how picture cuts relate to audio starts and ends, then decide whether the bridge carries place, emotion or information; dialogue must not collide accidentally and the muted picture must work. Original TVCN timeline diagram, not an actual software interface. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="transitions-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/transitions-en.svg" width="1280" height="720" alt="Comparison diagram of Let Sound Cross the Cut: J-cuts and L-cuts and Transitions: Mark Time, Do Not Hide It.">
+  <figcaption>Compare <a href="https://post.tvcn.org/en/article/transitions/">Transitions: Mark Time, Do Not Hide It</a>: check whether Ask whether the hard cut explains time, then verify Make the hard picture cut work first here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Task and answer</h2>
@@ -111,7 +116,7 @@
 <h2 id="section-4">How to do it</h2>
 <ol>
 <li>Make a hard-cut version and watch it muted. Mark the exact timecode where viewers lose place, emotion or information. If nothing is lost, keep the hard cut.</li>
-<li>Assign one task to the problem point. Write only one statement, such as “establish the kitchen early”, “keep the previous line over the listener” or “hear the caller before the cut”.</li>
+<li>Assign one task to the problem point. Write only one statement, such as "establish the kitchen early", "keep the previous line over the listener" or "hear the caller before the cut".</li>
 <li>Choose the bridge direction. Use a J-cut when next-scene sound must be heard first; use an L-cut when the previous tail needs to remain visible or be processed. When picture truncates speech, consider a split edit before forcing a longer bridge.</li>
 <li>Find complete syllables and natural pauses in source audio. Place a J-cut from the actual start of the next sound; preserve the complete previous tail for an L-cut. Do not duplicate or stretch words.</li>
 <li>Start small. Try twelve to twenty-four frames for dialogue and twelve to thirty-six for ambience; judge stolen focus, complete consonants and spatial clarity rather than applying one duration to every transition.</li>
@@ -121,44 +126,45 @@
 </ol>
 <p>Hard cut first, then locate, then bridge, prevents a default effect. Every bridge should repair a describable problem. Without a problem, the hard cut is usually more direct.</p>
 <h2 id="section-5">Worked example: two bridges in one scene</h2>
-<p>Conditions: a fictional interior dialogue scene at 24 fps non-drop-frame, starting at 00:00:00:00. Maya takes a call in a corridor, then picture cuts to her listening inside. Picture cuts are fixed at 00:00:12:00 and 00:00:28:00. Source timecodes below start at each clip's own origin.</p>
+<p>Conditions: a fictional interior dialogue at 24 fps non-drop-frame starting at 00:00:00:00; picture cuts fixed at 12:00 and 28:00, with source timecodes from each clip's own origin. Arithmetic: J lead 12:00−11:00=1 second=24 frames; L tail 29:00−28:00=1 second=24 frames.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Calculation or action</th>
-<th scope="col">Result</th>
+<th scope="col">Input and action</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>First hard cut: A picture ends at 12:00 and B begins at 12:00; A's last line ends at 10:18</td>
-<td>Picture works, but B's space and caller arrive 24 frames late</td>
+<td>First hard cut A to B at 12:00 with A's last line ending at 10:18</td>
+<td>Picture works but B's space arrives 24 frames late</td>
 </tr>
 <tr>
 <td>2</td>
-<td>J-cut: B line source 02:10:00–02:11:12, lasting 36 frames; place at timeline 11:00–12:12</td>
-<td>Sound enters 24 frames before picture and continues 12 frames into it; A and B retain a 12-frame gap</td>
+<td>J-cut: B source 02:10:00-02:11:12 of 36 frames placed at 11:00-12:12</td>
+<td>Sound enters 24 frames early and runs 12 into the new picture with a 12-frame A/B gap</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Second hard cut: A speaker picture ends at 28:00 and B listener picture begins at 28:00; B replies at 29:00</td>
+<td>Second hard cut at 28:00 with B replying from 29:00</td>
 <td>Cutting A audio at 28:00 would truncate the final word</td>
 </tr>
 <tr>
 <td>4</td>
-<td>L-cut: A line source 01:20:00–01:22:00, lasting 48 frames; place at timeline 27:00–29:00</td>
-<td>Picture leaves at 28:00 while A sound remains for 24 frames; B answers at 29:00 with no speech overlap</td>
+<td>L-cut: A source 01:20:00-01:22:00 of 48 frames placed at 27:00-29:00</td>
+<td>Picture leaves at 28:00 while A holds 24 frames with 0 speech overlap</td>
 </tr>
 <tr>
 <td>5</td>
-<td>Crossfade six frames of shared ambience on each side of both picture cuts</td>
-<td>The join stays continuous without fading the tail, breath or first consonant</td>
+<td>Crossfade 6 frames of shared ambience on each side of both cuts</td>
+<td>Joins stay continuous with 0 truncation of tails, breaths or first consonants</td>
 </tr>
 </tbody>
 </table></div>
-<p>Overlap arithmetic: the J lead is 12:00−11:00=1 second, or 24 frames; the L tail is 29:00−28:00=1 second, or 24 frames. Neither move shifts an entire scene; only audio placement changes. If A has no speech before the second cut, replace the L-cut with ambience or a hard cut. If B's line reveals the answer, shorten the lead to six to twelve frames or use a picture reaction instead.</p>
+<p>Failure contrast: if step 5 clips a consonant, the audio cut landed mid-syllable or the fade covered the attack. Restore the full source range and move the 6-frame fade to stable ambience; do not apply one bridge length everywhere.
+Final decision: 24-frame lead and tail, 0 clipped consonants and 0 dialogue overlap; if B's line reveals the answer, shorten the lead to 6-12 frames and use a picture reaction instead.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -292,13 +298,14 @@
 <h3>Inside a scene: bridge reaction, not every cut</h3>
 <p>In dialogue, a J-cut can let a listener's reaction be heard first, while an L-cut can keep the speaker's tail over the listener's face. Direction follows eyeline and attention, not the mere presence of an edit. Constant use leaves dialogue ungrounded.</p>
 <h3>Counterexample and repair model</h3>
-<p>If every transition leads by one second, viewers soon expect “hear first, see second” and the bridge becomes a template. Reuse this model: hard cut → locate the lost point → name one task → add one sound → verify with sound, muted and audio-only. If the task cannot be named, remove the bridge.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
+<p>If every transition leads by one second, viewers soon expect "hear first, see second" and the bridge becomes a template. Reuse this model: hard cut → locate the lost point → name one task → add one sound → verify with sound, muted and audio-only. If the task cannot be named, remove the bridge.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../../assets/sound-bridge.jpg" alt="Overlapping waveforms on a sound post timeline" loading="lazy" decoding="async" width="1280" height="720">
     <figcaption><span>The picture cuts; the sound can stay a little longer.</span><span class="mono">AI illustration</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption>
   </figure>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/path-post/">Edit, Grade &amp; Sound</a> upstream, <a href="https://shoot.tvcn.org/en/article/deep-sound-rig/">Sound rig: dual system, wireless, boom</a> downstream and <a href="https://post.tvcn.org/en/article/cutting-points/">Cut Points: Hand Off Information, Action, Eye Line and Sound</a> sideways.</p>
 <h2 id="section-12">Sources and further reading</h2>
 <ul>
 <li>[S27] <a href="https://www.itu.int/rec/R-REC-BS.1770/en">ITU-R BS.1770: Loudness and True Peak</a> — Accessed 2026-11-28. Used to distinguish programme loudness measurement from edit bridging; not used to prove bridge length, fades or the creative effect of J/L cuts.</li>
@@ -307,9 +314,9 @@
 <div class="related"><a href="../../../en/article/sound-post/">Fix the Noise Before You Build a Mood <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/sound-post-workflow/">Sound Post: The Order from Dialogue to Final Mix <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/axis-line/">Cross the Line and the Room Disappears <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/vfx-composite"><span class="mono">PREVIOUS</span>Compositing: Make Both Layers Believe the Same Light</a><a href="/article/subtitles"><span class="mono">NEXT</span>Subtitles: Help Them Read, Not Just Transcribe</a></nav>
   </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/vfx-composite/">← Previous</a>
+    <a href="../../../en/article/sound/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/subtitles/">Next →</a>
+    <a href="../../../en/article/sound-post/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

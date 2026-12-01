@@ -59,6 +59,11 @@
   <img src="../../assets/notes/deep-remote-review.svg" alt="看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。">
   <figcaption>看“版本、标注、汇总、回批”四段是否闭合；任何一段靠语音补，远程审片就会变成无限返工。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="edit-pacing-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/edit-pacing.svg" width="1280" height="720" alt="远程审片：版本、标注与回批与节奏不是快，是观众什么时候想听下一句的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/edit-pacing/">节奏不是快，是观众什么时候想听下一句</a>：看“每镜按问题、回答和新问题标注”，再回本页核“远程审片不是发一个链接，是让版本、时间码、标注和回批都能被追踪”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
@@ -76,12 +81,12 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：一条 6 分钟品牌片，客户有三个决策人：品牌经理、创始人、平台…</td>
+<td>摘要与现场说明：一条 6 分钟品牌片，客户有三个决策人：品牌经理、创始人、平台运营</td>
 <td>这套流程适合多决策人、多版本的商业项目；不适合需要保密的未公开素材，也不替代正式的验收合同。保密片用本地加密审片或线下放映，不要把链接发到公开网盘。客户不愿用表，就先给他一张只填三行的模板，不要一次要求全部字段</td>
 </tr>
 <tr>
 <td>现场条件</td>
-<td>现场做法：锁版本：每次审片生成一个只读链接，文件名带版本、日期、…</td>
+<td>现场做法：锁版本：每次审片生成一个只读链接，文件名带版本、日期、时长，例如 `brand_v3_20261126_6m</td>
 <td>现场条件变化时结论可能失效</td>
 </tr>
 <tr>
@@ -99,38 +104,45 @@
 <ol><li>锁版本：每次审片生成一个只读链接，文件名带版本、日期、时长，例如 `brand_v3_20261126_6m.mp4`。</li><li>带时间码：审片版打开 TC，客户按“分钟:秒”提意见；截图必须带 TC。</li><li>统一入口：只收一张表，字段是“时间码、问题、想要的结果、优先级”；语音和私聊不进入修改。</li><li>一个人汇总：客户指定一个决策人，把三方意见合并成一张表，冲突项由他拍板。</li><li>回批：改完发对比表，逐条写“已改/未改/为什么”，并约定下一次审片时间；未改项要客户确认。</li></ol>
 
 <h2 id="section-5">完整例子</h2>
-<p>条件：远程审片不是发一个链接</p>
+<p>条件：一条 6 分钟品牌片、3 个决策人（品牌经理、创始人、平台运营）的复合演练，不是客户案例。每次审片 1 个只读链接，文件名带版本/日期/时长如 <code>brand_v3_20261126_6m.mp4</code>，开 TC，意见只收 1 张 4 列表。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>锁版本：每次审片生成一个只读链接，文件名带版本、日期、时长，例如 <code>brand_v3_20261126_6m.mp4</code></td>
-<td>版本不唯一： 链接会覆盖</td>
+<td>每次审片生成 1 个只读链接，文件名带 v3/日期/6m</td>
+<td>3 个版本可区分，0 处链接覆盖</td>
 </tr>
 <tr>
 <td>2</td>
-<td>带时间码：审片版打开 TC，客户按“分钟:秒”提意见；截图必须带 TC</td>
-<td>标注没有时间码： “这里太慢”没有分钟秒，剪辑只能全片猜</td>
+<td>审片版打开 TC，截图必须带 TC</td>
+<td>每条意见对应 1 个分钟:秒，0 处“这里太慢”</td>
 </tr>
 <tr>
 <td>3</td>
-<td>统一入口：只收一张表，字段是“时间码、问题、想要的结果、优先级”；语音和私聊不进入修改</td>
-<td>没有决策人： 三个人都能提意见，没有人能说“这条不改”。</td>
+<td>只收 1 张表：时间码、问题、想要结果、优先级</td>
+<td>4 列齐全，语音与私聊 0 处进入修改</td>
 </tr>
 <tr>
 <td>4</td>
-<td>一个人汇总：客户指定一个决策人，把三方意见合并成一张表，冲突项由他拍板</td>
-<td>回批没有记录： 改完只发“已改”</td>
+<td>客户指定 1 个决策人合并三方意见</td>
+<td>3 方意见并成 1 张表，冲突项 1 处拍板</td>
+</tr>
+<tr>
+<td>5</td>
+<td>改完发回批表：逐条写已改/未改/为什么</td>
+<td>每条意见 1 行状态，未改项有 1 条确认</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 2 步若截图没有 TC、剪辑不知道是 2:10 还是 2:14，就会改错位置；给审片版开 TC，要求每张截图带 1 个时间码，并把无码意见退回重提。</p>
+<p>最终决定：版本唯一、每条意见 1 个 TC、1 张汇总表与 1 张回批表，4 条都过才进入下一版；缺一项就停在该项。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -192,6 +204,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/deep-delivery-risk/">交付风险：从母版到客户回执</a>，下游读 <a href="https://animation.tvcn.org/article/asset-handoff/">资产交接：命名、版本、缓存</a>，横向读 <a href="https://post.tvcn.org/article/conform-online/">Conform / Online：套底、回批与母版</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S35] <a href="https://www.avid.com/resource-center">Avid 资源中心：Avid 资源中心</a> — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
@@ -199,9 +212,9 @@
 </ul></aside>
 <div class="related"><h2 id="section-12">相关内容</h2><ul><li><a href="../../article/versioning/">版本管理：别用“final 真的 final”</a></li><li><a href="../../article/platform-deliverables/">平台多版本交付：一版母版，多版安全区</a></li><li><a href="https://tvcn.org/article/method-client-revision/">客户反复改</a></li></ul></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-dialogue-edit/">← 上一篇</a>
+    <a href="../../article/deep-master-delivery/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <span class="pager-empty">下一篇 →</span>
+    <a href="../../article/deep-sound-mix/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

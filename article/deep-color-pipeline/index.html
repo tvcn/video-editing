@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>色彩管线：管理、一级、LUT</span></div>
-<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>色彩管线：管理、一级、LUT</h1><p class="article-deck">色彩不是套 LUT；管理、一级校正和 LUT 的顺序错了，越调越脏。</p><div class="article-meta"><span>8 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>色彩管线：管理、一级、LUT</h1><p class="article-deck">色彩不是套 LUT；管理、一级校正和 LUT 的顺序错了，越调越脏。</p><div class="article-meta"><span>7 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>色彩不是套 LUT；管理、一级校正和 LUT 的顺序错了，越调越脏。 本页把「色彩管理：把 LUT 放在正确的位置」「一级校正：曝光与白平衡」「LUT：起点不是终点」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -61,11 +61,16 @@
   <img src="../../assets/notes/deep-color-pipeline.svg" width="1280" height="720" alt="色彩管线：管理、一级、LUT 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「色彩管理：把 LUT 放在正确的位置」向右看：先用「同场镜头的黑位和白位对齐，切点不跳」定输入，再用「肤色线落在同一区域，没有一条偏绿一条偏红」做动作，最后用「关掉风格 LUT 后，画面技术仍然成立」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-dialogue-edit.svg" width="1280" height="720" alt="色彩管线：管理、一级、LUT与对白剪辑：让停顿说话的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“色彩不是套 LUT”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话中把「色彩管理：把 LUT 放在正确的位置」「一级校正：曝光与白平衡」「LUT：起点不是终点」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
-<p>结论：先用「同场镜头的黑位和白位对齐，切点不跳」确定输入；再用「肤色线落在同一区域，没有一条偏绿一条偏红」做一次最小动作；最后用「关掉风格 LUT 后，画面技术仍然成立」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<p>任务：在一次工作会话里把输入变换、一级校正和风格 LUT 接成闭环，交出一张写有节点名、工作空间和参考镜头的记录。</p>
+<p>结论：同场镜头的黑位白位对齐、切点不跳；逐机位做输入变换后肤色线落在同一区域；风格 LUT 放在独立节点，关掉它画面技术仍成立。哪一步不成立就停在哪一步修。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -79,12 +84,12 @@
 <tr>
 <td>「色彩管理：把 LUT 放在正确的位置」的输入</td>
 <td>对应单页、素材清单与现场记录</td>
-<td>一条多机位访谈用了三台不同机型，后期把同一个“胶片 LUT”套在所有素材上。结果 A 机肤色偏绿，B 机高光发…</td>
+<td>多机位套同一胶片 LUT，A 机肤色偏绿、B 机高光发灰。</td>
 </tr>
 <tr>
 <td>「一级校正：曝光与白平衡」的中间结果</td>
 <td>对应单页、样片或工程文件</td>
-<td>补救是逐机位做输入变换，再统一工作空间。风格 LUT 只留一个，放在统一空间里。多机位的第一原则不是“看起来一…</td>
+<td>逐机位做输入变换，再统一工作空间；风格 LUT 只留一个。</td>
 </tr>
 <tr>
 <td>「LUT：起点不是终点」的交接判据</td>
@@ -106,48 +111,57 @@
 <p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
 <h2 id="section-4">怎么做</h2>
 <ol>
-<li>用三行表写下素材、环境与验收判据，第一行直接抄入「同场镜头的黑位和白位对齐，切点不跳」。</li>
-<li>只按「色彩管理：把 LUT 放在正确的位置」做 20 分钟最小动作，不加入「一级校正：曝光与白平衡」的方法。</li>
-<li>接上「一级校正：曝光与白平衡」：把「肤色线落在同一区域，没有一条偏绿一条偏红」作为中途检查点，达不到就停在这里修。</li>
-<li>用「LUT：起点不是终点」做对照，按「关掉风格 LUT 后，画面技术仍然成立」判断变化是否可见。</li>
-<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
-<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+<li>每场选 1 条参考镜头，对齐黑位与白位 2 个点。</li>
+<li>逐机位设输入变换，统一到 1 个工作空间。</li>
+<li>先对曝光再对白平衡，各调 1 次。</li>
+<li>把风格 LUT 放到统一空间后的 1 个独立节点。</li>
+<li>做有 LUT 和无 LUT 各 1 版，关掉后再看技术是否成立。</li>
+<li>把输入变换、工作空间和节点名写进交接，请对方渲 1 帧无 LUT 对照。</li>
 </ol>
-<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。每场 1 条参考镜头，黑位与白位 2 个点，A/B 两机位做 2 版对照，风格 LUT 留 1 个独立节点。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
-<th scope="col">结果与判据</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>按「同场镜头的黑位和白位对齐，切点不跳」写条件表并锁定素材与设备</td>
-<td>三行齐全，下一个人能读出输入</td>
+<td>每场选 1 条参考镜头，对齐黑位与白位 2 个点</td>
+<td>同场 2 机位切点不跳，黑白位落在同 1 区间</td>
 </tr>
 <tr>
 <td>2</td>
-<td>做 A 版，只执行「色彩管理：把 LUT 放在正确的位置」</td>
-<td>「同场镜头的黑位和白位对齐，切点不跳」成立再继续，否则停在单点</td>
+<td>逐机位设输入变换，统一到 1 个工作空间</td>
+<td>A/B 两机肤色线落在同 1 区域，没有偏绿或偏红</td>
 </tr>
 <tr>
 <td>3</td>
-<td>做 B 版，加入「一级校正：曝光与白平衡」并检查「肤色线落在同一区域，没有一条偏绿一条偏红」</td>
-<td>两版只有一个变量不同</td>
+<td>先对曝光再对白平衡，各调 1 次</td>
+<td>参考镜头的波形 2 端不再顶到边界</td>
 </tr>
 <tr>
 <td>4</td>
-<td>用「LUT：起点不是终点」复核「关掉风格 LUT 后，画面技术仍然成立」</td>
-<td>能指出可观察变化则保留，否则撤销</td>
+<td>风格 LUT 放在统一空间后的 1 个独立节点</td>
+<td>该节点可一键旁通，前后技术参数 1 致</td>
+</tr>
+<tr>
+<td>5</td>
+<td>有 LUT 与无 LUT 各 1 版，关掉 LUT 再看 1 次</td>
+<td>关 LUT 后画面仍通过 2 项技术检查</td>
+</tr>
+<tr>
+<td>6</td>
+<td>输入变换、工作空间与节点名进交接，请人渲 1 帧无 LUT 对照</td>
+<td>对方按节点名找到唯一风格 LUT，颜色 1 致</td>
 </tr>
 </tbody>
 </table></div>
-<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<p>失败对照：第 5 步若关 LUT 后曝光就错，说明用 LUT 代替了一级校正，回到先修曝光与白平衡再上风格。不要把风格节点放在一级校正之前，后续 2 次调色都会被染色。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +174,28 @@
 </thead>
 <tbody>
 <tr>
-<td>一条多机位访谈用了三台不同机型，后期把同一个“胶片 LUT”套在所有素材上。结果 A 机肤色偏绿，B 机高光发…</td>
-<td>回到条件表第一行，把「同场镜头的黑位和白位对齐，切点不跳」写成可勾选判据</td>
-<td>先退回「色彩管理：把 LUT 放在正确的位置」单页</td>
-<td>第三个人能照表复述输入</td>
+<td>多机位套同一胶片 LUT，A 机肤色偏绿、B 机高光发灰</td>
+<td>逐机位做输入变换，再统一到同一工作空间</td>
+<td>只拿 A 机做一版对照</td>
+<td>同场切点黑位白位对齐，肤色线落在同一区域</td>
 </tr>
 <tr>
-<td>补救是逐机位做输入变换，再统一工作空间。风格 LUT 只留一个，放在统一空间里。多机位的第一原则不是“看起来一…</td>
-<td>退回保底版本，只保留一个改动再重做</td>
-<td>缩短到 10 分钟只测这一点</td>
-<td>两版回放只有一个变量不同</td>
+<td>用 LUT 修曝光，问题只是被染了一层颜色</td>
+<td>先做曝光与白平衡，再上风格 LUT</td>
+<td>关掉 LUT 看技术是否成立</td>
+<td>关 LUT 后画面仍能通过技术检查</td>
 </tr>
 <tr>
-<td>别用 LUT 掩盖技术问题；它会把问题染得更好看</td>
-<td>把「关掉风格 LUT 后，画面技术仍然成立」改写成能看见或听到的动作</td>
-<td>换一个更近的观察点</td>
-<td>不看说明也能指出变化</td>
+<td>风格 LUT 放错节点，后续调色全被染色</td>
+<td>把 LUT 放在统一空间后的单独节点</td>
+<td>同一镜头做有/无 LUT 两版</td>
+<td>风格节点可一键旁通，前后技术一致</td>
 </tr>
 <tr>
-<td>交接后对方复做不出来</td>
-<td>补齐变量日志与失败版本</td>
-<td>约定同条件复核时间</td>
-<td>对方按记录独立完成一次</td>
+<td>换人打开工程颜色不同</td>
+<td>把输入变换、工作空间和 LUT 节点写进交接</td>
+<td>让对方先渲一帧不带 LUT 的对照</td>
+<td>按节点名能找到唯一风格 LUT</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,41 +210,38 @@
 </thead>
 <tbody>
 <tr>
-<td>一条多机位访谈用了三台不同机型，后期把同一个“胶片 LUT”套在所有素材上。结果 A 机肤色偏绿，B 机高光发…</td>
-<td>输入条件没有落到可核对的记录</td>
-<td>用「同场镜头的黑位和白位对齐，切点不跳」重写条件表第一行</td>
+<td>同一 LUT 下各机位肤色不一致</td>
+<td>没做逐机位输入变换</td>
+<td>逐机位设输入变换，再统一空间</td>
 </tr>
 <tr>
-<td>补救是逐机位做输入变换，再统一工作空间。风格 LUT 只留一个，放在统一空间里。多机位的第一原则不是“看起来一…</td>
-<td>两版同时改动多个因素，无法归因</td>
-<td>退回保底版本，只保留一个改动</td>
+<td>LUT 一关曝光就错</td>
+<td>用 LUT 代替一级校正</td>
+<td>先修曝光白平衡，再上风格</td>
 </tr>
 <tr>
-<td>别用 LUT 掩盖技术问题；它会把问题染得更好看</td>
-<td>验收句只写结论，没有可观察信号</td>
-<td>把「关掉风格 LUT 后，画面技术仍然成立」改成具体动作或状态</td>
+<td>后续调色被染色</td>
+<td>LUT 节点位置错误</td>
+<td>移到统一空间后的独立节点</td>
 </tr>
 <tr>
-<td>下一个人照记录做不出同样结果</td>
-<td>失败版本与变量日志没有留存</td>
-<td>存档失败版本并补写变量日志</td>
+<td>换人颜色不同</td>
+<td>色彩设置没进交接</td>
+<td>附输入变换、工作空间与节点名</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-8">验收清单</h2>
 <ul>
-<li>[ ] 同场镜头的黑位和白位对齐，切点不跳</li>
-<li>[ ] 肤色线落在同一区域，没有一条偏绿一条偏红</li>
-<li>[ ] 关掉风格 LUT 后，画面技术仍然成立</li>
-<li>[ ] 每场选一条参考镜头</li>
-<li>[ ] 先对曝光</li>
-<li>[ ] 再对白平衡</li>
-<li>[ ] 已用「同场镜头的黑位和白位对齐，切点不跳」「肤色线落在同一区域，没有一条偏绿一条偏红」「关掉风格 LUT 后，画面技术仍然成立」逐项判定并留下勾选记录。</li>
-<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+<li>[ ] 同场镜头黑位与白位 2 个点对齐，切点不跳</li>
+<li>[ ] 逐机位输入变换后肤色线落在同 1 区域</li>
+<li>[ ] 先曝光后白平衡各调 1 次，波形 2 端不顶边界</li>
+<li>[ ] 风格 LUT 在 1 个独立节点，可一键旁通</li>
+<li>[ ] 有/无 LUT 各 1 版，关 LUT 后通过 2 项技术检查</li>
+<li>[ ] 输入变换、工作空间与节点名进交接；失败版与原因各有存档。</li>
 </ul>
 <h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/deep-color-pipeline-record.zh.md" download>下载色彩管线：管理、一级、LUT记录模板（Markdown）</a></p>
-<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<p><a href="../../assets/templates/deep-color-pipeline-record.zh.md" download>下载色彩流程记录模板（Markdown）</a> 模板包含本页专属字段：每场 1 条参考镜头、黑位/白位 2 个点、逐机位输入变换、1 个工作空间、曝光与白平衡各 1 次、风格 LUT 独立节点与 2 版对照。每份只记录可观察事实，不用「电影感」这类无法复核的结论。</p>
 <h2 id="section-10">边界</h2>
 <ul>
 <li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
@@ -248,6 +259,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://story.tvcn.org/article/deep-coverage-board/">覆盖与分镜：从 Shot Sheet 到 Animatic</a>，下游读 <a href="https://animation.tvcn.org/article/3d-pipeline/">3D 动画管线：从 blockout 到渲染</a>，横向读 <a href="https://post.tvcn.org/article/color-management/">色彩管理：把 LUT 放在正确的位置</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S24] <a href="https://acescentral.com/">ACESCentral：ACES 色彩规范</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（ACES 色彩规范，不是调色教程）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -256,9 +268,9 @@
 </ul></aside>
 <div class="related"><a href="/article/deep-edit-rhythm/">剪辑节奏：精剪、并行、音乐 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/deep-master-delivery/">母版交付：Master、QC、平台 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-edit-rhythm/">← 上一篇</a>
+    <a href="../../article/deep-asset-management/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/deep-sound-mix/">下一篇 →</a>
+    <a href="../../article/deep-dialogue-edit/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -58,13 +58,13 @@
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="conform-online-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/conform-online-en.svg" alt="Conform and online round-trip diagram">
-  <figcaption>Diagram: a round-trip is not “it opened.” Every cut returns to source with handles. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Diagram: a round-trip is not "it opened." Every cut returns to source with handles. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Follow the order and keep a checkable record at each…</p>
-<p>Conclusion：Conform is not opening the edit in another app. It verifies every cut returns to the original media, every clip has enough handles, and every version traces to one master.</p>
+<p>Task:Follow the order and keep a checkable record at each step</p>
+<p>Conclusion:Conform is not opening the edit in another app. It verifies every cut returns to the original media, every clip has enough handles, and every version traces to one master.</p>
 <p><strong>Steps to run</strong></p>
 <ol>
 <li>EDL/XML timecode, frame rate, and reel match</li>
@@ -92,7 +92,7 @@
 <p>Watch the master end to end before delivery: no black frames, offline media, wrong captions, or drift. Archive LUTs, fonts, music licenses, and output presets with the project.</p>
 
 <p><strong>Boundary</strong></p>
-<p>This page only covers “Conform and Online: Relink, Round-Trip, and Master”; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
+<p>This page only covers "Conform and Online: Relink, Round-Trip, and Master"; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</p>
 
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
@@ -107,11 +107,11 @@
 <tr>
 <td>Core use</td>
 <td>Summary and field note: Confirm gear, scene and accepta…</td>
-<td>This page only covers “Conform and Online: Relink, Round-Trip, and Master”; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here. ## References and further reading - [S28] <a href="https://partnerhelp.netflixstudios.com/">Netflix: Partner Help</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Master and versions: naming beats software” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when Online is needed” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test. - [S13] <a href="https://www.dcimovies.com/dci-specification/">DCI: Digital Cinema System Specification</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Round-trip: EDL/XML is an address, not media” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test</td>
+<td>This page only covers "Conform and Online: Relink, Round-Trip, and Master"; it does not replace Cut Points: Action, Eye Line, Sound, Asset management: structure, proxies, versions, Composition: Tell the Eye Where to Look. When the problem belongs to one of those pages, use that page instead of adding more parameters here.</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: EDL/XML timecode, frame rat…</td>
+<td>Field practice: EDL/XML timecode, frame rate, and reel match</td>
 <td>Conclusions may fail when conditions change</td>
 </tr>
 <tr>
@@ -125,6 +125,7 @@
 <p>EDL/XML timecode, frame rate, and reel match</p>
 <h2 id="section-5">Worked example</h2>
 <p>Reproduce once with this page's object: EDL/XML timecode, frame rate, and reel match</p>
+<p>Recompute: match all 3 fields (timecode, frame rate, reel) of the EDL/XML item by item, pull back 2 sample clips, and pass only at 0 mismatches; any 1 mismatch goes back for retrieval.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -137,22 +138,22 @@
 </thead>
 <tbody>
 <tr>
-<td>This page only covers “Conform and Online: Relink, Round-Trip, and…</td>
-<td>EDL/XML timecode, frame rate, and reel match</td>
+<td>The XML opens at the right duration but every speed change pulls wrong frames</td>
+<td>Flatten speed ramps and nests before export</td>
 <td>Every cut has at least 12 frames of handles</td>
-<td>EDL/XML timecode, frame rate, and reel match.</td>
+<td>Shot-by-shot check of source, in/out, speed and transform matches frame numbers.</td>
 </tr>
 <tr>
-<td>This page only covers “Conform and Online: Relink, Round-Trip, and…</td>
-<td>Shot check covers source, in/out, speed, and transform</td>
-<td>An ad edit used 120% speed changes and heavy nesting.…</td>
-<td>Every cut has at least 12 frames of handles.</td>
+<td>Two days of grading pass before the client sees the wrong action</td>
+<td>Match EDL/XML timecode, frame rate and reel</td>
+<td>An ad edit used 120% speed changes and heavy nesting</td>
+<td>Timecode, frame rate and reel agree on both sides.</td>
 </tr>
 <tr>
-<td>Conform is not opening the edit in another app.</td>
-<td>Follow the order and keep a checkable record at each…</td>
-<td>The problem was not the software; speed and nests were…</td>
-<td>Shot check covers source, in/out, speed, and transform.</td>
+<td>A timeline opening in another app does not mean it can be rebuilt</td>
+<td>Keep handles on every cut and play back shot by shot</td>
+<td>The problem was not the software; speed and nests were not flattened and handles were missing</td>
+<td>Every cut carries at least 12 frames of handles for the round-trip.</td>
 </tr>
 </tbody>
 </table></div>
@@ -181,18 +182,19 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://context.tvcn.org/en/article/source-check/">Source Check: Who Posted It First?</a> upstream, <a href="https://shoot.tvcn.org/en/article/multicam-live/">Multicam and Live: Lock Timecode, Return, and Recording First</a> downstream and <a href="https://post.tvcn.org/en/article/deep-master-delivery/">Master delivery: master, QC, platform</a> sideways.</p>
 <h2 id="section-10">References and further reading</h2>
 <ul>
-<li>[S28] <a href="https://partnerhelp.netflixstudios.com/">Netflix: Partner Help</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Master and versions: naming beats software” section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “First decision: when Online is needed” section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S13] <a href="https://www.dcimovies.com/dci-specification/">DCI: Digital Cinema System Specification</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Round-trip: EDL/XML is an address, not media” section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S28] <a href="https://partnerhelp.netflixstudios.com/">Netflix: Partner Help</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Master and versions: naming beats software" section against Netflix delivery help, not general platform rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S29] <a href="https://support.google.com/youtube/answer/1722171">YouTube: Upload Encoding Specs</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "First decision: when Online is needed" section against YouTube upload encoding recommendations, not creative standards; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S13] <a href="https://www.dcimovies.com/dci-specification/">DCI: Digital Cinema System Specification</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Round-trip: EDL/XML is an address, not media" section against DCI digital-cinema specification, not streaming upload rules; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/cutting-points/">Cut Points: Action, Eye Line, Sound <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/deep-asset-management/">Asset management: structure, proxies, versions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/hdr-workflow"><span class="mono">PREVIOUS</span>HDR End to End: Do Not Just Brighten at the End</a><a href="/article/sound-post-workflow"><span class="mono">NEXT</span>Sound Post: The Order from Dialogue to Final Mix</a></nav>
   </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/hdr-workflow/">← Previous</a>
+    <a href="../../../en/article/color-management/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/sound-post-workflow/">Next →</a>
+    <a href="../../../en/article/cutting-points/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

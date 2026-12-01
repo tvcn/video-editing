@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
-<title>Compositing: Make Both Layers Believe the Same Light · TVCN</title>
+<title>The Compositing Acceptance Card: Light Before Edges · TVCN</title>
 <meta name="description" content="Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del">
 
 <meta name="author" content="TVCN Post Desk">
@@ -19,19 +19,19 @@
 <link rel="alternate" hreflang="x-default" href="https://post.tvcn.org/article/vfx-composite/">
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
-<meta property="og:title" content="Compositing: Make Both Layers Believe the Same Light · TVCN">
+<meta property="og:title" content="The Compositing Acceptance Card: Light Before Edges · TVCN">
 <meta property="og:description" content="Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del">
 <meta property="og:url" content="https://post.tvcn.org/en/article/vfx-composite/">
 <meta property="og:image" content="https://post.tvcn.org/assets/vfx-composite.jpg">
-<meta property="og:image:alt" content="Compositing: Make Both Layers Believe the Same Light">
+<meta property="og:image:alt" content="The Compositing Acceptance Card: Light Before Edges">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Compositing: Make Both Layers Believe the Same Light · TVCN">
+<meta name="twitter:title" content="The Compositing Acceptance Card: Light Before Edges · TVCN">
 <meta name="twitter:description" content="Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del">
 <meta name="twitter:image" content="https://post.tvcn.org/assets/vfx-composite.jpg">
-<meta name="twitter:image:alt" content="Compositing: Make Both Layers Believe the Same Light">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"Compositing: Make Both Layers Believe the Same Light","description":"Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del","image":["https://post.tvcn.org/assets/vfx-composite.jpg"],"inLanguage":"en","url":"https://post.tvcn.org/en/article/vfx-composite/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"Compositing: Make Both Layers Believe the Same Light","author":{"@type":"Organization","name":"TVCN Post Desk","url":"https://post.tvcn.org/en/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/en/article/vfx-composite/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Post","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"Compositing: Make Both Layers Believe the Same Light","item":"https://post.tvcn.org/en/article/vfx-composite/"}]}]}</script>
+<meta name="twitter:image:alt" content="The Compositing Acceptance Card: Light Before Edges">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"The Compositing Acceptance Card: Light Before Edges","description":"Use one acceptance card for a two-layer composite: lock exposure and colour transforms, match key direction, hardness and contact, then inspect edges at the del","image":["https://post.tvcn.org/assets/vfx-composite.jpg"],"inLanguage":"en","url":"https://post.tvcn.org/en/article/vfx-composite/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"The Compositing Acceptance Card: Light Before Edges","author":{"@type":"Organization","name":"TVCN Post Desk","url":"https://post.tvcn.org/en/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/en/article/vfx-composite/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":2,"name":"Post","item":"https://post.tvcn.org/en/"},{"@type":"ListItem","position":3,"name":"The Compositing Acceptance Card: Light Before Edges","item":"https://post.tvcn.org/en/article/vfx-composite/"}]}]}</script>
 <link rel="stylesheet" href="../../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -311,18 +311,19 @@
     
     
     
-    <p class="intent-scope">Intent split: this page covers the practical details of “Compositing: Make Both Layers Believe the Same Light”; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.</p>
+    <p class="intent-scope">Intent split: this page covers the practical details of "Compositing: Make Both Layers Believe the Same Light"; start with <a href="https://post.tvcn.org/article/tracking/">Tracking: Put the Point on Something Real</a> for the cluster-level judgement, then return here.</p>
 <aside class="article-sources" data-source-kind="experience">
 <div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">No external citation</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/tool-card-ai-kit/">AI Workflow Kit</a> upstream, <a href="https://animation.tvcn.org/en/article/2d-compositing/">2D Compositing: Separate Background, Character, Light</a> downstream and <a href="https://post.tvcn.org/en/article/cg-integration/">CG Integration: Match Light, Shadow, Atmosphere</a> sideways.</p>
 <h2 id="section-11">Sources / Experience note</h2>
 <p>This page organises reusable compositing decisions and recording methods. It does not claim client projects, external laboratory tests or software benchmark results. No sample measurements are supplied; all values and scenes are calculation examples. Recheck them against the actual material, display chain and delivery specification.</p><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a></p></aside>
 <div class="related"><a href="../../../en/article/archive/">Archive: Open It in Three Years <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/archive-reuse/">Archive and Asset Reuse: Make the Next Film Faster <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/en/article/composition/">Composition: Tell the Eye Where to Look <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/sound-post"><span class="mono">PREVIOUS</span>Fix the Noise Before You Build a Mood</a><a href="/article/sound-bridge"><span class="mono">NEXT</span>Let Sound Cross the Cut: J-cuts and L-cuts</a></nav>
   </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/sound-post/">← Previous</a>
+    <a href="../../../en/article/versioning/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/sound-bridge/">Next →</a>
+    <span class="pager-empty">Next →</span>
   </nav>
 </main>
 <footer class="static-footer">

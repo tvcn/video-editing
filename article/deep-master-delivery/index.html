@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>母版交付：Master、QC、平台</span></div>
-<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>母版交付：Master、QC、平台</h1><p class="article-deck">交付不是导出一个文件；母版、QC 和平台规格要一次对齐，否则上线后还要返工。</p><div class="article-meta"><span>8 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">后期 / 深读</p><h1>母版交付：Master、QC、平台</h1><p class="article-deck">交付不是导出一个文件；母版、QC 和平台规格要一次对齐，否则上线后还要返工。</p><div class="article-meta"><span>7 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>交付不是导出一个文件；母版、QC 和平台规格要一次对齐，否则上线后还要返工。 本页把「母版：交付前定一个唯一版本」「技术检查：黑帧、静帧、断音」「平台多版本交付：一版母版，多版安全区」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -61,11 +61,16 @@
   <img src="../../assets/notes/deep-master-delivery.svg" width="1280" height="720" alt="母版交付：Master、QC、平台 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「母版：交付前定一个唯一版本」向右看：先用「母版是最高质量格式，文件名明确写 master」定输入，再用「所有平台版都能追溯到同一个母版，没有反向覆盖」做动作，最后用「母版在干净机器上能打开、播放和回套项目」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-delivery-risk-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-delivery-risk.svg" width="1280" height="720" alt="母版交付：Master、QC、平台与交付风险：从母版到客户回执的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/deep-delivery-risk/">交付风险：从母版到客户回执</a>：看“交付链的四段 结构图：看各步之间的顺序与判断点 母版：唯一、锁死 规格：平台与客户各一版 派生：文件名带版本 回执：谁确认、确认”，再回本页核“交付不是导出一个文件”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话中把「母版：交付前定一个唯一版本」「技术检查：黑帧、静帧、断音」「平台多版本交付：一版母版，多版安全区」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
-<p>结论：先用「母版是最高质量格式，文件名明确写 master」确定输入；再用「所有平台版都能追溯到同一个母版，没有反向覆盖」做一次最小动作；最后用「母版在干净机器上能打开、播放和回套项目」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<p>任务：在一次工作会话里把母版、技术检查和平台多版本接成闭环，交出一张写有 master 文件名、追溯表和干净机器三项测试的记录。</p>
+<p>结论：根目录只有 1 个 master 加日期版本的文件；每个平台版都能指回同一母版，修改只发生在副本；母版在干净机器上能打开、播放、回套项目三项都过。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -84,12 +89,12 @@
 <tr>
 <td>「技术检查：黑帧、静帧、断音」的中间结果</td>
 <td>对应单页、样片或工程文件</td>
-<td>一条产品广告先剪 16:9，产品在画面右下。转 9:16 时直接中心裁，产品只剩一半，字幕又压在手上。平台上传…</td>
+<td>16:9 转 9:16 直接中心裁，产品被裁掉、字幕压手。</td>
 </tr>
 <tr>
 <td>「平台多版本交付：一版母版，多版安全区」的交接判据</td>
 <td>对应单页与第三次复核</td>
-<td>补救是重新构图，不是加一个“产品特写”贴片。拍摄时留竖版中景，后期才有东西可裁；没有留，重拍比修补便宜</td>
+<td>补救是从母版重新构图；拍摄时留竖版中景，后期才有东西可裁。</td>
 </tr>
 <tr>
 <td>记录与回放</td>
@@ -106,48 +111,57 @@
 <p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
 <h2 id="section-4">怎么做</h2>
 <ol>
-<li>用三行表写下素材、环境与验收判据，第一行直接抄入「母版是最高质量格式，文件名明确写 master」。</li>
-<li>只按「母版：交付前定一个唯一版本」做 20 分钟最小动作，不加入「技术检查：黑帧、静帧、断音」的方法。</li>
-<li>接上「技术检查：黑帧、静帧、断音」：把「所有平台版都能追溯到同一个母版，没有反向覆盖」作为中途检查点，达不到就停在这里修。</li>
-<li>用「平台多版本交付：一版母版，多版安全区」做对照，按「母版在干净机器上能打开、播放和回套项目」判断变化是否可见。</li>
-<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
-<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+<li>文件名写 master 加日期和版本，根目录只留 1 个。</li>
+<li>用校准监视器与耳机标出黑帧、静帧、断音各 1 处时间码。</li>
+<li>从母版按安全区重新构图 9:16，不做中心裁。</li>
+<li>平台版从母版导出，填 1 张追溯表。</li>
+<li>检查字幕不出画与左右声道 2 项。</li>
+<li>在干净机器做打开、播放、回套 3 项测试。</li>
 </ol>
-<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。根目录 1 个母版，2 个平台版，9:16 从母版重裁 1 次，干净机器做 3 项测试。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
-<th scope="col">结果与判据</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>按「母版是最高质量格式，文件名明确写 master」写条件表并锁定素材与设备</td>
-<td>三行齐全，下一个人能读出输入</td>
+<td>文件名写 master 加日期与版本，根目录只留 1 个</td>
+<td>按名字找到唯一母版，旧版 2 个已归档</td>
 </tr>
 <tr>
 <td>2</td>
-<td>做 A 版，只执行「母版：交付前定一个唯一版本」</td>
-<td>「母版是最高质量格式，文件名明确写 master」成立再继续，否则停在单点</td>
+<td>校准监视器与耳机标出黑帧/静帧/断音各 1 处时间码</td>
+<td>3 类问题各有时间码并修掉，笔记本喇叭 0 次作依据</td>
 </tr>
 <tr>
 <td>3</td>
-<td>做 B 版，加入「技术检查：黑帧、静帧、断音」并检查「所有平台版都能追溯到同一个母版，没有反向覆盖」</td>
-<td>两版只有一个变量不同</td>
+<td>从母版按安全区重裁 9:16，不中心裁 1 次</td>
+<td>产品在安全区内，字幕 0 处压手</td>
 </tr>
 <tr>
 <td>4</td>
-<td>用「平台多版本交付：一版母版，多版安全区」复核「母版在干净机器上能打开、播放和回套项目」</td>
-<td>能指出可观察变化则保留，否则撤销</td>
+<td>2 个平台版从母版导出并填 1 张追溯表</td>
+<td>每版指回同 1 母版，母版 0 次被覆盖</td>
+</tr>
+<tr>
+<td>5</td>
+<td>检查字幕不出画与左右声道 2 项</td>
+<td>2 项在校准监视器与耳机上可核对</td>
+</tr>
+<tr>
+<td>6</td>
+<td>干净机器做打开、播放、回套 3 项测试</td>
+<td>0 条脱机媒体，0 个黑帧静帧断音</td>
 </tr>
 </tbody>
 </table></div>
-<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<p>失败对照：第 3 步若中心裁后只剩半个产品，回到母版按安全区重裁 1 版，再用竖版中景复核 1 次。不要用平台版反向覆盖母版，那样 2 个平台版就指不回同一来源。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +174,28 @@
 </thead>
 <tbody>
 <tr>
-<td>别用“最新版”当文件名；交付要能追溯</td>
-<td>回到条件表第一行，把「母版是最高质量格式，文件名明确写 master」写成可勾选判据</td>
-<td>先退回「母版：交付前定一个唯一版本」单页</td>
-<td>第三个人能照表复述输入</td>
+<td>文件名写“最新版”，交付无法追溯</td>
+<td>文件名写 master 加日期和版本，根目录只留一个</td>
+<td>把旧版移到归档目录</td>
+<td>按文件名能找到唯一母版</td>
 </tr>
 <tr>
-<td>一条产品广告先剪 16:9，产品在画面右下。转 9:16 时直接中心裁，产品只剩一半，字幕又压在手上。平台上传…</td>
-<td>退回保底版本，只保留一个改动再重做</td>
-<td>缩短到 10 分钟只测这一点</td>
-<td>两版回放只有一个变量不同</td>
+<td>16:9 转 9:16 直接中心裁，产品被裁掉、字幕压手</td>
+<td>从母版重新构图，不用中心裁</td>
+<td>用竖版中景重裁一版</td>
+<td>产品在安全区内，字幕不压产品</td>
 </tr>
 <tr>
-<td>补救是重新构图，不是加一个“产品特写”贴片。拍摄时留竖版中景，后期才有东西可裁；没有留，重拍比修补便宜</td>
-<td>把「母版在干净机器上能打开、播放和回套项目」改写成能看见或听到的动作</td>
-<td>换一个更近的观察点</td>
-<td>不看说明也能指出变化</td>
+<td>平台版反向覆盖母版</td>
+<td>所有平台版从母版导出并写追溯表</td>
+<td>修改只发生在副本上</td>
+<td>每个平台版都能指回同一母版</td>
 </tr>
 <tr>
-<td>交接后对方复做不出来</td>
-<td>补齐变量日志与失败版本</td>
-<td>约定同条件复核时间</td>
-<td>对方按记录独立完成一次</td>
+<td>干净机器打不开母版</td>
+<td>在干净机器上打开、播放并回套项目</td>
+<td>只检查一个平台版作对照</td>
+<td>无脱机媒体、无黑帧静帧断音</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,41 +210,38 @@
 </thead>
 <tbody>
 <tr>
-<td>别用“最新版”当文件名；交付要能追溯</td>
-<td>输入条件没有落到可核对的记录</td>
-<td>用「母版是最高质量格式，文件名明确写 master」重写条件表第一行</td>
+<td>交付找不到指定母版</td>
+<td>用“最新版”当文件名</td>
+<td>改成 master 加日期版本</td>
 </tr>
 <tr>
-<td>一条产品广告先剪 16:9，产品在画面右下。转 9:16 时直接中心裁，产品只剩一半，字幕又压在手上。平台上传…</td>
-<td>两版同时改动多个因素，无法归因</td>
-<td>退回保底版本，只保留一个改动</td>
+<td>竖版只剩半个产品</td>
+<td>中心裁代替重新构图</td>
+<td>从母版按安全区重裁</td>
 </tr>
 <tr>
-<td>补救是重新构图，不是加一个“产品特写”贴片。拍摄时留竖版中景，后期才有东西可裁；没有留，重拍比修补便宜</td>
-<td>验收句只写结论，没有可观察信号</td>
-<td>把「母版在干净机器上能打开、播放和回套项目」改成具体动作或状态</td>
+<td>母版被平台版覆盖</td>
+<td>修改直接发生在母版上</td>
+<td>平台版只从副本导出</td>
 </tr>
 <tr>
-<td>下一个人照记录做不出同样结果</td>
-<td>失败版本与变量日志没有留存</td>
-<td>存档失败版本并补写变量日志</td>
+<td>换机器打开失败</td>
+<td>母版未做干净机器验证</td>
+<td>打开、播放、回套三项重测</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-8">验收清单</h2>
 <ul>
-<li>[ ] 母版是最高质量格式，文件名明确写 master</li>
-<li>[ ] 所有平台版都能追溯到同一个母版，没有反向覆盖</li>
-<li>[ ] 母版在干净机器上能打开、播放和回套项目</li>
-<li>[ ] 黑帧、静帧和断音都按时间码标出并修掉</li>
-<li>[ ] 字幕没有出画，声道左右正确</li>
-<li>[ ] 用校准监视器和耳机复查，笔记本喇叭不作为依据</li>
-<li>[ ] 已用「母版是最高质量格式，文件名明确写 master」「所有平台版都能追溯到同一个母版，没有反向覆盖」「母版在干净机器上能打开、播放和回套项目」逐项判定并留下勾选记录。</li>
-<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+<li>[ ] 文件名含 master、日期与版本，根目录只有 1 个</li>
+<li>[ ] 黑帧、静帧、断音各 1 处时间码已标出并修掉</li>
+<li>[ ] 9:16 从母版重裁，产品在安全区内，字幕 0 处压手</li>
+<li>[ ] 2 个平台版都能指回同 1 母版，母版 0 次被覆盖</li>
+<li>[ ] 字幕不出画与左右声道 2 项通过校准设备复查</li>
+<li>[ ] 干净机器打开、播放、回套 3 项通过；失败版与原因各有存档。</li>
 </ul>
 <h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/deep-master-delivery-record.zh.md" download>下载母版交付：Master、QC、平台记录模板（Markdown）</a></p>
-<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<p><a href="../../assets/templates/deep-master-delivery-record.zh.md" download>下载母版交付记录模板（Markdown）</a> 模板包含本页专属字段：master 加日期版本文件名、黑帧/静帧/断音各 1 个时间码、9:16 安全区重裁、2 个平台版追溯表、字幕与声道 2 项、干净机器 3 项测试。每份只记录可观察事实，不用「最新版」这类无法追溯的名称。</p>
 <h2 id="section-10">边界</h2>
 <ul>
 <li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
@@ -248,6 +259,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://context.tvcn.org/article/platform-rules/">平台规则：什么会被限流</a>，下游读 <a href="https://animation.tvcn.org/article/deep-animation-qc/">动画 QC：从镜头到资产</a>，横向读 <a href="https://post.tvcn.org/article/deep-asset-management/">资产管理：结构、代理、版本</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S28] <a href="https://partnerhelp.netflixstudios.com/">Netflix：合作伙伴帮助</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Netflix 交付帮助，不是通用平台规则）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -256,9 +268,9 @@
 </ul></aside>
 <div class="related"><a href="/article/deep-sound-mix/">声音混音：对白、响度、拟音 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/deep-subtitle-delivery/">字幕交付：SDH、多语、音频描述 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/axis-line/">越轴之后，观众会突然找不到方向 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-subtitle-delivery/">← 上一篇</a>
+    <a href="../../article/deep-edit-rhythm/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/deep-dialogue-edit/">下一篇 →</a>
+    <a href="../../article/deep-remote-review/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -60,6 +60,11 @@
   <img src="../../assets/notes/edit-pacing.svg" width="1280" height="720" alt="节奏决策图：先标出问题、回答与新问题，再删除重复镜头、把切点放在动作上，并用有目的的长反应和同声音版本对比验收。">
   <figcaption>先看每镜提出和回答什么问题，再决定删、切、留；短镜头集中后要用反应镜头呼吸，A/B 两版保持声音一致。图中为 TVCN 原创决策示意，不是实际剪辑界面。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-dialogue-edit-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-dialogue-edit.svg" width="1280" height="720" alt="节奏不是快，是观众什么时候想听下一句与对白剪辑：让停顿说话的对照示意图。">
+  <figcaption>对照<a href="https://post.tvcn.org/article/deep-dialogue-edit/">对白剪辑：让停顿说话</a>：看“对白剪辑的四拍 结构图：看各步之间的顺序与判断点 信息：这一句给了什么 反应：听的人怎么变 呼吸：停顿放在哪 重叠：谁抢谁的话”，再回本页核“用问题、回答和新问题标注每镜，再删重复、切动作、留反应”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">任务与结论</h2>
@@ -121,77 +126,50 @@
 </ol>
 <p>先信息、后切点、再音乐，是因为声音会改变观众对停顿的感受。如果先用鼓点确定切点，画面节奏会被配乐替代，删掉音乐后问题才重新出现。</p>
 <h2 id="section-5">完整例子：40 秒雨夜找钥匙改为 31 秒</h2>
-<p>条件：虚构场景，25 fps 非丢帧，起始时间码 00:00:00:00。林岚发现钥匙不在口袋，手机提示钥匙可能落在厨房；她需要确认湿脚印通向哪里，再决定是否出门。共 6 个镜头。每个镜头使用独立源时间码，V0 是顺序组装版，S04 源片段另有 3 秒未使用句柄。</p>
+<p>条件：虚构场景，25 fps 非丢帧，00:00:00:00 起，6 个镜头；V0 是顺序组装版，S04 另有 3 秒未用句柄。核算 40−2−3−6+3−1=31 秒。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th scope="col">镜头</th>
-<th scope="col">V0 源入点–出点</th>
-<th style="text-align: right;">V0 时长</th>
-<th scope="col">判断与动作</th>
-<th scope="col">V1 保留源区间</th>
-<th scope="col">V1 时间线入点–出点</th>
-<th style="text-align: right;">V1 时长</th>
+<th scope="col">步骤</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>S01 走廊建立</td>
-<td>00:00:00:00–00:00:06:00</td>
-<td style="text-align: right;">6 秒</td>
-<td>空间已建立，裁掉尾部等待</td>
-<td>00:00:00:00–00:00:04:00</td>
-<td>00:00:00:00–00:00:04:00</td>
-<td style="text-align: right;">4 秒</td>
+<td>1</td>
+<td>S01 走廊 6 秒裁尾部等待到 4 秒</td>
+<td>空间已建立，1 处等待被删</td>
 </tr>
 <tr>
-<td>S02 摸空口袋</td>
-<td>00:00:06:00–00:00:14:00</td>
-<td style="text-align: right;">8 秒</td>
-<td>手指离开口袋即完成回答，裁掉重复摸索</td>
-<td>00:00:06:00–00:00:11:00</td>
-<td>00:00:04:00–00:00:09:00</td>
-<td style="text-align: right;">5 秒</td>
+<td>2</td>
+<td>S02 摸空口袋 8 秒裁到 5 秒，手指离开即完成回答</td>
+<td>1 次回答完整，重复摸索 0 处</td>
 </tr>
 <tr>
-<td>S03 再看空口袋</td>
-<td>00:00:14:00–00:00:20:00</td>
-<td style="text-align: right;">6 秒</td>
-<td>重复同一信息且不改变行动，整镜删除</td>
-<td>无</td>
-<td>无</td>
-<td style="text-align: right;">0 秒</td>
+<td>3</td>
+<td>S03 再看空口袋 6 秒：重复信息，整镜删除</td>
+<td>0 秒保留，信息 0 处新增</td>
 </tr>
 <tr>
-<td>S04 手机提示与抬头反应</td>
-<td>00:00:20:00–00:00:27:00</td>
-<td style="text-align: right;">7 秒</td>
-<td>观众需要从提示看到线索，使用 3 秒句柄延长识别</td>
-<td>00:00:20:00–00:00:30:00</td>
-<td>00:00:09:00–00:00:19:00</td>
-<td style="text-align: right;">10 秒</td>
+<td>4</td>
+<td>S04 用 3 秒句柄把 7 秒延到 10 秒</td>
+<td>1 处识别空间被补回，不是继续删 S04</td>
 </tr>
 <tr>
-<td>S05 看见湿脚印</td>
-<td>00:00:27:00–00:00:34:00</td>
-<td style="text-align: right;">7 秒</td>
-<td>脚印方向形成新问题，保留视线移动</td>
-<td>00:00:27:00–00:00:34:00</td>
-<td>00:00:19:00–00:00:26:00</td>
-<td style="text-align: right;">7 秒</td>
+<td>5</td>
+<td>S05 湿脚印 7 秒、S06 门把 6 秒裁到 5 秒</td>
+<td>4+5+10+7+5=31 秒，与核算一致</td>
 </tr>
 <tr>
-<td>S06 转向门口</td>
-<td>00:00:34:00–00:00:40:00</td>
-<td style="text-align: right;">6 秒</td>
-<td>手接触门把时切出，裁掉开门后的重复</td>
-<td>00:00:34:00–00:00:39:00</td>
-<td>00:00:26:00–00:00:31:00</td>
-<td style="text-align: right;">5 秒</td>
+<td>6</td>
+<td>只改切点做 A/B 两版，声音版本锁定</td>
+<td>哪版更早知道下一问有 1 条记录</td>
 </tr>
 </tbody>
 </table></div>
-<p>核算：40−2−3−6+3−1=31 秒；V1 也为 4+5+10+7+5=31 秒。关键不是整体快了 9 秒，而是删掉一次重复回答，把省下的理解空间用在 S04。若观众在 S04 的前 4 秒已经看懂提示，可把反应缩回 6 秒；若眼神移动到脚印的关系仍不清楚，则保留 10 秒并缩短 S01，而不是继续删 S04。</p>
+<p>失败对照：第 4 步若为追平均时长把 S04 也切短，观众来不及理解提示；恢复 10 秒识别空间并改删 S01，不要按固定秒数一刀切。</p>
+<p>最终决定：总时长 31 秒、S03 重复信息删除、S04 有 1 处识别空间且 A/B 声音一致，4 条都过才定版；过关后复查字幕与对白 0 处错位。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -327,6 +305,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://context.tvcn.org/article/privacy-blur/">隐私与打码：什么时候必须处理</a>，下游读 <a href="https://shoot.tvcn.org/article/log-footage/">Log 素材：拍的时候想后期</a>，横向读 <a href="https://post.tvcn.org/article/parallel-editing/">平行剪辑：两条线什么时候交叉</a>。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
 <li>[S34] <a href="https://helpx.adobe.com/premiere-pro/user-guide.html">Adobe：Premiere Pro 官方指南</a> — 2026-11-28 访问。用于核对时间线、序列、修剪和播放等操作术语；不用于证明删镜规则、反应时长或示例效果。</li>
@@ -336,9 +315,9 @@
 <div class="related"><a href="/article/fine-cut/">细剪：把粗剪的毛边修掉 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/foley/">Foley：脚步、衣服、门把手 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://shoot.tvcn.org/article/composition/">构图：先让观众知道看哪里 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/color"><span class="mono">上一篇</span>调色：先统一，再风格</a><a href="/article/sound-post"><span class="mono">下一篇</span>声音后期先修噪声，再谈氛围</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/color/">← 上一篇</a>
+    <a href="../../article/dit-data-handoff/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/sound-post/">下一篇 →</a>
+    <a href="../../article/fine-cut/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">
