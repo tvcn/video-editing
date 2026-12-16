@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>后期 · TVCN</title>
+  <link href="https://post.tvcn.org/"/>
+  <link rel="self" type="application/atom+xml" href="https://post.tvcn.org/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://post.tvcn.org/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>剪辑节奏：按 3 秒与 6 秒呼吸点排镜头</title>
+    <link href="https://post.tvcn.org/article/article-edit-rhythm-beat/"/>
+    <id>https://post.tvcn.org/article/article-edit-rhythm-beat/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>讲清如何用 3 秒和 6 秒两个节奏单位排 60 秒成片：先定 10 个主切点，再用 20 个短镜头填补呼吸。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步</title>
+    <link href="https://post.tvcn.org/article/case-doc-roughcut/"/>
+    <id>https://post.tvcn.org/article/case-doc-roughcut/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：把 90 分钟访谈与空镜剪成 5 分钟粗剪：先抄 12 个时间码、写 5 句主线、选 5 段、再拼 1 版。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：2 分钟竖屏短剧的后期交付包</title>
+    <link href="https://post.tvcn.org/article/case-vertical-drama-post/"/>
+    <id>https://post.tvcn.org/article/case-vertical-drama-post/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>教学复合复盘：2 分钟竖屏短剧后期要交 5 件：母版、字幕、封面、竖屏 1080×1920 版和无字版，逐项验收。</summary>
+  </entry>
+  <entry>
+    <title>资产管理：结构、代理、版本</title>
+    <link href="https://post.tvcn.org/article/deep-asset-management/"/>
+    <id>https://post.tvcn.org/article/deep-asset-management/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>后期效率不是软件快，而是项目结构、代理和版本让每个人都知道最新文件在哪。</summary>
+  </entry>
+  <entry>
+    <title>色彩管线：管理、一级、LUT</title>
+    <link href="https://post.tvcn.org/article/deep-color-pipeline/"/>
+    <id>https://post.tvcn.org/article/deep-color-pipeline/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>色彩不是套 LUT；管理、一级校正和 LUT 的顺序错了，越调越脏。</summary>
+  </entry>
+  <entry>
+    <title>对白剪辑：让停顿说话</title>
+    <link href="https://post.tvcn.org/article/deep-dialogue-edit/"/>
+    <id>https://post.tvcn.org/article/deep-dialogue-edit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>对白剪辑不是把声音接顺，是选择观众什么时候听到反应、什么时候听见沉默。</summary>
+  </entry>
+  <entry>
+    <title>剪辑节奏：精剪、并行、音乐</title>
+    <link href="https://post.tvcn.org/article/deep-edit-rhythm/"/>
+    <id>https://post.tvcn.org/article/deep-edit-rhythm/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>节奏不是切得快，而是精剪、并行场景和音乐在同一拍上推进。</summary>
+  </entry>
+  <entry>
+    <title>母版交付：Master、QC、平台</title>
+    <link href="https://post.tvcn.org/article/deep-master-delivery/"/>
+    <id>https://post.tvcn.org/article/deep-master-delivery/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>交付不是导出一个文件；母版、QC 和平台规格要一次对齐，否则上线后还要返工。</summary>
+  </entry>
+  <entry>
+    <title>远程审片：版本、标注与回批</title>
+    <link href="https://post.tvcn.org/article/deep-remote-review/"/>
+    <id>https://post.tvcn.org/article/deep-remote-review/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>远程审片不是发一个链接，是让版本、时间码、标注和回批都能被追踪；否则每条语音都会变成一次返工。</summary>
+  </entry>
+  <entry>
+    <title>声音混音：对白、响度、拟音</title>
+    <link href="https://post.tvcn.org/article/deep-sound-mix/"/>
+    <id>https://post.tvcn.org/article/deep-sound-mix/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>混音不是把声音调大；对白、响度和拟音要各就各位，观众才不累。</summary>
+  </entry>
+  <entry>
+    <title>字幕交付：SDH、多语、音频描述</title>
+    <link href="https://post.tvcn.org/article/deep-subtitle-delivery/"/>
+    <id>https://post.tvcn.org/article/deep-subtitle-delivery/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>把锁定画面、对白、重要声音和画面信息分成可验收的交付物；先定地区、播放器与格式，再决定字幕轨和音频描述轨，避免返工。</summary>
+  </entry>
+  <entry>
+    <title>冷备归档校验：LTO 或硬盘 3 年还能不能读</title>
+    <link href="https://post.tvcn.org/article/post-archive-lto-verify/"/>
+    <id>https://post.tvcn.org/article/post-archive-lto-verify/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>冷备不是存进去就完了：归档时记 SHA256，每年抽检 1 份文件读回校验，第 3 年全量核对，发现 1 个坏块就把该盘整体迁移到新介质。</summary>
+  </entry>
+  <entry>
+    <title>降噪别过头：保留人声的 3 个参数上限</title>
+    <link href="https://post.tvcn.org/article/post-audio-repair-denoise/"/>
+    <id>https://post.tvcn.org/article/post-audio-repair-denoise/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>后期降噪把人声修坏多半是参数拉太狠：降噪量不超过 6dB、高频修复不超过 3dB、门限不高于 -45dB，宁可留一点底噪也不要水下声。</summary>
+  </entry>
+  <entry>
+    <title>多机位色彩管理：3 台不同相机进 1 条时间线怎么统一</title>
+    <link href="https://post.tvcn.org/article/post-color-management-aces/"/>
+    <id>https://post.tvcn.org/article/post-color-management-aces/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>3 台不同品牌相机同场混剪，先把每台素材按 Log 或 Rec.709 正确解释，再统一到同一输出色彩空间，用色卡对白平衡与曝光，最后逐镜接肤色。</summary>
+  </entry>
+  <entry>
+    <title>交付前技术检查：用 4 个参数查成片有没有坏</title>
+    <link href="https://post.tvcn.org/article/post-deliver-ffmpeg-check/"/>
+    <id>https://post.tvcn.org/article/post-deliver-ffmpeg-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>交付前别只看播放器能播：查分辨率与帧率、音频采样率与声道、总时长、码率与封装 4 组参数，任何 1 项与规格表不符就重导。</summary>
+  </entry>
+  <entry>
+    <title>沉浸声混音：5.1 总线降到立体声不塌的 3 步</title>
+    <link href="https://post.tvcn.org/article/post-dolby-atmos-stereo/"/>
+    <id>https://post.tvcn.org/article/post-dolby-atmos-stereo/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>5.1 混音降立体声要先保对白：对白锚在中置并复制到左右，环绕声单独做 1 条下混电平表，低频按 80Hz 分频并比 5.1 降 3dB。</summary>
+  </entry>
+  <entry>
+    <title>导出码率阶梯：同 1 条片 3 个版本怎么不糊</title>
+    <link href="https://post.tvcn.org/article/post-export-bitrate-ladder/"/>
+    <id>https://post.tvcn.org/article/post-export-bitrate-ladder/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>导出 3 个版本按平台反推码率：先定母版 ProRes 或高码 H.264，再按 1080p、720p、竖屏裁切 3 版分别设码率，字幕与安全区每版单独查。</summary>
+  </entry>
+  <entry>
+    <title>HDR 与 SDR 同交：1 条时间线输出 2 版的 4 个检查点</title>
+    <link href="https://post.tvcn.org/article/post-hdr-deliver-simul/"/>
+    <id>https://post.tvcn.org/article/post-hdr-deliver-simul/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>同一条时间线交 HDR 与 SDR 两版，按 4 个检查点走：母版先定 HDR、用色域映射出 SDR、逐镜核对高光滚降与肤色、最后比对 2 版峰值亮度。</summary>
+  </entry>
+  <entry>
+    <title>对白优先混音：-16 LUFS 下音乐与音效怎么让位</title>
+    <link href="https://post.tvcn.org/article/post-loudness-dialogue-first/"/>
+    <id>https://post.tvcn.org/article/post-loudness-dialogue-first/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>混音先把对白定在目标响度：整体成片 -16 LUFS，对白瞬时峰值不超过 -3dBTP，音乐在对白出现时自动压低 6dB，音效只留 1 个重点不抢字。</summary>
+  </entry>
+  <entry>
+    <title>多机位同步：用 1 段拍手声对齐 4 台素材的 3 步</title>
+    <link href="https://post.tvcn.org/article/post-multicam-sync-sample/"/>
+    <id>https://post.tvcn.org/article/post-multicam-sync-sample/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>4 台机器同步别只看波形：先统一帧率，再找拍手帧对齐音轨，最后用 1 个 30 秒段落抽查 4 路口型误差，超过 1 帧就重调。</summary>
+  </entry>
+  <entry>
+    <title>剪辑崩溃恢复：自动保存、代理与备份 3 层怎么设</title>
+    <link href="https://post.tvcn.org/article/post-proxy-crash-recovery/"/>
+    <id>https://post.tvcn.org/article/post-proxy-crash-recovery/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>防剪辑崩溃丢半天工：自动保存设 10 分钟 1 次并留 20 个版本，代理文件与工程分盘放，工程目录每日增量备份到 1 块独立硬盘。</summary>
+  </entry>
+  <entry>
+    <title>粗剪反馈整理：把 50 条意见合并成 10 个决策</title>
+    <link href="https://post.tvcn.org/article/post-roughcut-notes-batch/"/>
+    <id>https://post.tvcn.org/article/post-roughcut-notes-batch/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>粗剪收到 50 条意见不要逐条改：按内容、节奏、画面、声音、交付 5 类归档，合并成不超过 10 个决策，每个决策标出影响时长与成本后再动手。</summary>
+  </entry>
+  <entry>
+    <title>字幕烧录还是外挂：3 个平台规格怎么选</title>
+    <link href="https://post.tvcn.org/article/post-subtitle-burn-vs-srt/"/>
+    <id>https://post.tvcn.org/article/post-subtitle-burn-vs-srt/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>字幕交付先看平台：短视频平台默认烧录硬字幕、长视频平台优先外挂 SRT 或平台字幕，广播交付走单独字幕母版；同一片最多维护 2 套字幕源。</summary>
+  </entry>
+  <entry>
+    <title>短视频封面：标题安全区与 3 个尺寸裁切</title>
+    <link href="https://post.tvcn.org/article/post-titlesafe-thumbnail/"/>
+    <id>https://post.tvcn.org/article/post-titlesafe-thumbnail/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>同一条视频封面要出 3 个尺寸，先把标题放进中央 80% 安全区，再分别按 16:9、1:1、9:16 检查文字不被裁，主体脸部至少留 1 只眼睛完整。</summary>
+  </entry>
+  <entry>
+    <title>代理流程检查工具：5 项确认不掉素材</title>
+    <link href="https://post.tvcn.org/article/tool-proxy-workflow-check/"/>
+    <id>https://post.tvcn.org/article/tool-proxy-workflow-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给剪辑前代理流程用的 5 项检查工具：命名、帧率、时码、色彩空间和回链原素材逐项确认。</summary>
+  </entry>
+  <entry>
+    <title>声音交付检查工具：3 条音轨与 3 个指标</title>
+    <link href="https://post.tvcn.org/article/tool-sound-deliver-check/"/>
+    <id>https://post.tvcn.org/article/tool-sound-deliver-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>给成片声音交付用的检查工具：对白、音效、音乐 3 条音轨分别核对峰值、响度和静音错误 3 个指标。</summary>
+  </entry>
+  <entry>
+    <title>备份恢复：演一次恢复</title>
+    <link href="https://post.tvcn.org/article/backup-recovery/"/>
+    <id>https://post.tvcn.org/article/backup-recovery/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>备份不是复制完就算，随机抽一个文件恢复一次，才算验证。</summary>
+  </entry>
+  <entry>
+    <title>抠像：先抠边缘，再调色</title>
+    <link href="https://post.tvcn.org/article/keying/"/>
+    <id>https://post.tvcn.org/article/keying/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>抠像先看边缘，再看颜色；边缘糊了，调色救不回来。</summary>
+  </entry>
+  <entry>
+    <title>LUT：起点不是终点</title>
+    <link href="https://post.tvcn.org/article/lut/"/>
+    <id>https://post.tvcn.org/article/lut/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>LUT 是起点，不是终点；套完之后还要回到一级校正看黑位和高光。</summary>
+  </entry>
+  <entry>
+    <title>技术检查：黑帧、静帧、断音</title>
+    <link href="https://post.tvcn.org/article/qc/"/>
+    <id>https://post.tvcn.org/article/qc/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>技术检查按清单看：黑帧、静帧、断音、字幕越界、声道错位。</summary>
+  </entry>
+</feed>

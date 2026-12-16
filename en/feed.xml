@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Post · TVCN</title>
+  <link href="https://post.tvcn.org/en/"/>
+  <link rel="self" type="application/atom+xml" href="https://post.tvcn.org/en/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://post.tvcn.org/en/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>Editing rhythm: placing cuts on 3-second and 6-second breathing points</title>
+    <link href="https://post.tvcn.org/en/article/article-edit-rhythm-beat/"/>
+    <id>https://post.tvcn.org/en/article/article-edit-rhythm-beat/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>How to plan a 60-second cut with two rhythm units, 3 and 6 seconds: set ten main cut points first, then fill breathing space with twenty short shots.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut</title>
+    <link href="https://post.tvcn.org/en/article/case-doc-roughcut/"/>
+    <id>https://post.tvcn.org/en/article/case-doc-roughcut/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: cut 90 minutes of interviews and B-roll into a 5-minute rough cut by logging 12 timecodes, writing five spine lines, picking five segments and assembling one version.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: post-delivery pack for a 2-minute vertical short drama</title>
+    <link href="https://post.tvcn.org/en/article/case-vertical-drama-post/"/>
+    <id>https://post.tvcn.org/en/article/case-vertical-drama-post/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Teaching composite: a 2-minute vertical short-drama delivery pack has five items, master, subtitles, cover, 1080x1920 vertical version and clean version, each checked.</summary>
+  </entry>
+  <entry>
+    <title>Asset management: structure, proxies, versions</title>
+    <link href="https://post.tvcn.org/en/article/deep-asset-management/"/>
+    <id>https://post.tvcn.org/en/article/deep-asset-management/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Post speed is not software; project structure, proxies and versions tell everyone where the latest file is.</summary>
+  </entry>
+  <entry>
+    <title>Colour pipeline: management, primary, LUT</title>
+    <link href="https://post.tvcn.org/en/article/deep-color-pipeline/"/>
+    <id>https://post.tvcn.org/en/article/deep-color-pipeline/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Colour is not a LUT; wrong order of management, primary and LUT makes it dirtier.</summary>
+  </entry>
+  <entry>
+    <title>Dialogue Editing: Let the Pause Speak</title>
+    <link href="https://post.tvcn.org/en/article/deep-dialogue-edit/"/>
+    <id>https://post.tvcn.org/en/article/deep-dialogue-edit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Dialogue editing is not smoothing audio. It is choosing when the audience hears a reaction and when it hears silence.</summary>
+  </entry>
+  <entry>
+    <title>Edit rhythm: fine cut, parallel, music</title>
+    <link href="https://post.tvcn.org/en/article/deep-edit-rhythm/"/>
+    <id>https://post.tvcn.org/en/article/deep-edit-rhythm/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Rhythm is not fast cutting; fine cut, parallel scenes and music advance on the same beat.</summary>
+  </entry>
+  <entry>
+    <title>Master delivery: master, QC, platform</title>
+    <link href="https://post.tvcn.org/en/article/deep-master-delivery/"/>
+    <id>https://post.tvcn.org/en/article/deep-master-delivery/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Delivery is not one export; master, QC and platform specs must align once or the launch comes back.</summary>
+  </entry>
+  <entry>
+    <title>Remote Review: Versions, Notes, Turnaround</title>
+    <link href="https://post.tvcn.org/en/article/deep-remote-review/"/>
+    <id>https://post.tvcn.org/en/article/deep-remote-review/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Remote review is not sending a link. It makes versions, timecode, notes and turnaround traceable; otherwise every voice message becomes a rework.</summary>
+  </entry>
+  <entry>
+    <title>Sound mix: dialogue, loudness, foley</title>
+    <link href="https://post.tvcn.org/en/article/deep-sound-mix/"/>
+    <id>https://post.tvcn.org/en/article/deep-sound-mix/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Mixing is not making it louder; dialogue, loudness and foley need their places so the audience is not tired.</summary>
+  </entry>
+  <entry>
+    <title>Subtitle delivery: SDH, multilingual, audio description</title>
+    <link href="https://post.tvcn.org/en/article/deep-subtitle-delivery/"/>
+    <id>https://post.tvcn.org/en/article/deep-subtitle-delivery/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Turn locked picture, dialogue, key sounds and visual information into separate, verifiable deliverables; decide region, player and format before choosing subtitle and description tracks.</summary>
+  </entry>
+  <entry>
+    <title>Cold archive verification: whether LTO or a hard drive still reads after three years</title>
+    <link href="https://post.tvcn.org/en/article/post-archive-lto-verify/"/>
+    <id>https://post.tvcn.org/en/article/post-archive-lto-verify/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Cold storage is not set and forget: record SHA256 at archive time, read back a sample each year, run a full check at year three and migrate the whole volume to new media on one bad block.</summary>
+  </entry>
+  <entry>
+    <title>Do not over-denoise: three parameter ceilings that protect the voice</title>
+    <link href="https://post.tvcn.org/en/article/post-audio-repair-denoise/"/>
+    <id>https://post.tvcn.org/en/article/post-audio-repair-denoise/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Most ruined dialogue comes from pushing noise tools too far: keep reduction under 6dB, high-frequency repair under 3dB and gate threshold above -45dB, preferring a little room noise to underwater artefacts.</summary>
+  </entry>
+  <entry>
+    <title>Multicam colour management: bringing three cameras into one timeline</title>
+    <link href="https://post.tvcn.org/en/article/post-color-management-aces/"/>
+    <id>https://post.tvcn.org/en/article/post-color-management-aces/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Mixing three camera brands starts by interpreting each clip correctly as Log or Rec.709, then mapping all to one output colour space, matching white balance and exposure with a colour chart and trimming skin shot by shot.</summary>
+  </entry>
+  <entry>
+    <title>Technical delivery check: four parameters that catch a broken master</title>
+    <link href="https://post.tvcn.org/en/article/post-deliver-ffmpeg-check/"/>
+    <id>https://post.tvcn.org/en/article/post-deliver-ffmpeg-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Never trust a player that opens: check resolution and frame rate, audio sample rate and channels, duration, and codec bitrate with container, and re-export if any item misses the spec sheet.</summary>
+  </entry>
+  <entry>
+    <title>Immersive mix to stereo: three steps so 5.1 does not collapse</title>
+    <link href="https://post.tvcn.org/en/article/post-dolby-atmos-stereo/"/>
+    <id>https://post.tvcn.org/en/article/post-dolby-atmos-stereo/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Downmixing 5.1 to stereo starts with dialogue: anchor dialogue in the centre, fold surrounds with a dedicated downmix meter, cross over low end at 80Hz and trim the LFE about 3dB relative to the 5.1 mix.</summary>
+  </entry>
+  <entry>
+    <title>Export bitrate ladder: keeping three versions of one film sharp</title>
+    <link href="https://post.tvcn.org/en/article/post-export-bitrate-ladder/"/>
+    <id>https://post.tvcn.org/en/article/post-export-bitrate-ladder/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Work backwards from platform targets for three exports: keep a ProRes or high-bitrate H.264 master, set separate bitrates for 1080p, 720p and vertical crop, and check captions and title-safe areas per version.</summary>
+  </entry>
+  <entry>
+    <title>Simultaneous HDR and SDR delivery: four checks from one timeline</title>
+    <link href="https://post.tvcn.org/en/article/post-hdr-deliver-simul/"/>
+    <id>https://post.tvcn.org/en/article/post-hdr-deliver-simul/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Deliver HDR and SDR from one timeline through four checks: lock the HDR master first, use a colour-managed transform to SDR, inspect highlight roll-off and skin shot by shot, then compare peak luminance between versions.</summary>
+  </entry>
+  <entry>
+    <title>Dialogue-first mixing: making music and effects yield at -16 LUFS</title>
+    <link href="https://post.tvcn.org/en/article/post-loudness-dialogue-first/"/>
+    <id>https://post.tvcn.org/en/article/post-loudness-dialogue-first/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Mix dialogue first against the loudness target: programme at -16 LUFS, true peak under -3dBTP, music ducking 6dB under speech and effects keeping one accent instead of masking words.</summary>
+  </entry>
+  <entry>
+    <title>Multicam sync: three steps to align four clips with one clap</title>
+    <link href="https://post.tvcn.org/en/article/post-multicam-sync-sample/"/>
+    <id>https://post.tvcn.org/en/article/post-multicam-sync-sample/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Syncing four cameras is not waveform matching alone: unify frame rate, align audio at the clap frame, then check a 30-second section for lip-sync error across all four feeds and readjust beyond one frame.</summary>
+  </entry>
+  <entry>
+    <title>Edit crash recovery: autosave, proxies and backup as three layers</title>
+    <link href="https://post.tvcn.org/en/article/post-proxy-crash-recovery/"/>
+    <id>https://post.tvcn.org/en/article/post-proxy-crash-recovery/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Avoid losing half a day to an edit crash: autosave every 10 minutes with 20 versions kept, proxies on a separate drive from the project and a daily incremental backup of the project folder to an independent drive.</summary>
+  </entry>
+  <entry>
+    <title>Rough-cut feedback: turning 50 notes into ten decisions</title>
+    <link href="https://post.tvcn.org/en/article/post-roughcut-notes-batch/"/>
+    <id>https://post.tvcn.org/en/article/post-roughcut-notes-batch/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Do not act on 50 rough-cut notes one by one: sort them into content, pace, picture, sound and delivery, merge into at most ten decisions and tag each with pace impact and cost before editing.</summary>
+  </entry>
+  <entry>
+    <title>Burned-in or sidecar subtitles: choosing across three platform specs</title>
+    <link href="https://post.tvcn.org/en/article/post-subtitle-burn-vs-srt/"/>
+    <id>https://post.tvcn.org/en/article/post-subtitle-burn-vs-srt/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Choose subtitle delivery by platform: short-video platforms usually take burned-in captions, long-video platforms prefer SRT or native captions and broadcast takes a separate subtitle master; keep at most two subtitle sources per film.</summary>
+  </entry>
+  <entry>
+    <title>Short-video covers: title safe areas across three crops</title>
+    <link href="https://post.tvcn.org/en/article/post-titlesafe-thumbnail/"/>
+    <id>https://post.tvcn.org/en/article/post-titlesafe-thumbnail/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>One video cover often needs three crops: put the title inside the central 80% safe area, then check 16:9, 1:1 and 9:16 crops so text is not cut and at least one complete eye remains visible.</summary>
+  </entry>
+  <entry>
+    <title>Proxy workflow check tool: 5 items to keep media linked</title>
+    <link href="https://post.tvcn.org/en/article/tool-proxy-workflow-check/"/>
+    <id>https://post.tvcn.org/en/article/tool-proxy-workflow-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A five-item check before editing with proxies: naming, frame rate, timecode, color space and relinking to originals.</summary>
+  </entry>
+  <entry>
+    <title>Sound delivery check tool: 3 tracks and 3 metrics</title>
+    <link href="https://post.tvcn.org/en/article/tool-sound-deliver-check/"/>
+    <id>https://post.tvcn.org/en/article/tool-sound-deliver-check/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A sound delivery tool: check dialogue, effects and music tracks against three metrics, peaks, loudness and silent errors.</summary>
+  </entry>
+  <entry>
+    <title>Backup Recovery: Rehearse One Restore</title>
+    <link href="https://post.tvcn.org/en/article/backup-recovery/"/>
+    <id>https://post.tvcn.org/en/article/backup-recovery/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Backup is not finished when the copy ends; restore one random file to prove it.</summary>
+  </entry>
+  <entry>
+    <title>Keying: Edge First, Color Second</title>
+    <link href="https://post.tvcn.org/en/article/keying/"/>
+    <id>https://post.tvcn.org/en/article/keying/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>Keying checks edges before color. If the edge is mush, grading cannot save it.</summary>
+  </entry>
+  <entry>
+    <title>LUT: A Starting Point, Not a Finish</title>
+    <link href="https://post.tvcn.org/en/article/lut/"/>
+    <id>https://post.tvcn.org/en/article/lut/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>A LUT is a start, not a finish. Return to primary correction and check blacks and highlights.</summary>
+  </entry>
+  <entry>
+    <title>QC: Black Frames, Frozen Frames, Dead Audio</title>
+    <link href="https://post.tvcn.org/en/article/qc/"/>
+    <id>https://post.tvcn.org/en/article/qc/</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <summary>QC follows a list: black frames, freezes, audio drops, subtitle overflow, channel swaps.</summary>
+  </entry>
+</feed>

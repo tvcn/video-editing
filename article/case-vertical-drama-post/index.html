@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
+<title>案例拆解：2 分钟竖屏短剧的后期交付包 · TVCN</title>
+<meta name="description" content="教学复合复盘：2 分钟竖屏短剧后期要交 5 件：母版、字幕、封面、竖屏 1080×1920 版和无字版，逐项验收。">
+
+<meta name="author" content="TVCN 后期组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://post.tvcn.org/article/case-vertical-drama-post/">
+<link rel="alternate" hreflang="zh-CN" href="https://post.tvcn.org/article/case-vertical-drama-post/">
+<link rel="alternate" hreflang="en" href="https://post.tvcn.org/en/article/case-vertical-drama-post/">
+<link rel="alternate" hreflang="x-default" href="https://post.tvcn.org/article/case-vertical-drama-post/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="案例拆解：2 分钟竖屏短剧的后期交付包 · TVCN">
+<meta property="og:description" content="教学复合复盘：2 分钟竖屏短剧后期要交 5 件：母版、字幕、封面、竖屏 1080×1920 版和无字版，逐项验收。">
+<meta property="og:url" content="https://post.tvcn.org/article/case-vertical-drama-post/">
+<meta property="og:image" content="https://post.tvcn.org/assets/og-cover.jpg">
+<meta property="og:image:alt" content="案例拆解：2 分钟竖屏短剧的后期交付包">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="案例拆解：2 分钟竖屏短剧的后期交付包 · TVCN">
+<meta name="twitter:description" content="教学复合复盘：2 分钟竖屏短剧后期要交 5 件：母版、字幕、封面、竖屏 1080×1920 版和无字版，逐项验收。">
+<meta name="twitter:image" content="https://post.tvcn.org/assets/og-cover.jpg">
+<meta name="twitter:image:alt" content="案例拆解：2 分钟竖屏短剧的后期交付包">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"案例拆解：2 分钟竖屏短剧的后期交付包","description":"教学复合复盘：2 分钟竖屏短剧后期要交 5 件：母版、字幕、封面、竖屏 1080×1920 版和无字版，逐项验收。","image":[{"@type":"ImageObject","url":"https://post.tvcn.org/assets/og-cover.jpg","contentUrl":"https://post.tvcn.org/assets/og-cover.jpg","width":1200,"height":630,"caption":"案例拆解：2 分钟竖屏短剧的后期交付包","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://post.tvcn.org/article/case-vertical-drama-post/","publisher":{"@type":"Organization","@id":"https://post.tvcn.org/#organization","name":"TVCN","url":"https://post.tvcn.org/","logo":{"@type":"ImageObject","url":"https://post.tvcn.org/assets/icon-512.png"}},"headline":"案例拆解：2 分钟竖屏短剧的后期交付包","author":{"@type":"Organization","name":"TVCN 后期组","url":"https://post.tvcn.org/about/#desk-post"},"mainEntityOfPage":"https://post.tvcn.org/article/case-vertical-drama-post/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":2,"name":"后期","item":"https://post.tvcn.org/"},{"@type":"ListItem","position":3,"name":"案例拆解：2 分钟竖屏短剧的后期交付包","item":"https://post.tvcn.org/article/case-vertical-drama-post/"}]}]}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="TVCN 中文" href="../../feed.xml">
+<link rel="stylesheet" href="../../assets/tokens.css?v=6863c66c">
+<link rel="stylesheet" href="../../assets/article.css?v=6863c66c">
+<link rel="stylesheet" href="../../assets/reading.css?v=6863c66c">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+</head>
+<body class="static-page">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header">
+  <div class="static-header-inner">
+    <a class="static-brand" href="../../">TVCN<span>影像制作知识库</span></a>
+    <nav class="static-nav site-nav" aria-label="站点导航">
+      <a class="site-nav-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="site-nav-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="site-nav-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="site-nav-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="site-nav-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="site-nav-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="site-nav-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="site-nav-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="site-nav-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a>
+      <a class="icon-btn search-btn" href="../../search/" aria-label="搜索全站">搜索</a>
+      <a class="icon-btn lang-btn" href="../../en/article/case-vertical-drama-post/" hreflang="en">EN</a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗">明暗</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://post.tvcn.org/">后期</a><span>/</span><span>案例拆解：2 分钟竖屏短剧的后期交付包</span></div>
+<header class="article-hero"><p class="eyebrow">后期 / 案例</p><h1>案例拆解：2 分钟竖屏短剧的后期交付包</h1><p class="article-deck">教学复合复盘：2 分钟竖屏短剧后期要交 5 件：母版、字幕、封面、竖屏 1080×1920 版和无字版，逐项验收。</p><div class="article-meta"><span>后期 · post · 入门</span><span><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">深读：边界条件与复核</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">同站延伸</a></li><li><a href="#section-11">复测记录</a></li></ol></nav>
+
+<article class="article-body"><!-- DEEP_DIVE_START -->
+<p>任务：竖屏短剧要交 2 分钟后期成片，平台只收 9:16 的 1080×1920，后期需一次交齐母版、字幕、封面、竖屏版和无字版 5 件并逐项验收。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure data-media-id="case-vertical-drama-post-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/cr-case-vertical-drama-post-zh.svg" width="1280" height="720" alt="案例拆解：2 分钟竖屏短剧的后期交付包 四步检查示意图" loading="lazy" decoding="async">
+  <figcaption>看 2 分钟竖屏短剧的 5 件交付：母版、竖屏版 1080×1920、字幕、封面、无字版。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">先看结论</h2>
+<p>结论：2 分钟 = 120 秒、按 25fps 共 3000 帧；母版 16:9 与竖屏 1080×1920 各 1 条，字幕 1 份、封面 1 张、无字版 1 条，共 5 件逐一核对。</p>
+<h2 id="section-3">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">条件</th>
+<th scope="col">确认方式</th>
+<th scope="col">不适用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 分钟竖屏短剧、5 件交付</td>
+<td>平台规格表与 QC 清单</td>
+<td>需要杜比视界或影院 DCP 的院线交付</td>
+</tr>
+<tr>
+<td>25fps、1080×1920、字幕 1 份</td>
+<td>逐件播放与截图验收</td>
+<td>涉及未授权音乐或字体的成片</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>先按 25fps 核对时间线总长 3000 帧，清理空轨和重复素材，再锁定画面不再改剪辑。</li>
+<li>导出 16:9 母版和 1080×1920 竖屏版各 1 条，检查字幕在竖屏底部安全区且不超过 2 行。</li>
+<li>从第 1 集结尾截取 1 张封面，导 1 份 SRT 字幕和 1 条无字版，文件名统一带 v1。</li>
+<li>按 5 件清单逐件播放并截图验收，缺件或黑帧先补再交平台。
+<a href="../../assets/templates/case-vertical-drama-post-record.zh.md" download>下载本页记录模板（Markdown）</a></li>
+</ol>
+<h2 id="section-5">完整例子</h2>
+<p>条件：2 分钟 = 120 秒、25fps、5 件交付。复算：120 秒 × 25fps = 3000 帧；竖屏 1080 × 1920 像素，需 1 条竖屏版；交付 5 件各 1 份，文件名统一 v1。复测：抽查母版与竖屏版字幕位置，均在底部安全区且不超过 2 行。</p>
+<h2 id="section-6">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">验证方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2 分钟竖屏短剧后期竖屏版字幕被裁</td>
+<td>字幕放在画面下方 3% 处</td>
+<td>移到下方 10% 安全区并重新导出</td>
+</tr>
+<tr>
+<td>封面用的是模糊截图</td>
+<td>随便截了 1 帧</td>
+<td>从结尾选清晰帧或重做 1 张 1080×1920 封面</td>
+</tr>
+<tr>
+<td>无字版仍有旁白字幕</td>
+<td>字幕轨未关闭</td>
+<td>关闭字幕轨再导 v1-clean</td>
+</tr>
+<tr>
+<td>交付缺 SRT 字幕</td>
+<td>只导了烧录字幕版</td>
+<td>补 1 份 SRT 并核对 3000 帧时间轴</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">失败与修复</h2>
+<ul>
+<li>症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。</li>
+<li>症状：导出体积过大；原因：码率设 20 Mbps；修复：按平台上限降到 10 Mbps 并复核清晰度。</li>
+<li>症状：封面字太小；原因：字号只有 40 像素；修复：主标题加到 90 像素以上再导出。</li>
+</ul>
+<h2 id="section-8">深读：边界条件与复核</h2>
+<p>把上面的流程放进真实现场前，先确认它仍然成立。按“适用条件”逐项核对输入；只要时长、人数、器材规格或素材数量发生变化，就回到完整例子按同一口径重新代入数值复算，不直接沿用原结论。</p>
+<p>决策表第一行给的情形是“2 分钟竖屏短剧后期竖屏版字幕被裁”，优先动作是“字幕放在画面下方 3% 处”，验证时看“移到下方 10% 安全区并重新导出”。若现场验证与这一行不一致，先停在验证这一步，不要继续往下做；把偏差写进记录模板，再对照下一段。</p>
+<p>本页列出的典型失败是“症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。”。把它提前当作开工检查：执行前先确认这一条不会出现，比交付后再修更省时间。验收时用“母版与竖屏版均 3000 帧、25fps、时长 120 秒”作为第一项，配合“先按 25fps 核对时间线总长 3000 帧，清理空轨和重复素材，再锁定画面不再改剪辑。”留下日期、条件和观测结果；三项里有一项对不上，就回到第一步重做并写明原因。</p>
+<h2 id="section-9">验收</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>母版与竖屏版均 3000 帧、25fps、时长 120 秒</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>竖屏版分辨率 1080×1920 且为 9:16</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>字幕 1 份 SRT 与烧录版均不超过 2 行、在安全区</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>封面 1 张 1080×1920 且标题清晰</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>无字版 1 条无任何字幕和花字</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>5 件文件名统一带 v1 且有验收截图</span></label></li>
+</ul>
+<h2 id="section-10">同站延伸</h2>
+<p><a href="../tool-sound-deliver-check/">声音交付检查工具：3 条音轨与 3 个指标</a> · <a href="../tool-proxy-workflow-check/">代理流程检查工具：5 项确认不掉素材</a></p>
+<p>延伸阅读：<a href="https://post.tvcn.org/article/rough-cut/">粗剪</a> · <a href="https://post.tvcn.org/article/color/">调色</a></p>
+<h2 id="section-11">复测记录</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">项目</th>
+<th scope="col">记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>时间</td>
+<td>2026-12-16 登记；每 6 个月或条件变化时复测</td>
+</tr>
+<tr>
+<td>条件</td>
+<td>2 分钟竖屏短剧、5 件交付（确认方式：平台规格表与 QC 清单）</td>
+</tr>
+<tr>
+<td>设备与环境</td>
+<td>先按 25fps 核对时间线总长 3000 帧</td>
+</tr>
+<tr>
+<td>观测结果</td>
+<td>母版与竖屏版均 3000 帧、25fps、时长 120 秒</td>
+</tr>
+<tr>
+<td>失效条件</td>
+<td>症状：竖屏人物头被切；原因：裁切中心偏移；修复：重新构图让眼睛落在画面上 1/3。</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-photo" data-media-id="photo-post-sdi-in" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-sdi-in-640.webp 640w, /assets/media/derived/photo-post-sdi-in-960.webp 960w, /assets/media/derived/photo-post-sdi-in-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-sdi-in-960.webp" alt="案例拆解：2 分钟竖屏短剧的后期交付包 相关场景与器材的图库示意照片（非本页实测）" width="960" height="640" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：案例拆解：2 分钟竖屏短剧的后期交付包。 <span class="media-credit">摄影：Timothée Cognard · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Timothée Cognard · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-photo" data-media-id="photo-post-before-and-after-image-of-photo-editing-on-three-per" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-post-before-and-after-image-of-photo-editing-on-three-per-640.webp 640w, /assets/media/derived/photo-post-before-and-after-image-of-photo-editing-on-three-per-960.webp 960w, /assets/media/derived/photo-post-before-and-after-image-of-photo-editing-on-three-per-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-post-before-and-after-image-of-photo-editing-on-three-per-960.webp" alt="案例拆解：2 分钟竖屏短剧的后期交付包 相关场景与器材的图库示意照片（非本页实测）" width="960" height="762" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：案例拆解：2 分钟竖屏短剧的后期交付包。 <span class="media-credit">摄影：Trinity77.jpg: Tim Colegrove derivative works: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：Trinity77.jpg: Tim Colegrove derivative works: Pittigrilli · CC BY SA 4.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-12-16</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-post">TVCN 后期组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="experience">
+<div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。</p></aside>
+<div class="related"><a href="https://post.tvcn.org/article/rough-cut/">粗剪：先让片子成立</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://post.tvcn.org/article/color/">调色：先统一，再风格</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://post.tvcn.org/article/loudness/">响度：平台目标与真峰值</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/case-doc-roughcut/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <span class="pager-empty">下一篇 →</span>
+  </nav>
+</main>
+<footer class="static-footer">
+  <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+  <div class="static-footer-inner">
+    <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/image-credits/">图片来源</a> · <a href="https://tvcn.org/recent/">最近更新</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fpost" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
+  </div>
+</footer>
+<nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post" aria-current="page">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=6863c66c" defer></script>
+</body>
+</html>
