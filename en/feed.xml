@@ -14,11 +14,25 @@
     <summary>How to plan a 60-second cut with two rhythm units, 3 and 6 seconds: set ten main cut points first, then fill breathing space with twenty short shots.</summary>
   </entry>
   <entry>
+    <title>Documentary Interview Dialogue Cleanup and Subtitle Delivery Review</title>
+    <link href="https://post.tvcn.org/en/article/case-dialogue-cleanup/"/>
+    <id>https://post.tvcn.org/en/article/case-dialogue-cleanup/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>14000 CNY over three days with three people: two hours of two-camera interview goes through noise cleanup and subtitle sync to a 12-minute cut with SRT and VTT files.</summary>
+  </entry>
+  <entry>
     <title>Case breakdown: 4 steps from 90 minutes of documentary footage to a 5-minute rough cut</title>
     <link href="https://post.tvcn.org/en/article/case-doc-roughcut/"/>
     <id>https://post.tvcn.org/en/article/case-doc-roughcut/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>Teaching composite: cut 90 minutes of interviews and B-roll into a 5-minute rough cut by logging 12 timecodes, writing five spine lines, picking five segments and assembling one version.</summary>
+  </entry>
+  <entry>
+    <title>Multicamera Concert Sync and Mixing Review</title>
+    <link href="https://post.tvcn.org/en/article/case-multicam-concert-edit/"/>
+    <id>https://post.tvcn.org/en/article/case-multicam-concert-edit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>22000 CNY over four days with four people: four camera angles and console stems shape an 18-minute concert edit, fixing drifts, crowd noise and loudness overshoots.</summary>
   </entry>
   <entry>
     <title>Case breakdown: post-delivery pack for a 2-minute vertical short drama</title>
@@ -201,19 +215,5 @@
     <id>https://post.tvcn.org/en/article/keying/</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <summary>Keying checks edges before color. If the edge is mush, grading cannot save it.</summary>
-  </entry>
-  <entry>
-    <title>LUT: A Starting Point, Not a Finish</title>
-    <link href="https://post.tvcn.org/en/article/lut/"/>
-    <id>https://post.tvcn.org/en/article/lut/</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <summary>A LUT is a start, not a finish. Return to primary correction and check blacks and highlights.</summary>
-  </entry>
-  <entry>
-    <title>QC: Black Frames, Frozen Frames, Dead Audio</title>
-    <link href="https://post.tvcn.org/en/article/qc/"/>
-    <id>https://post.tvcn.org/en/article/qc/</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <summary>QC follows a list: black frames, freezes, audio drops, subtitle overflow, channel swaps.</summary>
   </entry>
 </feed>

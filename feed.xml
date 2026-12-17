@@ -14,11 +14,25 @@
     <summary>讲清如何用 3 秒和 6 秒两个节奏单位排 60 秒成片：先定 10 个主切点，再用 20 个短镜头填补呼吸。</summary>
   </entry>
   <entry>
+    <title>纪录访谈对白清理与字幕交付复盘</title>
+    <link href="https://post.tvcn.org/article/case-dialogue-cleanup/"/>
+    <id>https://post.tvcn.org/article/case-dialogue-cleanup/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>14000 元、3 天、3 人，处理 2 小时双机位访谈的环境噪声、口癖与字幕同步，交付 12 分钟成片和 SRT、VTT 两套字幕。</summary>
+  </entry>
+  <entry>
     <title>案例拆解：90 分钟纪录片素材剪成 5 分钟粗剪的 4 步</title>
     <link href="https://post.tvcn.org/article/case-doc-roughcut/"/>
     <id>https://post.tvcn.org/article/case-doc-roughcut/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>教学复合复盘：把 90 分钟访谈与空镜剪成 5 分钟粗剪：先抄 12 个时间码、写 5 句主线、选 5 段、再拼 1 版。</summary>
+  </entry>
+  <entry>
+    <title>音乐会多机位同步与混音复盘</title>
+    <link href="https://post.tvcn.org/article/case-multicam-concert-edit/"/>
+    <id>https://post.tvcn.org/article/case-multicam-concert-edit/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>22000 元、4 天、4 人，用 4 路机位与调音台分轨完成 18 分钟音乐会剪辑，解决画面漂移、观众噪声与响度超限。</summary>
   </entry>
   <entry>
     <title>案例拆解：2 分钟竖屏短剧的后期交付包</title>
@@ -201,19 +215,5 @@
     <id>https://post.tvcn.org/article/keying/</id>
     <updated>2026-11-23T00:00:00Z</updated>
     <summary>抠像先看边缘，再看颜色；边缘糊了，调色救不回来。</summary>
-  </entry>
-  <entry>
-    <title>LUT：起点不是终点</title>
-    <link href="https://post.tvcn.org/article/lut/"/>
-    <id>https://post.tvcn.org/article/lut/</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <summary>LUT 是起点，不是终点；套完之后还要回到一级校正看黑位和高光。</summary>
-  </entry>
-  <entry>
-    <title>技术检查：黑帧、静帧、断音</title>
-    <link href="https://post.tvcn.org/article/qc/"/>
-    <id>https://post.tvcn.org/article/qc/</id>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <summary>技术检查按清单看：黑帧、静帧、断音、字幕越界、声道错位。</summary>
   </entry>
 </feed>
